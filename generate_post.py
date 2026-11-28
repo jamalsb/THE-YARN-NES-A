@@ -332,7 +332,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     card = f"""
 <!-- POST {post_number} - AUTO GENERATED -->
 <article class="blog-card"><div class="blog-img">
-<img src="{escape(image_path, quote=True)}" alt="{safe_title}">
+<img src="{escape(image_path, quote=True)}" alt="{safe_title}" loading="lazy" decoding="async">
 <span class="blog-cat">Yarn Crafts</span></div>
 <div class="blog-content"><span class="blog-date">{now.strftime("%B %d, %Y")}</span>
 <h3><a href="{filename.removesuffix('.html')}">{safe_title}</a></h3><p>{escape(excerpt)}</p>
