@@ -298,6 +298,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 <meta property="og:image" content="{image_url}">
 <script type="application/ld+json">{article_json}</script>
 <script type="application/ld+json">{breadcrumb_json}</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZT8H6KLQH6"></script>
   <script>
@@ -313,7 +314,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 {article}
 {affiliate_html}
 <p class="image-credit">Image source: <a href="{escape(credit_url, quote=True)}" rel="noopener noreferrer">Pixabay</a></p>
-</div><script src="js/share.js" defer></script><script src="js/chat.js" defer></script></body></html>"""
+</div><script src="js/share.js" defer></script><script src="js/related.js" defer></script><script src="js/chat.js" defer></script></body></html>"""
     post_file = ROOT / filename
     if post_file.exists():
         raise RuntimeError("Refusing to overwrite an existing post.")
