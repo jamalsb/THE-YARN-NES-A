@@ -80,6 +80,77 @@ def pixabay_image(search_query):
     (folder / name).write_bytes(response.content)
     return "images/" + name, credit_url
 
+FREE_API_URL = "https://api.apisfreellm.com/v1/chat/completions"
+FREE_API_MODEL = "free-ai"
+GEMINI_MODEL = "gemini-3.8-flash"
+
+
+def is_temporary_error(exc):
+    status = getattr(exc, "status_code", None)
+    message = str(exc)
+    return status in (429, 500, 502, 503, 504) or any(
+        code in message for code in ("429", "500", "502", "503", "504")
+    )
+
+
+def generate_with_gemini(prompt, attempts=4):
+    """Primary writer. Retries short Gemini capacity errors, then raises."""
+    for attempt in range(attempts):
+        try:
+            response = client.models.generate_content(model=GEMINI_MODEL, contents=prompt)
+            if response is not None and response.text:
+                return response.text
+            raise RuntimeError("Gemini returned an empty article.")
+        except Exception as exc:
+            if not is_temporary_error(exc) or attempt == attempts - 1:
+                raise
+            delay = min(30, 5 * (2 ** attempt))
+            print(f"Gemini temporarily unavailable; retry {attempt + 1}/{attempts - 1} in {delay}s: {exc}")
+            time.sleep(delay)
+
+
+def generate_with_free_api(prompt, attempts=3):
+    """Backup writer: the free keyless chat API (10,000 requests/day). Used only if Gemini fails."""
+    last = None
+    for attempt in range(attempts):
+        try:
+            res = requests.post(
+                FREE_API_URL,
+                json={"model": FREE_API_MODEL, "messages": [{"role": "user", "content": prompt}], "max_tokens": 4000},
+                timeout=180,
+            )
+            data = res.json() if res.content else {}
+            choices = data.get("choices") or []
+            text = ((choices[0].get("message") or {}).get("content") or "").strip() if choices else ""
+            if res.ok and text:
+                return text
+            last = RuntimeError((data.get("error") or {}).get("message") or f"HTTP {res.status_code}")
+            if res.status_code not in (429, 500, 502, 503, 504) and res.ok is False:
+                raise last
+        except requests.RequestException as exc:
+            last = exc
+        if attempt < attempts - 1:
+            delay = 10 * (attempt + 1)
+            print(f"Backup writer temporarily unavailable; retry {attempt + 1}/{attempts - 1} in {delay}s: {last}")
+            time.sleep(delay)
+    raise RuntimeError(f"Backup writer failed: {last}")
+
+
+def generate_article_text(prompt):
+    try:
+        text = generate_with_gemini(prompt)
+        print("Article written by: Gemini")
+        return text
+    except Exception as gemini_exc:
+        print(f"Gemini failed ({gemini_exc}). Trying the backup writer.")
+        try:
+            text = generate_with_free_api(prompt)
+        except Exception as backup_exc:
+            raise RuntimeError(f"Both writers failed. Gemini: {gemini_exc} | Backup: {backup_exc}")
+        print("Article written by: backup writer (free API)")
+        return text
+
+
 def main():
     # Select the next unused long-tail keyword candidate. These candidates are not live competition metrics.
     bank_path = ROOT / "keyword_bank.json"
@@ -186,41 +257,19 @@ INTERNAL KNOWLEDGE BASE:
 Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 """
 
-    # Retry temporary Gemini capacity/rate-limit errors instead of failing the workflow immediately.
-    response = None
-    for attempt in range(6):
-        try:
-            response = client.models.generate_content(
-                model="gemini-3.8-flash",
-                contents=prompt
-            )
-            break
-        except Exception as exc:
-            status = getattr(exc, "status_code", None)
-            message = str(exc)
-            temporary = status in (429, 500, 502, 503, 504) or any(
-                code in message for code in ("429", "500", "502", "503", "504")
-            )
-            if not temporary or attempt == 5:
-                raise
-            delay = min(30, 5 * (2 ** attempt))
-            print(f"Gemini temporarily unavailable; retry {attempt + 1}/5 in {delay}s: {message}")
-            time.sleep(delay)
-
-    if response is None or not response.text:
-        raise RuntimeError("Gemini returned an empty article after retries.")
-    article = response.text.strip()
+    # Gemini first; if it stays unavailable, fall back to the free API.
+    article = generate_article_text(prompt).strip()
     article = re.sub(r"^\x60\x60\x60(?:html)?\s*|\s*\x60\x60\x60$", "", article, flags=re.I).strip()
     title_match = re.search(r"<h1\b[^>]*>(.*?)</h1>", article, re.I | re.S)
     if not title_match:
-        raise RuntimeError("Gemini response did not contain an h1 title.")
+        raise RuntimeError("Generated article did not contain an h1 title.")
     title = plain(title_match.group(1))
     if primary_keyword.lower() not in title.lower():
         raise RuntimeError(f"Generated H1 does not contain the selected primary keyword: {primary_keyword}")
     safe_title = escape(title)
     description_match = re.search(r"<!--\s*SEO_DESCRIPTION:\s*(.*?)\s*-->", article, re.I | re.S)
     if not description_match:
-        raise RuntimeError("Gemini response did not include the required SEO_DESCRIPTION comment.")
+        raise RuntimeError("Generated article did not include the required SEO_DESCRIPTION comment.")
     description = plain(description_match.group(1))
     if not (120 <= len(description) <= 180):
         raise RuntimeError(f"SEO description length is outside the accepted range: {len(description)} characters")
