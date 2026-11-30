@@ -95,3 +95,10 @@ img { max-width: 100%; display: block; border-radius: 12px; }
 .shop-now-button:hover{background:#704832}
 .affiliate-disclosure{font-size:.85rem;color:#70665e;margin:14px 0 0}
 @media(max-width:600px){.affiliate-product-card{display:block}.affiliate-product-card img{width:100%;max-width:100%;margin-bottom:14px}.shop-now-button{display:block;text-align:center}}
+
+/* Shared article layout (used by auto-generated posts) */
+.article-wrap{max-width:850px;margin:38px auto 70px;padding:0 20px;line-height:1.8;color:#403b36}.article-wrap h1,.article-wrap h2,.article-wrap h3{line-height:1.3;color:#332d28}
+.article-wrap h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3rem);margin:22px 0}.article-wrap h2{font-family:'Playfair Display',serif;font-size:1.75rem;margin:38px 0 14px}.article-wrap h3{font-size:1.15rem;margin:22px 0 8px}
+.article-wrap .intro{font-size:1.12rem}.article-wrap a{color:#a45f42}.article-wrap .tip{background:#f8f2eb;border-left:4px solid #c78362;padding:14px 18px;border-radius:8px;margin:22px 0}
+.article-wrap table{width:100%;border-collapse:collapse;margin:18px 0}.article-wrap th,.article-wrap td{border:1px solid #e5dcd3;padding:10px;text-align:left;vertical-align:top}
+@media(max-width:600px){.article-wrap table{font-size:.9rem}.article-wrap th,.article-wrap td{padding:7px}}

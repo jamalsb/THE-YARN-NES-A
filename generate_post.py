@@ -163,6 +163,23 @@ def generate_article_text(prompt):
         return text
 
 
+# Same header, navigation and footer as the hand-made articles, so every automatic post has a menu,
+# a privacy/affiliate-disclosure link and works on mobile (js/main.js powers the hamburger button).
+SITE_HEADER = (
+    '<header class="header"><div class="container header-inner"><a href="/" class="logo"><span class="logo-icon">🧶</span>'
+    '<span class="logo-text">The Yarn <span>Nest</span></span></a>\n'
+    '<nav class="nav" id="nav"><ul><li><a href="/" class="nav-link">Home</a></li><li><a href="blog" class="nav-link active">Blog</a></li>'
+    '<li><a href="about" class="nav-link">About</a></li><li><a href="contact" class="nav-link">Contact</a></li></ul></nav>\n'
+    '<button type="button" class="hamburger" id="hamburger" aria-label="Open navigation menu" aria-controls="nav" aria-expanded="false">'
+    '<span></span><span></span><span></span></button></div></header>\n'
+)
+SITE_FOOTER = (
+    '<footer class="footer"><div class="container footer-inner"><p>© {year} The Yarn Nest. All rights reserved. '
+    '<a href="privacy">Privacy &amp; Affiliate Disclosure</a></p><p>Made with 🧶 for yarn lovers.</p></div></footer>\n'
+    '<script src="js/main.js"></script>'
+).replace("{year}", str(datetime.datetime.now(datetime.timezone.utc).year))
+
+
 def main():
     # Select the next unused long-tail keyword candidate. These candidates are not live competition metrics.
     bank_path = ROOT / "keyword_bank.json"
@@ -286,8 +303,11 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     if not (120 <= len(description) <= 180):
         raise RuntimeError(f"SEO description length is outside the accepted range: {len(description)} characters")
     article = re.sub(r"<!--\s*SEO_DESCRIPTION:.*?-->", "", article, flags=re.I | re.S).strip()
-    excerpt = plain(article)
-    excerpt = excerpt[:157].rsplit(" ", 1)[0] + "..." if len(excerpt) > 160 else excerpt
+    # Use the validated meta description as the card excerpt. (plain(article) starts with the H1,
+    # which made every card repeat its own headline.)
+    excerpt = description if len(description) <= 160 else description[:157].rsplit(" ", 1)[0] + "..."
+    # Google cuts titles at roughly 60 characters: only add the site name when it still fits.
+    title_suffix = " | The Yarn Nest" if len(title) + len(" | The Yarn Nest") <= 60 else ""
 
     blog_path = ROOT / "blog.html"
     blog = blog_path.read_text(encoding="utf-8")
@@ -349,7 +369,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{safe_title} | The Yarn Nest</title>
+<title>{safe_title}{title_suffix}</title>
 <meta name="description" content="{escape(description, quote=True)}">
 <link rel="canonical" href="{canonical_url}">
 <meta property="og:title" content="{safe_title}">
@@ -370,12 +390,14 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
   </script>
 <link rel="stylesheet" href="css/chat.css">
 </head>
-<body><div class="container"><a href="/blog">Back to Blog</a>
+<body>
+{SITE_HEADER}<main class="article-wrap"><a href="blog">← Back to Blog</a>
 <figure><img src="{escape(image_path, quote=True)}" alt="{safe_title}" style="max-width:100%;height:auto"></figure>
 {article}
 {affiliate_html}
 <p class="image-credit">Image source: <a href="{escape(credit_url, quote=True)}" rel="noopener noreferrer">Pixabay</a></p>
-</div><script src="js/share.js" defer></script><script src="js/related.js" defer></script><script src="js/newsletter.js" defer></script><script src="js/chat.js" defer></script></body></html>"""
+</main>
+{SITE_FOOTER}<script src="js/share.js" defer></script><script src="js/related.js" defer></script><script src="js/newsletter.js" defer></script><script src="js/chat.js" defer></script></body></html>"""
     post_file = ROOT / filename
     if post_file.exists():
         raise RuntimeError("Refusing to overwrite an existing post.")
