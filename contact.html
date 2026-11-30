@@ -30,14 +30,14 @@
 <body>
   <header class="header">
     <div class="container header-inner">
-      <a href="/"" class="logo">
+      <a href="/" class="logo">
         <span class="logo-icon">🧶</span>
         <span class="logo-text">The Yarn <span>Nest</span></span>
       </a>
       <nav class="nav">
         <ul>
-          <li><a href="/"">Home</a></li>
-          <li><a href="/"#deals">Deals</a></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog">Blog</a></li>
           <li><a href="about">About</a></li>
           <li><a href="contact" class="active">Contact</a></li>
         </ul>
@@ -86,8 +86,14 @@
     document.getElementById('year').textContent = new Date().getFullYear();
     document.getElementById('contactForm').addEventListener('submit', e => {
       e.preventDefault();
-      document.getElementById('contactMsg').textContent = '✅ Message sent! We\'ll get back to you soon.';
-      e.target.reset();
+      const fields = e.target.querySelectorAll('input, textarea');
+      const name = fields[0].value.trim();
+      const email = fields[1].value.trim();
+      const message = fields[2].value.trim();
+      const subject = encodeURIComponent('The Yarn Nest website enquiry');
+      const body = encodeURIComponent('Name: ' + name + '\\nEmail: ' + email + '\\n\\nMessage:\\n' + message);
+      document.getElementById('contactMsg').textContent = 'Your email app should open with your message ready to send. The message has not been sent yet.';
+      window.location.href = 'mailto:info@theyarnnest.shop?subject=' + subject + '&body=' + body;
     });
   </script>
 <script src="js/chat.js" defer></script>
