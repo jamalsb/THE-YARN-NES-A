@@ -332,7 +332,10 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 
     now = datetime.datetime.now(datetime.timezone.utc)
     stamp = now.strftime("%Y-%m-%d-%H-%M-%S")
-    filename = "post-" + stamp + ".html"
+    slug = re.sub(r"[^a-z0-9]+", "-", primary_keyword.lower()).strip("-")[:70].strip("-")
+    filename = slug + ".html"
+    if not slug or (ROOT / filename).exists():
+        filename = (slug + "-" if slug else "post-") + stamp + ".html"
     canonical_url = "https://www.theyarnnest.shop/" + filename.removesuffix(".html")
     image_query = primary_keyword + " yarn craft"
     image_path, credit_url = pixabay_image(image_query)
@@ -406,7 +409,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     if not sitemap_path.exists():
         raise RuntimeError("sitemap.xml not found; refusing to create a post without updating the sitemap.")
     sitemap = sitemap_path.read_text(encoding="utf-8")
-    sitemap_entry = f"<url><loc>{canonical_url}</loc></url>"
+    sitemap_entry = f"<url><loc>{canonical_url}</loc><lastmod>{now.strftime('%Y-%m-%d')}</lastmod></url>"
     if canonical_url not in sitemap:
         if "</urlset>" not in sitemap:
             raise RuntimeError("sitemap.xml has no closing urlset element.")
