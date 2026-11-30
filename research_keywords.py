@@ -4,6 +4,7 @@ import re
 import datetime
 from pathlib import Path
 
+import requests
 from google import genai
 from google.genai import types
 
@@ -14,6 +15,8 @@ LOG_PATH = RESEARCH_DIR / "ongoing-research.md"
 BANK_PATH = ROOT / "keyword_bank.json"
 
 MODEL = os.getenv("GEMINI_RESEARCH_MODEL", "gemini-3.8-flash")
+FREE_API_URL = "https://api.apisfreellm.com/v1/chat/completions"
+FREE_API_MODEL = "free-ai"
 COUNTRY = "United States"
 
 def load_json(path, default):
@@ -46,12 +49,28 @@ def grounding_sources(response):
         print(f"Could not read optional grounding metadata: {exc}")
     return found
 
+def generate_with_backup(prompt):
+    """Fallback writer. It does not provide live search grounding, so its ideas stay unverified."""
+    response = requests.post(
+        FREE_API_URL,
+        json={"model": FREE_API_MODEL, "messages": [{"role": "user", "content": prompt}],
+              "max_tokens": 4000},
+        timeout=180,
+    )
+    data = response.json() if response.content else {}
+    choices = data.get("choices") or []
+    answer = ((choices[0].get("message") or {}).get("content") or "").strip() if choices else ""
+    if not response.ok or not answer:
+        message = (data.get("error") or {}).get("message") or f"HTTP {response.status_code}"
+        raise RuntimeError(f"Backup research API failed: {message}")
+    return answer
+
+
 def main():
     api_key = os.environ.get("GEMINI_API_KEY")
-    if not api_key:
-        raise RuntimeError("GEMINI_API_KEY secret is required for scheduled research.")
 
     RESEARCH_DIR.mkdir(parents=True, exist_ok=True)
+
     bank = load_json(BANK_PATH, {"keywords": []})
     existing = load_json(DISCOVERED_PATH, {"keywords": []})
     known = set()
@@ -61,45 +80,39 @@ def main():
     for item in existing.get("keywords", []):
         known.add(str(item.get("keyword", "")).strip().lower())
 
-    client = genai.Client(api_key=api_key)
-    prompt = f"""
-You are a careful research assistant for The Yarn Nest, an English-language educational blog for US readers about yarn crafts, crochet, knitting, weaving, macrame, yarn materials, tools, beginner tutorials, and handmade projects.
+    provider = "Gemini with Google Search grounding"
+    sources = []
+    try:
+        if not api_key:
+            raise RuntimeError("GEMINI_API_KEY secret is not configured.")
+        client = genai.Client(api_key=api_key)
+        response = client.models.generate_content(
+            model=MODEL,
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                tools=[types.Tool(google_search=types.GoogleSearch())],
+                temperature=1.0,
+            ),
+        )
+        if not response.text:
+            raise RuntimeError("Gemini returned an empty research response.")
+        result = extract_json(response.text)
+        sources = grounding_sources(response)
+    except Exception as gemini_error:
+        print(f"Gemini research unavailable ({gemini_error}). Using backup writer.")
+        provider = "Backup writer (unverified topic suggestions; no live search grounding)"
+        backup_prompt = prompt + """
 
-Use Google Search to discover genuinely useful and timely or evergreen content opportunities relevant to this blog. Research the United States audience and use US English. Explore multiple related subtopics, including questions beginners ask, practical problems, project ideas, seasonal craft interests, yarn types, and technique explanations.
-
-Already known phrases (do not return duplicates or close spelling variants):
-{json.dumps(sorted(known), ensure_ascii=False)}
-
-Return ONLY one valid JSON object with this exact shape:
-{{
-  "research_summary": "short summary of what was researched",
-  "keywords": [
-    {{
-      "keyword": "natural English search phrase",
-      "category": "crochet|yarn crafts|knitting|weaving|macrame|yarn materials|tools|care|other",
-      "search_intent": "informational|commercial investigation|transactional",
-      "why_useful": "specific reader need this could answer",
-      "suggested_article_angle": "specific, non-generic article angle",
-      "seasonality": "evergreen or specify season",
-      "evidence_note": "brief evidence-based note; do not claim search volume or KD"
-    }}
-  ]
-}}
-
-Return at most 15 genuinely distinct keyword ideas. Prefer specific long-tail questions and useful tutorial topics over broad head terms. Keep all ideas tightly relevant to The Yarn Nest. Exclude local-store queries, unrelated topics, brand-targeting ideas, and trademark-led content. Do not invent search-volume figures, keyword-difficulty scores, trend percentages, or claims that a keyword is easy to rank for. Google Search results can support topic discovery, but they do NOT provide reliable monthly search volume or SEO difficulty metrics. If evidence is weak, say so in evidence_note. Do not copy competitor article text.
+BACKUP MODE LIMITATION:
+You do not have a live web-search tool in this request. Do not claim that you searched Google,
+do not report current trends, search volumes, keyword difficulty, or cite invented sources.
+Suggest only plausible evergreen reader questions and practical article angles based on general
+knowledge. Set evidence_note to say that the idea is an unverified editorial suggestion and
+needs manual SERP review. Return the same JSON schema and no fabricated URLs.
 """
-    response = client.models.generate_content(
-        model=MODEL,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            tools=[types.Tool(google_search=types.GoogleSearch())],
-            temperature=1.0,
-        ),
-    )
-    if not response.text:
-        raise RuntimeError("Gemini returned an empty research response.")
-    result = extract_json(response.text)
-    sources = grounding_sources(response)
+        response_text = generate_with_backup(backup_prompt)
+        result = extract_json(response_text)
+        sources = []
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
     new_items = []
     seen_this_run = set()
@@ -137,11 +150,13 @@ Return at most 15 genuinely distinct keyword ideas. Prefer specific long-tail qu
     existing["keywords"] = existing_items
     existing["last_researched_at"] = today
     existing["target_country"] = COUNTRY
+    existing["last_research_provider"] = provider
     DISCOVERED_PATH.write_text(json.dumps(existing, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     log = LOG_PATH.read_text(encoding="utf-8") if LOG_PATH.exists() else "# The Yarn Nest: Ongoing Keyword & Topic Research\n\nResearch-only log. Candidate ideas are not verified SEO metrics and never trigger publishing.\n"
     log += f"\n## Research run: {today}\n\n"
-    log += f"{result.get('research_summary', 'Gemini research completed.')}\n\n"
+    log += f"Provider: {provider}\n\n"
+    log += f"{result.get('research_summary', 'Research completed.')}\n\n"
     if new_items:
         for item in new_items:
             log += f"### {item['keyword']}\n"
