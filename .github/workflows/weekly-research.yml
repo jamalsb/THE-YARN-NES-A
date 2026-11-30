@@ -24,10 +24,10 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install Gemini SDK
+      - name: Install research dependencies
         run: pip install "google-genai<3" requests
 
-      - name: Discover new yarn and craft topics with Gemini and Google Search
+      - name: Discover topics with Gemini Search or free fallback
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_RESEARCH_MODEL: gemini-3.8-flash
