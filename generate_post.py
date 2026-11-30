@@ -69,7 +69,19 @@ def pixabay_image(search_query):
             "No unused Pixabay images remain in the cached results. "
             "Refresh the Pixabay cache or expand the search before generating another post."
         )
-    hit = random.choice(available)
+    relevant_terms = {"yarn", "crochet", "knitting", "wool", "fiber", "fibre", "craft", "needlework", "thread", "sewing"}
+    relevant = []
+    for candidate in available:
+        tags = set(re.findall(r"[a-z]+", (candidate.get("tags") or "").lower()))
+        if tags.intersection(relevant_terms):
+            relevant.append(candidate)
+    if not relevant:
+        raise RuntimeError(
+            "No clearly relevant craft image was found in the Pixabay results. "
+            "No post was published; refine the image search before retrying."
+        )
+    # Pixabay's relevance-ranked results are safer than choosing a random hit.
+    hit = relevant[0]
     image_url, credit_url = hit.get("webformatURL"), hit.get("pageURL")
     stamp = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d-%H%M%S")
     folder = ROOT / "images"
@@ -390,7 +402,8 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 <small>Image: <a href="{escape(credit_url, quote=True)}" rel="noopener noreferrer">Pixabay</a></small>
 </div></article>
 """
-    blog_path.write_text(blog[:grid_end] + card + blog[grid_end:], encoding="utf-8")
+    insert_at = grid_start + len('<div class="blog-grid">')
+    blog_path.write_text(blog[:insert_at] + card + blog[insert_at:], encoding="utf-8")
     sitemap_path.write_text(sitemap, encoding="utf-8")
     history.setdefault("used", []).append({
         "primary": primary_keyword,
