@@ -4,11 +4,12 @@ from html import escape, unescape
 from html.parser import HTMLParser
 import requests
 from google import genai
+from PIL import Image, ImageOps
 from affiliate import pick_links, render_block
 
 ROOT = Path(__file__).resolve().parent
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-PIXABAY_KEY = os.environ.get("PIXABAY_API_KEY", "")  # no longer used: images are added by hand later
+PIXABAY_KEY = os.environ.get("PIXABAY_API_KEY", "")
 
 class Extractor(HTMLParser):
     def __init__(self):
@@ -23,6 +24,8 @@ def plain(html):
     return re.sub(r"\s+", " ", unescape(" ".join(parser.parts))).strip()
 
 def pixabay_image(search_query):
+    if not PIXABAY_KEY:
+        raise RuntimeError("PIXABAY_API_KEY is missing. Refusing to publish an article without its required image.")
     cache_key = re.sub(r"[^a-z0-9]+", "-", search_query.lower()).strip("-")[:60] or "yarn-crafts"
     cache = ROOT / ".cache" / f"pixabay-{cache_key}.json"
     data = None
@@ -91,6 +94,22 @@ def pixabay_image(search_query):
     response.raise_for_status()
     (folder / name).write_bytes(response.content)
     return "images/" + name, credit_url
+
+
+def compress_image(relative_path, max_width=1400, quality=78):
+    """Resize and optimize a downloaded image while preserving a clear article image."""
+    image_path = ROOT / relative_path
+    with Image.open(image_path) as source:
+        image = ImageOps.exif_transpose(source).convert("RGB")
+        if image.width > max_width:
+            new_height = round(image.height * max_width / image.width)
+            image = image.resize((max_width, new_height), Image.Resampling.LANCZOS)
+        image.save(image_path, format="JPEG", quality=quality, optimize=True, progressive=True)
+    final_size = image_path.stat().st_size
+    if final_size <= 0:
+        raise RuntimeError("Image compression produced an empty file.")
+    print(f"Compressed image: {relative_path} ({final_size:,} bytes)")
+    return final_size
 
 FREE_API_URL = "https://api.apisfreellm.com/v1/chat/completions"
 FREE_API_MODEL = "free-ai"
@@ -273,6 +292,7 @@ def main():
                 "search_intent, and serp_review=true)."
             )
         keyword = candidates[0]
+    primary_keyword = keyword["primary"]
     secondary_keywords = keyword.get("secondary", [])
     # Affiliate (Buy Now) links come only from affiliate_links.json and are inserted by code, never written by the AI.
     affiliate_picks = pick_links(primary_keyword, secondary_keywords, history.get("used", []))
@@ -399,8 +419,10 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     if not slug or (ROOT / filename).exists():
         filename = (slug + "-" if slug else "post-") + stamp + ".html"
     canonical_url = "https://www.theyarnnest.shop/" + filename.removesuffix(".html")
-    # Images are added manually later; posts are published without an image for now.
-    image_path, credit_url, image_url = "", "", ""
+    # Every post must have a distinct, topic-relevant image. Download and compress it before publishing.
+    image_path, credit_url = pixabay_image(primary_keyword)
+    compress_image(image_path)
+    image_url = "https://www.theyarnnest.shop/" + image_path
     published_at = now.isoformat(timespec="seconds").replace("+00:00", "Z")
 
     # Structured data for search engines: BlogPosting + BreadcrumbList.
@@ -410,6 +432,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
         "mainEntityOfPage": {"@type": "WebPage", "@id": canonical_url},
         "headline": title,
         "description": description,
+        "image": image_url,
         "keywords": ", ".join([primary_keyword] + secondary_keywords),
         "datePublished": published_at,
         "dateModified": published_at,
@@ -438,6 +461,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 <meta property="og:title" content="{safe_title}">
 <meta property="og:description" content="{escape(description, quote=True)}">
 <meta property="og:url" content="{canonical_url}">
+<meta property="og:image" content="{image_url}">
 <meta property="og:type" content="article">
 <script type="application/ld+json">{article_json}</script>
 <script type="application/ld+json">{breadcrumb_json}</script>
@@ -454,6 +478,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 </head>
 <body>
 {SITE_HEADER}<main class="article-wrap"><a href="blog">← Back to Blog</a>
+<figure class="article-featured-image"><img class="article-hero-img" src="/{image_path}" alt="{escape(title, quote=True)}" loading="eager" fetchpriority="high" width="1400"><figcaption>Image via <a href="{escape(credit_url, quote=True)}" target="_blank" rel="noopener noreferrer">Pixabay</a></figcaption></figure>
 {article}
 {affiliate_html}
 </main>
@@ -475,7 +500,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     post_file.write_text(page, encoding="utf-8")
     card = f"""
 <!-- POST {post_number} - AUTO GENERATED -->
-<article class="blog-card"><div class="blog-img" style="background:#f3e8dc;display:flex;align-items:center;justify-content:center;min-height:190px;color:#805039;font-size:3rem" role="img" aria-label="{safe_title}">🧶
+<article class="blog-card"><div class="blog-img"><img src="/{image_path}" alt="{escape(title, quote=True)}" loading="lazy" width="600" height="400">
 <span class="blog-cat">Yarn Crafts</span></div>
 <div class="blog-content"><span class="blog-date">{now.strftime("%B %d, %Y")}</span>
 <h3><a href="{filename.removesuffix('.html')}">{safe_title}</a></h3><p>{escape(excerpt)}</p>
@@ -505,7 +530,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
                 break
         queue_path.write_text(json.dumps(priority_queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    print(f"Created post {post_number}: {filename}; primary keyword: {primary_keyword}; image: none (added manually later); sitemap updated.")
+    print(f"Created post {post_number}: {filename}; primary keyword: {primary_keyword}; compressed image: {image_path}; sitemap updated.")
 
 if __name__ == "__main__":
     main()
