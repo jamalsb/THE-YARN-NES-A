@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "repository": "jamalsb/THE-YARN-NES-A",
+  "site": "https://www.theyarnnest.shop/",
+  "last_checked_on": "2026-12-01",
+  "checked_posts": [
+    {
+      "published_at": "2026-12-01T02:51:22Z",
+      "title": "Crochet Triangle Shawl Pattern: A Simple Guide to Draping Elegance",
+      "file": "crochet-triangle-shawl-pattern.html",
+      "canonical_url": "https://www.theyarnnest.shop/crochet-triangle-shawl-pattern",
+      "repository_sitemap": "present",
+      "live_public_sitemap": "not_confirmed",
+      "live_url_http_status": "not_verified_runtime_dns_failure",
+      "google_url_inspection": "completed_by_api_2026-12-01",
+      "google_index_status": "unknown_to_google",
+      "last_crawl_time": null,
+      "action_needed": "Open URL Inspection in Search Console, run Test Live URL, then use Request Indexing if available; confirm the deployed public sitemap contains this canonical URL."
+    },
+    {
+      "published_at": "2026-11-30T16:52:06Z",
+      "title": "A Practical Guide to Crochet Patterns for Beginners",
+      "file": "crochet-patterns-for-beginners.html",
+      "canonical_url": "https://www.theyarnnest.shop/crochet-patterns-for-beginners",
+      "repository_sitemap": "present",
+      "live_public_sitemap": "not_confirmed",
+      "live_url_http_status": "not_verified_runtime_dns_failure",
+      "google_url_inspection": "completed_by_api_2026-12-01",
+      "google_index_status": "indexed",
+      "last_crawl_time": "2026-12-01T02:57:15Z",
+      "google_selected_canonical_matches_declared": true,
+      "action_needed": "No indexing request needed; confirm the deployed public sitemap contains this canonical URL."
+    }
+  ],
+  "sitemap_observations": {
+    "google_search_console_www_sitemap_last_downloaded": "2026-11-29T17:45:09.271Z",
+    "google_search_console_apex_sitemap_last_downloaded": "2026-11-30T04:07:43.365Z",
+    "both_last_downloads_precede_the_two_latest_posts": true,
+    "note": "Repository sitemap contains both URLs. Live public sitemap membership was not independently confirmed during this run. Sitemap submission/download is not URL Inspection and is not proof of page indexing."
+  },
+  "limitations": [
+    "The runtime could not resolve the public site hostname during direct HTTP checks, so current page-open status and exact live sitemap entries remain unconfirmed.",
+    "Google URL Inspection API was run for both URLs today; this records our API checks, not whether the user previously opened the manual URL Inspection screen.",
+    "Google's Indexing API is not appropriate for ordinary blog posts; Request indexing remains a manual Search Console action."
+  ]
+}
