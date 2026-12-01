@@ -1,0 +1,53 @@
+{
+  "note": "Temporary four-article Pinterest editorial queue. Publish one queued topic per scheduled workflow run. The normal easiest-unused-keyword auto-blog resumes automatically after all four are published. Dates use Pakistan time (UTC+05:00).",
+  "topics": [
+    {
+      "primary": "easy crochet bunny pattern for beginners",
+      "secondary": [
+        "crochet bunny pattern",
+        "beginner amigurumi bunny",
+        "how to crochet a bunny"
+      ],
+      "publish_on": "2026-12-01",
+      "status": "pending",
+      "approved_at": "2026-12-01",
+      "source_note": "Selected from Pinterest email topic; Etsy keyword signal was consulted, not Google volume."
+    },
+    {
+      "primary": "crochet baby toys",
+      "secondary": [
+        "easy crochet baby toys",
+        "handmade crochet baby toys",
+        "crochet toys for babies"
+      ],
+      "publish_on": "2026-12-01",
+      "status": "pending",
+      "approved_at": "2026-12-01",
+      "source_note": "Selected from Pinterest email topic; Amazon keyword estimate was consulted, not Google volume."
+    },
+    {
+      "primary": "crochet baby play mat",
+      "secondary": [
+        "crochet baby play mat ideas",
+        "crochet nursery play mat",
+        "handmade crochet baby mat"
+      ],
+      "publish_on": "2026-12-02",
+      "status": "pending",
+      "approved_at": "2026-12-01",
+      "source_note": "Selected from Pinterest email and Pinterest trend idea; search metrics not verified."
+    },
+    {
+      "primary": "crochet sea turtle rug",
+      "secondary": [
+        "crochet turtle rug pattern",
+        "sea turtle crochet rug",
+        "crochet animal rug"
+      ],
+      "publish_on": "2026-12-02",
+      "status": "pending",
+      "approved_at": "2026-12-01",
+      "source_note": "Selected from Pinterest email topic; search metrics not verified."
+    }
+  ]
+}
