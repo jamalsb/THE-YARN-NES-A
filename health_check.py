@@ -43,9 +43,8 @@ def check_post(entry, sitemap, blog, other_titles):
     if f'rel="canonical" href="{SITE}{stem}"' not in html:
         problems.append(f"{name}: canonical URL missing or wrong")
     img = re.search(r"<figure><img src=\"([^\"]+)\"", html)
-    if not img:
-        problems.append(f"{name}: no main image")
-    elif not img.group(1).startswith("http") and not (ROOT / img.group(1)).is_file():
+    # Images are added by hand later, so a missing image is fine; only a broken path is a problem.
+    if img and not img.group(1).startswith("http") and not (ROOT / img.group(1)).is_file():
         problems.append(f"{name}: image file is missing: {img.group(1)}")
     if f"{SITE}{stem}</loc>" not in sitemap:
         problems.append(f"{name}: not in sitemap.xml")

@@ -8,7 +8,7 @@ from affiliate import pick_links, render_block
 
 ROOT = Path(__file__).resolve().parent
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-PIXABAY_KEY = os.environ["PIXABAY_API_KEY"]
+PIXABAY_KEY = os.environ.get("PIXABAY_API_KEY", "")  # no longer used: images are added by hand later
 
 class Extractor(HTMLParser):
     def __init__(self):
@@ -337,9 +337,8 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     if not slug or (ROOT / filename).exists():
         filename = (slug + "-" if slug else "post-") + stamp + ".html"
     canonical_url = "https://www.theyarnnest.shop/" + filename.removesuffix(".html")
-    image_query = primary_keyword + " yarn craft"
-    image_path, credit_url = pixabay_image(image_query)
-    image_url = "https://www.theyarnnest.shop/" + image_path
+    # Images are added manually later; posts are published without an image for now.
+    image_path, credit_url, image_url = "", "", ""
     published_at = now.isoformat(timespec="seconds").replace("+00:00", "Z")
 
     # Structured data for search engines: BlogPosting + BreadcrumbList.
@@ -350,7 +349,6 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
         "headline": title,
         "description": description,
         "keywords": ", ".join([primary_keyword] + secondary_keywords),
-        "image": [image_url],
         "datePublished": published_at,
         "dateModified": published_at,
         "author": {"@type": "Organization", "name": "The Yarn Nest"},
@@ -379,7 +377,6 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 <meta property="og:description" content="{escape(description, quote=True)}">
 <meta property="og:url" content="{canonical_url}">
 <meta property="og:type" content="article">
-<meta property="og:image" content="{image_url}">
 <script type="application/ld+json">{article_json}</script>
 <script type="application/ld+json">{breadcrumb_json}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -395,10 +392,8 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 </head>
 <body>
 {SITE_HEADER}<main class="article-wrap"><a href="blog">← Back to Blog</a>
-<figure><img src="{escape(image_path, quote=True)}" alt="{safe_title}" style="max-width:100%;height:auto"></figure>
 {article}
 {affiliate_html}
-<p class="image-credit">Image source: <a href="{escape(credit_url, quote=True)}" rel="noopener noreferrer">Pixabay</a></p>
 </main>
 {SITE_FOOTER}<script src="js/share.js" defer></script><script src="js/related.js" defer></script><script src="js/newsletter.js" defer></script><script src="js/chat.js" defer></script></body></html>"""
     post_file = ROOT / filename
@@ -418,13 +413,11 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     post_file.write_text(page, encoding="utf-8")
     card = f"""
 <!-- POST {post_number} - AUTO GENERATED -->
-<article class="blog-card"><div class="blog-img">
-<img src="{escape(image_path, quote=True)}" alt="{safe_title}" loading="lazy" decoding="async">
+<article class="blog-card"><div class="blog-img" style="background:#f3e8dc;display:flex;align-items:center;justify-content:center;min-height:190px;color:#805039;font-size:3rem" role="img" aria-label="{safe_title}">🧶
 <span class="blog-cat">Yarn Crafts</span></div>
 <div class="blog-content"><span class="blog-date">{now.strftime("%B %d, %Y")}</span>
 <h3><a href="{filename.removesuffix('.html')}">{safe_title}</a></h3><p>{escape(excerpt)}</p>
 <a href="{filename.removesuffix('.html')}" class="read-more">Read Article</a>
-<small>Image: <a href="{escape(credit_url, quote=True)}" rel="noopener noreferrer">Pixabay</a></small>
 </div></article>
 """
     insert_at = grid_start + len('<div class="blog-grid">')
@@ -439,7 +432,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
         "affiliate_ids": [link["id"] for link in affiliate_picks]
     })
     history_path.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Created post {post_number}: {filename}; primary keyword: {primary_keyword}; image: {image_path}; sitemap updated.")
+    print(f"Created post {post_number}: {filename}; primary keyword: {primary_keyword}; image: none (added manually later); sitemap updated.")
 
 if __name__ == "__main__":
     main()
