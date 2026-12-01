@@ -29,3 +29,28 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
+
+/* Track The Yarn Nest affiliate product clicks in the existing GA4 property. */
+document.addEventListener('click', function (event) {
+  const link = event.target && event.target.closest
+    ? event.target.closest('a.shop-now-button, a.shop-button, a[href*="s.click.aliexpress.com"]')
+    : null;
+
+  if (!link) return;
+
+  const card = link.closest('.affiliate-product-card, .product-cta, .product-card');
+  const heading = card && card.querySelector('h3, h2, h4');
+  const productName = heading ? heading.textContent.trim() : (link.getAttribute('aria-label') || link.textContent.trim() || 'AliExpress affiliate link');
+  const pageTitle = document.title || '';
+  const pagePath = window.location.pathname || '/';
+
+  if (typeof window.gtag === 'function') {
+    window.gtag('event', 'yarn_affiliate_click', {
+      product_name: productName,
+      page_title: pageTitle,
+      page_path: pagePath,
+      link_domain: 's.click.aliexpress.com'
+    });
+  }
+}, true);
+
