@@ -2401,6 +2401,101 @@
       "search_intent": "informational/pattern",
       "approved_by": "owner",
       "approved_at": "2026-11-28"
+    },
+    {
+      "primary": "newborn blanket crochet pattern",
+      "secondary": [
+        "crochet newborn blanket",
+        "easy baby blanket crochet pattern",
+        "crochet baby blanket for beginners"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "monthly_searches": 33100,
+      "organic_difficulty": 23,
+      "metric_type": "Ubersuggest estimated Google SEO difficulty and volume; not independently SERP-verified",
+      "source_note": "Ubersuggest US English keyword suggestions, location 2840, pulled 2026-12-01. Ubersuggest SEO difficulty KD 23, monthly searches 33100 (tool estimates, not Google data). Owner asked to add keywords with difficulty under 30. Live SERP review and intent check still required before publication.",
+      "search_intent": "informational/pattern",
+      "approved_by": "owner",
+      "approved_at": "2026-12-01"
+    },
+    {
+      "primary": "crochet pattern bag",
+      "secondary": [
+        "crochet bag pattern easy",
+        "easy crochet bag for beginners",
+        "crochet tote bag pattern"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "monthly_searches": 18100,
+      "organic_difficulty": 23,
+      "metric_type": "Ubersuggest estimated Google SEO difficulty and volume; not independently SERP-verified",
+      "source_note": "Ubersuggest US English keyword suggestions, location 2840, pulled 2026-12-01. Ubersuggest SEO difficulty KD 23, monthly searches 18100 (tool estimates, not Google data). Owner asked to add keywords with difficulty under 30. Live SERP review and intent check still required before publication.",
+      "search_intent": "informational/pattern",
+      "approved_by": "owner",
+      "approved_at": "2026-12-01"
+    },
+    {
+      "primary": "crochet pattern flower",
+      "secondary": [
+        "easy crochet flower pattern",
+        "crochet flower for beginners",
+        "simple crochet flower tutorial"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "monthly_searches": 14800,
+      "organic_difficulty": 29,
+      "metric_type": "Ubersuggest estimated Google SEO difficulty and volume; not independently SERP-verified",
+      "source_note": "Ubersuggest US English keyword suggestions, location 2840, pulled 2026-12-01. Ubersuggest SEO difficulty KD 29, monthly searches 14800 (tool estimates, not Google data). Owner asked to add keywords with difficulty under 30. Live SERP review and intent check still required before publication.",
+      "search_intent": "informational/pattern",
+      "approved_by": "owner",
+      "approved_at": "2026-12-01"
+    },
+    {
+      "primary": "amigurumi",
+      "secondary": [
+        "amigurumi for beginners",
+        "easy amigurumi patterns",
+        "what is amigurumi"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "monthly_searches": 33100,
+      "organic_difficulty": 26,
+      "metric_type": "Ubersuggest estimated Google SEO difficulty and volume; not independently SERP-verified",
+      "source_note": "Ubersuggest US English keyword suggestions, location 2840, pulled 2026-12-01. Ubersuggest SEO difficulty KD 26, monthly searches 33100 (tool estimates, not Google data). Owner asked to add keywords with difficulty under 30. Live SERP review and intent check still required before publication.",
+      "search_intent": "informational/pattern",
+      "approved_by": "owner",
+      "approved_at": "2026-12-01"
+    },
+    {
+      "primary": "crochet pattern for a blanket",
+      "secondary": [
+        "easy crochet blanket pattern",
+        "beginner crochet blanket pattern",
+        "simple crochet blanket pattern"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "monthly_searches": 49500,
+      "organic_difficulty": 26,
+      "metric_type": "Ubersuggest estimated Google SEO difficulty and volume; not independently SERP-verified",
+      "source_note": "Ubersuggest US English keyword suggestions, location 2840, pulled 2026-12-01. Ubersuggest SEO difficulty KD 26, monthly searches 49500 (tool estimates, not Google data). Owner asked to add keywords with difficulty under 30. Live SERP review and intent check still required before publication.",
+      "search_intent": "informational/pattern",
+      "approved_by": "owner",
+      "approved_at": "2026-12-01"
     }
   ],
   "keyword_strategy": {
