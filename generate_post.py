@@ -238,17 +238,41 @@ def main():
         # keywords with explicit easy/low-difficulty evidence.
         return (3, 0, {"high": 0, "medium": 1}.get(item.get("research_priority"), 2))
 
-    # Choose the easiest evidenced keyword first; preserve priority only as a tie-breaker.
+    # A four-post editorial queue takes precedence on its scheduled Pakistan dates.
+    # Once all queued topics are published, normal easiest-keyword automation resumes.
+    queue_path = ROOT / "priority_topics.json"
+    priority_queue = json.loads(queue_path.read_text(encoding="utf-8")) if queue_path.exists() else {"topics": []}
+    local_today = datetime.datetime.now(datetime.timezone.utc).astimezone(
+        datetime.timezone(datetime.timedelta(hours=5))
+    ).date().isoformat()
+    priority_item = next((
+        item for item in priority_queue.get("topics", [])
+        if item.get("status", "pending") == "pending"
+        and item.get("publish_on", "9999-12-31") <= local_today
+        and normalize_keyword(item.get("primary")) not in used
+    ), None)
+
+    # Normal automation remains sorted by the easiest evidenced keyword.
     candidates.sort(key=keyword_ease_rank)
-    if not candidates:
-        raise RuntimeError(
-            "SAFE STOP: No unused keyword is verified or owner-approved. "
-            "No article was generated or published. Verify a keyword first "
-            "(organic_difficulty 0-30, source, checked_at, monthly_searches, "
-            "search_intent, and serp_review=true)."
-        )
-    keyword = candidates[0]
-    primary_keyword = keyword["primary"]
+    if priority_item:
+        keyword = {
+            "primary": priority_item["primary"],
+            "secondary": priority_item.get("secondary", []),
+            "status": "approved",
+            "approved_by": "owner",
+            "approved_at": priority_item.get("approved_at", local_today),
+            "source_note": "Owner-approved temporary four-article Pinterest editorial queue."
+        }
+        print(f"Priority editorial queue: {priority_item['primary']} (scheduled {priority_item['publish_on']})")
+    else:
+        if not candidates:
+            raise RuntimeError(
+                "SAFE STOP: No unused keyword is verified or owner-approved. "
+                "No article was generated or published. Verify a keyword first "
+                "(organic_difficulty 0-30, source, checked_at, monthly_searches, "
+                "search_intent, and serp_review=true)."
+            )
+        keyword = candidates[0]
     secondary_keywords = keyword.get("secondary", [])
     # Affiliate (Buy Now) links come only from affiliate_links.json and are inserted by code, never written by the AI.
     affiliate_picks = pick_links(primary_keyword, secondary_keywords, history.get("used", []))
@@ -470,6 +494,17 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
         "affiliate_ids": [link["id"] for link in affiliate_picks]
     })
     history_path.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    # Mark a queued topic complete only after the article, blog card, sitemap and history are written.
+    if priority_item:
+        for item in priority_queue.get("topics", []):
+            if item.get("primary") == priority_item.get("primary") and item.get("status", "pending") == "pending":
+                item["status"] = "published"
+                item["published_file"] = filename
+                item["published_at"] = published_at
+                break
+        queue_path.write_text(json.dumps(priority_queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
     print(f"Created post {post_number}: {filename}; primary keyword: {primary_keyword}; image: none (added manually later); sitemap updated.")
 
 if __name__ == "__main__":
