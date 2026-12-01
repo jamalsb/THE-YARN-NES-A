@@ -188,7 +188,11 @@ def main():
         raise RuntimeError("keyword_bank.json is missing.")
     bank = json.loads(bank_path.read_text(encoding="utf-8"))
     history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {"used": []}
-    used = {item.get("primary", "").strip().lower() for item in history.get("used", [])}
+    def normalize_keyword(value):
+        return re.sub(r"\\s+", " ", str(value or "").strip().lower())
+
+    # A primary keyword is a one-time target: once recorded in history, it is never selected again.
+    used = {normalize_keyword(item.get("primary")) for item in history.get("used", [])}
     def is_verified(item):
         evidence = item.get("verification") or {}
         difficulty = evidence.get("organic_difficulty")
@@ -212,8 +216,30 @@ def main():
         item for item in bank.get("keywords", [])
         if item.get("primary", "").strip().lower() not in used and (is_verified(item) or is_approved(item))
     ]
-    # Stable sort: high-priority keywords first, otherwise keep the bank order.
-    candidates.sort(key=lambda item: {"high": 0, "medium": 1}.get(item.get("research_priority"), 2))
+    def keyword_ease_rank(item):
+        evidence = item.get("verification") or {}
+        difficulty = evidence.get("organic_difficulty")
+
+        # Verified organic difficulty is the strongest signal: lower difficulty comes first.
+        if isinstance(difficulty, (int, float)) and 0 <= difficulty <= 100:
+            return (0, float(difficulty), {"high": 0, "medium": 1}.get(item.get("research_priority"), 2))
+
+        # For owner-approved but not fully verified entries, use only an explicitly recorded
+        # organic SEO KD value or an explicit "KD Easy" note. Ignore YouTube competition
+        # scores, advertiser competition, and unverified volume as ranking-difficulty evidence.
+        note = str(item.get("source_note") or "")
+        kd_match = re.search(r"\\b(?:organic\\s+)?(?:keyword\\s+difficulty|KD)\\s*[:=]?\\s*(\\d{1,2})\\b", note, re.I)
+        if kd_match:
+            return (1, int(kd_match.group(1)), {"high": 0, "medium": 1}.get(item.get("research_priority"), 2))
+        if re.search(r"\\bKD\\s*[:=]?\\s*easy\\b|\\breported\\s+easy\\b|\\buser\\s+reported\\s+easy\\b", note, re.I):
+            return (2, 0, {"high": 0, "medium": 1}.get(item.get("research_priority"), 2))
+
+        # No reliable difficulty evidence: keep approved items eligible, but place them after
+        # keywords with explicit easy/low-difficulty evidence.
+        return (3, 0, {"high": 0, "medium": 1}.get(item.get("research_priority"), 2))
+
+    # Choose the easiest evidenced keyword first; preserve priority only as a tie-breaker.
+    candidates.sort(key=keyword_ease_rank)
     if not candidates:
         raise RuntimeError(
             "SAFE STOP: No unused keyword is verified or owner-approved. "
