@@ -214,7 +214,7 @@ def main():
         )
     candidates = [
         item for item in bank.get("keywords", [])
-        if item.get("primary", "").strip().lower() not in used and (is_verified(item) or is_approved(item))
+        if normalize_keyword(item.get("primary")) not in used and (is_verified(item) or is_approved(item))
     ]
     def keyword_ease_rank(item):
         evidence = item.get("verification") or {}
