@@ -189,7 +189,7 @@ def main():
     bank = json.loads(bank_path.read_text(encoding="utf-8"))
     history = json.loads(history_path.read_text(encoding="utf-8")) if history_path.exists() else {"used": []}
     def normalize_keyword(value):
-        return re.sub(r"\\s+", " ", str(value or "").strip().lower())
+        return " ".join(str(value or "").strip().lower().split())
 
     # A primary keyword is a one-time target: once recorded in history, it is never selected again.
     used = {normalize_keyword(item.get("primary")) for item in history.get("used", [])}
@@ -228,10 +228,10 @@ def main():
         # organic SEO KD value or an explicit "KD Easy" note. Ignore YouTube competition
         # scores, advertiser competition, and unverified volume as ranking-difficulty evidence.
         note = str(item.get("source_note") or "")
-        kd_match = re.search(r"\\b(?:organic\\s+)?(?:keyword\\s+difficulty|KD)\\s*[:=]?\\s*(\\d{1,2})\\b", note, re.I)
+        kd_match = re.search(r"KD *[:=]? *([0-9]{1,2})", note, re.I)
         if kd_match:
             return (1, int(kd_match.group(1)), {"high": 0, "medium": 1}.get(item.get("research_priority"), 2))
-        if re.search(r"\\bKD\\s*[:=]?\\s*easy\\b|\\breported\\s+easy\\b|\\buser\\s+reported\\s+easy\\b", note, re.I):
+        if re.search(r"KD *[:=]? *easy|reported easy|user reported easy", note, re.I):
             return (2, 0, {"high": 0, "medium": 1}.get(item.get("research_priority"), 2))
 
         # No reliable difficulty evidence: keep approved items eligible, but place them after
