@@ -9,9 +9,11 @@
         "how to crochet a bunny"
       ],
       "publish_on": "2026-12-01",
-      "status": "pending",
+      "status": "published",
       "approved_at": "2026-12-01",
-      "source_note": "Selected from Pinterest email topic; Etsy keyword signal was consulted, not Google volume."
+      "source_note": "Selected from Pinterest email topic; Etsy keyword signal was consulted, not Google volume.",
+      "published_file": "easy-crochet-bunny-pattern-for-beginners.html",
+      "published_at": "2026-12-01T23:41:21Z"
     },
     {
       "primary": "crochet baby toys",
