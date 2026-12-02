@@ -23,9 +23,11 @@
         "crochet toys for babies"
       ],
       "publish_on": "2026-12-01",
-      "status": "pending",
+      "status": "published",
       "approved_at": "2026-12-01",
-      "source_note": "Selected from Pinterest email topic; Amazon keyword estimate was consulted, not Google volume."
+      "source_note": "Selected from Pinterest email topic; Amazon keyword estimate was consulted, not Google volume.",
+      "published_file": "crochet-baby-toys.html",
+      "published_at": "2026-12-02T11:40:35Z"
     },
     {
       "primary": "crochet baby play mat",
