@@ -463,6 +463,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 <meta property="og:url" content="{canonical_url}">
 <meta property="og:image" content="{image_url}">
 <meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{article_json}</script>
 <script type="application/ld+json">{breadcrumb_json}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
