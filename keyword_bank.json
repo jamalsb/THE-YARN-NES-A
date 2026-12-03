@@ -2506,7 +2506,16 @@
       "research_priority": "high",
       "source_note": "Semrush US database checked 2026-12-03; Search volume: 720/month; KD: 15; CPC: $0.14; advertiser competition: 0.32. KD is organic keyword difficulty.",
       "approved_by": "owner",
-      "approved_at": "2026-12-03"
+      "approved_at": "2026-12-03",
+      "metrics": {
+        "source": "Semrush",
+        "checked_at": "2026-12-03",
+        "country": "US",
+        "monthly_searches": 720,
+        "organic_difficulty": 15,
+        "cpc_usd": 0.14,
+        "advertiser_competition": 0.32
+      }
     },
     {
       "primary": "crochet projects for beginners",
@@ -2517,7 +2526,16 @@
       "research_priority": "high",
       "source_note": "Semrush US database checked 2026-12-03; Search volume: 1300/month; KD: 17; CPC: $0.44; advertiser competition: 0.41. KD is organic keyword difficulty.",
       "approved_by": "owner",
-      "approved_at": "2026-12-03"
+      "approved_at": "2026-12-03",
+      "metrics": {
+        "source": "Semrush",
+        "checked_at": "2026-12-03",
+        "country": "US",
+        "monthly_searches": 1300,
+        "organic_difficulty": 17,
+        "cpc_usd": 0.44,
+        "advertiser_competition": 0.41
+      }
     },
     {
       "primary": "crochet christmas ornaments",
@@ -2528,7 +2546,16 @@
       "research_priority": "high",
       "source_note": "Semrush US database checked 2026-12-03; Search volume: 6600/month; KD: 28; CPC: $0.11; advertiser competition: 1.00. KD is organic keyword difficulty.",
       "approved_by": "owner",
-      "approved_at": "2026-12-03"
+      "approved_at": "2026-12-03",
+      "metrics": {
+        "source": "Semrush",
+        "checked_at": "2026-12-03",
+        "country": "US",
+        "monthly_searches": 6600,
+        "organic_difficulty": 28,
+        "cpc_usd": 0.11,
+        "advertiser_competition": 1
+      }
     }
   ],
   "keyword_strategy": {
