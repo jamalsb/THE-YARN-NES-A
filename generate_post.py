@@ -237,25 +237,32 @@ def main():
     ]
     def keyword_ease_rank(item):
         evidence = item.get("verification") or {}
+        metrics = item.get("metrics") or {}
         difficulty = evidence.get("organic_difficulty")
+        if not isinstance(difficulty, (int, float)):
+            difficulty = metrics.get("organic_difficulty")
+        volume = metrics.get("monthly_searches")
+        if not isinstance(volume, (int, float)):
+            volume = 0
+        volume_rank = -float(volume)
+        priority_rank = {"high": 0, "medium": 1}.get(item.get("research_priority"), 2)
 
-        # Verified organic difficulty is the strongest signal: lower difficulty comes first.
+        # Verified/recorded organic KD ranks first; when KD ties, higher monthly search volume wins.
         if isinstance(difficulty, (int, float)) and 0 <= difficulty <= 100:
-            return (0, float(difficulty), {"high": 0, "medium": 1}.get(item.get("research_priority"), 2))
+            return (0, float(difficulty), volume_rank, priority_rank)
 
-        # For owner-approved but not fully verified entries, use only an explicitly recorded
-        # organic SEO KD value or an explicit "KD Easy" note. Ignore YouTube competition
-        # scores, advertiser competition, and unverified volume as ranking-difficulty evidence.
+        # For owner-approved entries without structured metrics, use only an explicitly recorded
+        # organic SEO KD value or an explicit "KD Easy" note. Advertiser competition is not SEO KD.
         note = str(item.get("source_note") or "")
         kd_match = re.search(r"KD *[:=]? *([0-9]{1,2})", note, re.I)
         if kd_match:
-            return (1, int(kd_match.group(1)), {"high": 0, "medium": 1}.get(item.get("research_priority"), 2))
+            return (1, int(kd_match.group(1)), volume_rank, priority_rank)
         if re.search(r"KD *[:=]? *easy|reported easy|user reported easy", note, re.I):
-            return (2, 0, {"high": 0, "medium": 1}.get(item.get("research_priority"), 2))
+            return (2, 0, volume_rank, priority_rank)
 
         # No reliable difficulty evidence: keep approved items eligible, but place them after
         # keywords with explicit easy/low-difficulty evidence.
-        return (3, 0, {"high": 0, "medium": 1}.get(item.get("research_priority"), 2))
+        return (3, 0, volume_rank, priority_rank)
 
     # A four-post editorial queue takes precedence on its scheduled Pakistan dates.
     # Once all queued topics are published, normal easiest-keyword automation resumes.
