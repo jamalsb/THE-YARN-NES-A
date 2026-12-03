@@ -2,6 +2,14 @@
   "note": "Temporary four-article Pinterest editorial queue. Publish one queued topic per scheduled workflow run. The normal easiest-unused-keyword auto-blog resumes automatically after all four are published. Dates use Pakistan time (UTC+05:00).",
   "topics": [
     {
+      "primary": "easy crochet gifts",
+      "secondary": [],
+      "publish_on": "2026-12-03",
+      "status": "pending",
+      "approved_at": "2026-12-03",
+      "source_note": "Owner-approved from Semrush US keyword research: 720 monthly searches, organic KD 15, CPC $0.14. First priority for the 2026-12-03 automated article."
+    },
+    {
       "primary": "easy crochet bunny pattern for beginners",
       "secondary": [
         "crochet bunny pattern",
