@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "jamalsb/THE-YARN-NES-A",
   "site": "https://www.theyarnnest.shop/",
-  "last_checked_on": "2026-12-02",
+  "last_checked_on": "2026-12-03",
   "checked_posts": [
     {
       "published_at": "2026-12-01T02:51:22Z",
@@ -39,10 +39,26 @@
       "canonical_url": "https://www.theyarnnest.shop/easy-crochet-bunny-pattern-for-beginners",
       "repository_sitemap": "present",
       "live_public_sitemap": "not_confirmed",
+      "live_url_http_status": "not_verified_public_fetch_unavailable; Google page fetch SUCCESSFUL",
+      "google_url_inspection": "completed_by_api_2026-12-03",
+      "google_index_status": "indexed",
+      "action_needed": "No indexing request needed; Google indexed the page and selected canonical matches declared. Verify live public sitemap and direct browser access.",
+      "last_crawl_time": "2026-12-02T12:17:41Z",
+      "last_checked_on": "2026-12-03"
+    },
+    {
+      "published_at": "2026-12-02T11:40:35Z",
+      "title": "Crochet Baby Toys: A Safe, Simple Guide for New Crafters",
+      "file": "crochet-baby-toys.html",
+      "canonical_url": "https://www.theyarnnest.shop/crochet-baby-toys",
+      "repository_sitemap": "present",
+      "live_public_sitemap": "not_confirmed",
       "live_url_http_status": "not_verified_public_fetch_unavailable",
-      "google_url_inspection": "not_confirmed_2026-12-02_no_search_console_account_visible",
-      "google_index_status": "unknown",
-      "action_needed": "Connect the verified Search Console property, inspect this exact canonical URL, run Test Live URL and request indexing if available; verify the deployed public sitemap contains this URL."
+      "google_url_inspection": "completed_by_api_2026-12-03",
+      "google_index_status": "unknown_to_google",
+      "last_crawl_time": null,
+      "action_needed": "Check that the deployed URL is accessible and canonical is correct; then allow discovery/crawl and recheck URL Inspection. Verify live public sitemap.",
+      "last_checked_on": "2026-12-03"
     }
   ],
   "sitemap_observations": {
@@ -50,37 +66,35 @@
     "google_search_console_apex_sitemap_last_downloaded": "2026-11-30T04:07:43.365Z",
     "both_last_downloads_precede_the_two_latest_posts": true,
     "note": "Repository sitemap inclusion is confirmed. Live public sitemap fetch, current direct URL response, and fresh Google index status are not confirmed. Sitemap submission/download is not URL Inspection and is not proof of indexing.",
-    "checked_on": "2026-12-02",
+    "checked_on": "2026-12-03",
     "repository_sitemap_contains_latest_two": true,
     "latest_two_urls": [
-      "https://www.theyarnnest.shop/easy-crochet-bunny-pattern-for-beginners",
-      "https://www.theyarnnest.shop/crochet-triangle-shawl-pattern"
+      "https://www.theyarnnest.shop/crochet-baby-toys",
+      "https://www.theyarnnest.shop/easy-crochet-bunny-pattern-for-beginners"
     ],
-    "live_public_sitemap": "not_confirmed_public_fetch_unavailable",
-    "search_console_access": "OpenSEO Search Console site listing returned zero connected Google accounts on 2026-12-02; no new API inspection or indexing request was possible.",
+    "live_public_sitemap": "not_confirmed_web_fetch_unavailable_2026-12-03",
+    "search_console_access": "Connected verified site-owner account; property sc-domain:theyarnnest.shop; URL Inspection API successfully queried 2026-12-03.",
     "live_blog_listing_observation": "Public blog page could be read from a crawler snapshot crawled two days earlier; it listed posts only through 2026-11-29 and did not yet show the 2026-12-01 posts. Because this is an old crawl snapshot, it is not proof that the current live page is missing them.",
-    "direct_url_observation": "Direct public fetches of both latest canonical URLs were unavailable in this run; do not classify them as 404 or broken based on tool fetch failure."
+    "direct_url_observation": "Public direct fetch through web tool unavailable for both URLs; Bunny's Google inspection reports PAGE_FETCH_STATE_SUCCESSFUL; Baby Toys remains unknown to Google."
   },
   "limitations": [
-    "No Google Search Console accounts were visible in the connected OpenSEO project on 2026-12-02, so no fresh URL Inspection or Request Indexing action could be performed.",
-    "The public crawler could read the homepage and blog listing, but its blog listing snapshot was crawled two days earlier and is not a current live-state guarantee.",
-    "Direct public fetches of the two latest canonical URLs and the live sitemap were unavailable in this run; this does not establish a 404 or broken URL.",
-    "Google's Indexing API is not appropriate for ordinary blog posts; use Search Console URL Inspection and Request indexing where available."
+    "Live public sitemap and direct page URLs could not be fetched by the web tool in this run; this does not prove a 404.",
+    "Google Search Console URL Inspection reads existing index status and does not run a live URL test or request indexing."
   ],
   "latest_run": {
-    "checked_on": "2026-12-02",
+    "checked_on": "2026-12-03",
     "newest_posts": [
       {
-        "url": "https://www.theyarnnest.shop/easy-crochet-bunny-pattern-for-beginners",
-        "published_at": "2026-12-01T23:41:21Z",
+        "url": "https://www.theyarnnest.shop/crochet-baby-toys",
+        "published_at": "2026-12-02T11:40:35Z",
         "new_since_previous_run": true
       },
       {
-        "url": "https://www.theyarnnest.shop/crochet-triangle-shawl-pattern",
-        "published_at": "2026-12-01T02:51:22Z",
+        "url": "https://www.theyarnnest.shop/easy-crochet-bunny-pattern-for-beginners",
+        "published_at": "2026-12-01T23:41:21Z",
         "new_since_previous_run": false
       }
     ],
-    "note": "The triangle shawl URL was already recorded on 2026-12-01 and is shown again only as the second-newest post status, not as a new post."
+    "note": "Crochet Baby Toys is the newly identified newest post. Bunny was already recorded and is included only as the second-newest post with refreshed Google index status."
   }
 }
