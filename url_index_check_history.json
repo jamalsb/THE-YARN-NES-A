@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "jamalsb/THE-YARN-NES-A",
   "site": "https://www.theyarnnest.shop/",
-  "last_checked_on": "2026-12-03",
+  "last_checked_on": "2026-12-04",
   "checked_posts": [
     {
       "published_at": "2026-12-01T02:51:22Z",
@@ -59,42 +59,72 @@
       "last_crawl_time": null,
       "action_needed": "Check that the deployed URL is accessible and canonical is correct; then allow discovery/crawl and recheck URL Inspection. Verify live public sitemap.",
       "last_checked_on": "2026-12-03"
+    },
+    {
+      "published_at": "2026-12-03T16:20:00Z",
+      "title": "How to Crochet a Parandi (Paranda): Easy Beginner Guide",
+      "file": "how-to-crochet-a-parandi.html",
+      "canonical_url": "https://www.theyarnnest.shop/how-to-crochet-a-parandi",
+      "repository_sitemap": "present",
+      "live_public_sitemap": "confirmed_by_google_url_inspection_sitemap_reference",
+      "live_url_http_status": "direct_public_fetch_unavailable; google_page_fetch_SUCCESSFUL",
+      "google_url_inspection": "completed_by_api_2026-12-04",
+      "google_index_status": "indexed",
+      "last_crawl_time": "2026-12-03T23:10:57Z",
+      "google_selected_canonical_matches_declared": true,
+      "action_needed": "No indexing request needed. URL appears in Google's sitemap reference and is indexed; direct current browser fetch unavailable. Add the published post to keyword_history.json because it is currently missing there.",
+      "last_checked_on": "2026-12-04"
+    },
+    {
+      "published_at": "2026-12-03T15:44:10Z",
+      "title": "Crochet Baby Play Mat: A Safe, Soft Guide for Nursery Creations",
+      "file": "crochet-baby-play-mat.html",
+      "canonical_url": "https://www.theyarnnest.shop/crochet-baby-play-mat",
+      "repository_sitemap": "present",
+      "live_public_sitemap": "not_confirmed_for_this_exact_url; Google downloaded sitemap 2026-12-03T23:33:32Z",
+      "live_url_http_status": "direct_public_fetch_unavailable; google_page_fetch_SUCCESSFUL",
+      "google_url_inspection": "completed_by_api_2026-12-04",
+      "google_index_status": "indexed",
+      "last_crawl_time": "2026-12-03T22:10:57Z",
+      "google_selected_canonical_matches_declared": true,
+      "action_needed": "No indexing request needed. Verify exact URL membership in current public sitemap when direct fetch is available.",
+      "last_checked_on": "2026-12-04"
     }
   ],
   "sitemap_observations": {
-    "google_search_console_www_sitemap_last_downloaded": "2026-11-29T17:45:09.271Z",
-    "google_search_console_apex_sitemap_last_downloaded": "2026-11-30T04:07:43.365Z",
+    "google_search_console_www_sitemap_last_downloaded": "2026-12-03T23:33:32.357Z",
+    "google_search_console_apex_sitemap_last_downloaded": "2026-12-02T10:04:00.507Z",
     "both_last_downloads_precede_the_two_latest_posts": true,
     "note": "Repository sitemap inclusion is confirmed. Live public sitemap fetch, current direct URL response, and fresh Google index status are not confirmed. Sitemap submission/download is not URL Inspection and is not proof of indexing.",
     "checked_on": "2026-12-03",
     "repository_sitemap_contains_latest_two": true,
     "latest_two_urls": [
-      "https://www.theyarnnest.shop/crochet-baby-toys",
-      "https://www.theyarnnest.shop/easy-crochet-bunny-pattern-for-beginners"
+      "https://www.theyarnnest.shop/how-to-crochet-a-parandi",
+      "https://www.theyarnnest.shop/crochet-baby-play-mat"
     ],
-    "live_public_sitemap": "not_confirmed_web_fetch_unavailable_2026-12-03",
-    "search_console_access": "Connected verified site-owner account; property sc-domain:theyarnnest.shop; URL Inspection API successfully queried 2026-12-03.",
+    "live_public_sitemap": "Google downloaded www sitemap successfully on 2026-12-03T23:33:32Z; exact membership confirmed for parandi via URL Inspection sitemap reference; exact membership for play mat not exposed in inspection response",
+    "search_console_access": "Connected verified property sc-domain:theyarnnest.shop; URL Inspection API successfully queried 2026-12-04",
     "live_blog_listing_observation": "Public blog page could be read from a crawler snapshot crawled two days earlier; it listed posts only through 2026-11-29 and did not yet show the 2026-12-01 posts. Because this is an old crawl snapshot, it is not proof that the current live page is missing them.",
-    "direct_url_observation": "Public direct fetch through web tool unavailable for both URLs; Bunny's Google inspection reports PAGE_FETCH_STATE_SUCCESSFUL; Baby Toys remains unknown to Google."
+    "direct_url_observation": "Direct public fetch via web tool unavailable; Google's URL Inspection reports PAGE_FETCH_STATE_SUCCESSFUL for both newest URLs."
   },
   "limitations": [
     "Live public sitemap and direct page URLs could not be fetched by the web tool in this run; this does not prove a 404.",
     "Google Search Console URL Inspection reads existing index status and does not run a live URL test or request indexing."
   ],
   "latest_run": {
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "newest_posts": [
       {
-        "url": "https://www.theyarnnest.shop/crochet-baby-toys",
-        "published_at": "2026-12-02T11:40:35Z",
+        "url": "https://www.theyarnnest.shop/how-to-crochet-a-parandi",
+        "published_at": "2026-12-03T16:20:00Z",
         "new_since_previous_run": true
       },
       {
-        "url": "https://www.theyarnnest.shop/easy-crochet-bunny-pattern-for-beginners",
-        "published_at": "2026-12-01T23:41:21Z",
-        "new_since_previous_run": false
+        "url": "https://www.theyarnnest.shop/crochet-baby-play-mat",
+        "published_at": "2026-12-03T15:44:10Z",
+        "new_since_previous_run": true
       }
     ],
-    "note": "Crochet Baby Toys is the newly identified newest post. Bunny was already recorded and is included only as the second-newest post with refreshed Google index status."
+    "note": "Latest two posts by published_at are Parandi and Baby Play Mat. Parandi exists in generated HTML and sitemap but has no matching entry in keyword_history.json; this is flagged for correction."
   }
 }
