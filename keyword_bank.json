@@ -2556,6 +2556,82 @@
         "cpc_usd": 0.11,
         "advertiser_competition": 1
       }
+    },
+    {
+      "primary": "crochet doilies free pattern",
+      "secondary": [
+        "free crochet doily patterns with written instructions",
+        "crochet doily pattern",
+        "easy crochet doily patterns",
+        "crochet lace doilies"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "source_note": "Owner-approved Pinterest recommendation research. US Google Keyword Planner estimate: 2,900 average monthly searches; advertiser competition LOW (index 6/100), CPC $0.47. Advertiser competition is not organic SEO difficulty; organic KD and live US SERP review remain unverified.",
+      "editorial_note": "Priority article for 2026-12-04. Create original, accurate doily guidance and clearly label any original pattern; do not copy an existing designer pattern.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-04"
+    },
+    {
+      "primary": "crochet tissue box cover free pattern",
+      "secondary": [
+        "crochet tissue box cover",
+        "crochet pattern for tissue box cover",
+        "tissue box cover crochet free pattern",
+        "crochet home decor"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "source_note": "Owner-approved Pinterest recommendation research. US Google Keyword Planner estimate: 260 average monthly searches; advertiser competition LOW (index 0/100), CPC $0.23. Advertiser competition is not organic SEO difficulty; organic KD and live US SERP review remain unverified.",
+      "editorial_note": "Second priority article for 2026-12-04. Give practical sizing and construction guidance; do not claim a tested pattern unless actually tested.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-04"
+    },
+    {
+      "primary": "crochet bauble ornament",
+      "secondary": [
+        "crochet Christmas bauble",
+        "crochet bauble pattern",
+        "crochet Christmas ornament pattern"
+      ],
+      "status": "unverified",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "medium",
+      "source_note": "Pinterest recommendation. Exact US Google monthly volume and organic difficulty not yet confirmed; retain as a research candidate.",
+      "editorial_note": "Seasonal Christmas ornament idea. Verify exact search intent, US volume, organic difficulty and SERP before approval."
+    },
+    {
+      "primary": "african flower Christmas bell crochet",
+      "secondary": [
+        "african flower granny square",
+        "crochet Christmas bell pattern",
+        "African flower crochet motif"
+      ],
+      "status": "unverified",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "medium",
+      "source_note": "Pinterest recommendation. Related seed 'african flower granny square' showed 880 US monthly searches with HIGH advertiser competition (index 78/100); this is not the exact phrase and is not organic SEO difficulty.",
+      "editorial_note": "Keep as a separate seasonal candidate. Verify exact phrase and search intent before approval."
+    },
+    {
+      "primary": "crochet horse pattern",
+      "secondary": [
+        "amigurumi horse pattern",
+        "crochet horse amigurumi",
+        "crochet horse toy"
+      ],
+      "status": "unverified",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "medium",
+      "source_note": "Pinterest recommendation. Search-volume and advertiser-competition evidence requires a fresh exact-match check; organic SEO difficulty is unverified.",
+      "editorial_note": "Potential amigurumi tutorial or roundup. Check SERP intent and site overlap before approval."
     }
   ],
   "keyword_strategy": {
