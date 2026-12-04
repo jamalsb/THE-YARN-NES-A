@@ -64,6 +64,32 @@
       "status": "pending",
       "approved_at": "2026-12-01",
       "source_note": "Selected from Pinterest email topic; search metrics not verified."
+    },
+    {
+      "primary": "crochet doilies free pattern",
+      "secondary": [
+        "free crochet doily patterns with written instructions",
+        "crochet doily pattern",
+        "easy crochet doily patterns",
+        "crochet lace doilies"
+      ],
+      "publish_on": "2026-12-04",
+      "status": "pending",
+      "approved_at": "2026-12-04",
+      "source_note": "Owner-approved first article from Pinterest recommendations. US Google Keyword Planner: 2,900 monthly searches; LOW advertiser competition, not organic SEO KD."
+    },
+    {
+      "primary": "crochet tissue box cover free pattern",
+      "secondary": [
+        "crochet tissue box cover",
+        "crochet pattern for tissue box cover",
+        "tissue box cover crochet free pattern",
+        "crochet home decor"
+      ],
+      "publish_on": "2026-12-04",
+      "status": "pending",
+      "approved_at": "2026-12-04",
+      "source_note": "Owner-approved second article from Pinterest recommendations. US Google Keyword Planner: 260 monthly searches; LOW advertiser competition, not organic SEO KD."
     }
   ]
 }
