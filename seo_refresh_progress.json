@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "last_updated": "2026-12-05",
-  "next_queue_position": 4,
-  "next_queue_item": "what-is-worsted-weight-yarn.html",
+  "next_queue_position": 6,
+  "next_queue_item": "scrap-yarn-crochet-projects.html",
   "queue_order": [
     "how-to-crochet-a-blanket-for-beginners.html",
     "easy-crochet-christmas-ornaments.html",
@@ -45,12 +45,41 @@
       "date": "2026-12-05",
       "commit_sha": "5301b2d8478f02f56996f659bb48d2f20cc2131e",
       "verification_status": "github_commit_and_refetch_verified; pages_build_success; cloudflare_worker_deployment_pending; public_url_still_serving_previous_content_at_check"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/what-is-worsted-weight-yarn",
+      "slug": "what-is-worsted-weight-yarn",
+      "title": "What Is Worsted Weight Yarn? A Complete Beginner’s Guide",
+      "primary_query_cluster": [
+        "worsted weight yarn",
+        "what is worsted weight yarn",
+        "category 4 yarn",
+        "worsted vs DK"
+      ],
+      "date": "2026-12-05",
+      "commit_sha": "64025d97746e9946469701e074668923a4fe1684",
+      "verification_status": "GitHub file commit verified; awaiting final re-fetch and public deployment check"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/easy-yarn-crafts-for-beginners",
+      "slug": "easy-yarn-crafts-for-beginners",
+      "title": "Easy Yarn Crafts for Beginners: 10 Simple Projects to Try",
+      "primary_query_cluster": [
+        "easy yarn crafts for beginners",
+        "yarn crafts",
+        "easy things to make with yarn",
+        "yarn crafts without tools"
+      ],
+      "date": "2026-12-05",
+      "commit_sha": "6106b8a78b0bcf61d6528b2b5a6632eeae8c7a25",
+      "verification_status": "GitHub file commit verified; awaiting final re-fetch and public deployment check"
     }
   ],
   "notes": [
     "The original blanket refresh was supplied by the owner as completed under commit 282bcc318f148db80c48fa4c7d3b58652cb03e27; that commit was verified in GitHub history.",
     "Christmas ornament image file exists in the repository and was visually inspected; the article's existing AliExpress affiliate URL was preserved. No new product card was added because no exact product image was verified.",
     "The border article's existing hero image and affiliate URL were preserved; no new image or product card was introduced.",
-    "Refresh commit 5301b2d8478f02f56996f659bb48d2f20cc2131e was verified by re-fetching both article files and sitemap from main. GitHub Pages build for this commit completed successfully, but the Cloudflare Worker deployment list still showed the prior deployment at 2026-12-05T02:38:15Z and public URLs were still serving pre-refresh content at verification time."
+    "Refresh commit 5301b2d8478f02f56996f659bb48d2f20cc2131e was verified by re-fetching both article files and sitemap from main. GitHub Pages build for this commit completed successfully, but the Cloudflare Worker deployment list still showed the prior deployment at 2026-12-05T02:38:15Z and public URLs were still serving pre-refresh content at verification time.",
+    "2026-12-05 refresh: Worsted-weight guide and Easy Yarn Crafts guide refreshed from Search Console query opportunities. Last 7 complete days showed 57 impressions / average position 18.16 for Easy Yarn Crafts; the current repository Worsted page had no matching canonical URL rows in the sampled report, while a legacy Shopify yarn-selection URL had 39 impressions / average position 6.97 and is not the current repo article URL. Semrush API returned 403 API UNITS BALANCE IS ZERO, so no fresh Semrush volume/KD is claimed. AliExpress product listings were reviewed through third-party indexers, but user's affiliate-program eligibility could not be verified; no new product cards or affiliate links were added."
   ]
 }
