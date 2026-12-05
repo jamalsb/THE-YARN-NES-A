@@ -58,7 +58,7 @@
       ],
       "date": "2026-12-05",
       "commit_sha": "64025d97746e9946469701e074668923a4fe1684",
-      "verification_status": "GitHub file commit verified; awaiting final re-fetch and public deployment check"
+      "verification_status": "github_main_commit_and_refetch_verified; canonical_and_sitemap_verified; existing_hero_image_and_alt_text_checked; public_url_returns_200_but_serves_pre-refresh_content; latest_cloudflare_worker_deployment_2026-12-05T03:20:13Z_predates_refresh_commits_2026-12-05T03:36:07Z_and_03:36:10Z"
     },
     {
       "url": "https://www.theyarnnest.shop/easy-yarn-crafts-for-beginners",
@@ -72,7 +72,7 @@
       ],
       "date": "2026-12-05",
       "commit_sha": "6106b8a78b0bcf61d6528b2b5a6632eeae8c7a25",
-      "verification_status": "GitHub file commit verified; awaiting final re-fetch and public deployment check"
+      "verification_status": "github_main_commit_and_refetch_verified; canonical_and_sitemap_verified; existing_hero_image_and_alt_text_checked; public_url_returns_200_but_serves_pre-refresh_content; latest_cloudflare_worker_deployment_2026-12-05T03:20:13Z_predates_refresh_commits_2026-12-05T03:36:07Z_and_03:36:10Z"
     }
   ],
   "notes": [
@@ -80,6 +80,7 @@
     "Christmas ornament image file exists in the repository and was visually inspected; the article's existing AliExpress affiliate URL was preserved. No new product card was added because no exact product image was verified.",
     "The border article's existing hero image and affiliate URL were preserved; no new image or product card was introduced.",
     "Refresh commit 5301b2d8478f02f56996f659bb48d2f20cc2131e was verified by re-fetching both article files and sitemap from main. GitHub Pages build for this commit completed successfully, but the Cloudflare Worker deployment list still showed the prior deployment at 2026-12-05T02:38:15Z and public URLs were still serving pre-refresh content at verification time.",
-    "2026-12-05 refresh: Worsted-weight guide and Easy Yarn Crafts guide refreshed from Search Console query opportunities. Last 7 complete days showed 57 impressions / average position 18.16 for Easy Yarn Crafts; the current repository Worsted page had no matching canonical URL rows in the sampled report, while a legacy Shopify yarn-selection URL had 39 impressions / average position 6.97 and is not the current repo article URL. Semrush API returned 403 API UNITS BALANCE IS ZERO, so no fresh Semrush volume/KD is claimed. AliExpress product listings were reviewed through third-party indexers, but user's affiliate-program eligibility could not be verified; no new product cards or affiliate links were added."
+    "2026-12-05 refresh: Worsted-weight guide and Easy Yarn Crafts guide refreshed from Search Console query opportunities. Last 7 complete days showed 57 impressions / average position 18.16 for Easy Yarn Crafts; the current repository Worsted page had no matching canonical URL rows in the sampled report, while a legacy Shopify yarn-selection URL had 39 impressions / average position 6.97 and is not the current repo article URL. Semrush API returned 403 API UNITS BALANCE IS ZERO, so no fresh Semrush volume/KD is claimed. AliExpress product listings were reviewed through third-party indexers, but user's affiliate-program eligibility could not be verified; no new product cards or affiliate links were added.",
+    "Final deployment check for the Dec 5 refreshes: GitHub main contains both updated HTML files and sitemap dates; public URLs returned readable pages but still served the pre-refresh content at 2026-12-05 08:34 PKT. Cloudflare Worker deployment list's newest deployment was 2026-12-05T03:20:13Z, before the two article commits at 03:36:07Z and 03:36:10Z. Do not claim the refreshed content is live until a later Worker deployment and public-page recheck confirm it."
   ]
 }
