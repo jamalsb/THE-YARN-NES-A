@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "last_updated": "2026-12-05",
+  "next_queue_position": 4,
+  "next_queue_item": "what-is-worsted-weight-yarn.html",
+  "queue_order": [
+    "how-to-crochet-a-blanket-for-beginners.html",
+    "easy-crochet-christmas-ornaments.html",
+    "how-to-make-a-crochet-border-for-a-blanket.html",
+    "what-is-worsted-weight-yarn.html",
+    "easy-yarn-crafts-for-beginners.html"
+  ],
+  "refreshed_pages": [
+    {
+      "url": "https://www.theyarnnest.shop/how-to-crochet-a-blanket-for-beginners",
+      "slug": "how-to-crochet-a-blanket-for-beginners",
+      "title": "How to Crochet a Blanket for Beginners: Step-by-Step Guide",
+      "primary_query_cluster": "how to crochet a blanket for beginners",
+      "date": "2026-12-04",
+      "commit_sha": "282bcc318f148db80c48fa4c7d3b58652cb03e27",
+      "verification_status": "previously_completed_commit_verified"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/easy-crochet-christmas-ornaments",
+      "slug": "easy-crochet-christmas-ornaments",
+      "title": "Easy Crochet Christmas Ornaments: 5 Beginner Ideas",
+      "primary_query_cluster": [
+        "crochet christmas ornaments",
+        "easy crochet ornaments",
+        "beginner crochet ornaments"
+      ],
+      "date": "2026-12-05",
+      "commit_sha": null,
+      "verification_status": "pending_commit_and_live_verification"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/how-to-make-a-crochet-border-for-a-blanket",
+      "slug": "how-to-make-a-crochet-border-for-a-blanket",
+      "title": "How to Crochet a Blanket Border: Easy Edging Guide",
+      "primary_query_cluster": [
+        "crochet blanket border",
+        "how to crochet a border for a blanket",
+        "easy crochet blanket edging"
+      ],
+      "date": "2026-12-05",
+      "commit_sha": null,
+      "verification_status": "pending_commit_and_live_verification"
+    }
+  ],
+  "notes": [
+    "The original blanket refresh was supplied by the owner as completed under commit 282bcc318f148db80c48fa4c7d3b58652cb03e27; that commit was verified in GitHub history.",
+    "Christmas ornament image file exists in the repository and was visually inspected; the article's existing AliExpress affiliate URL was preserved. No new product card was added because no exact product image was verified.",
+    "The border article's existing hero image and affiliate URL were preserved; no new image or product card was introduced."
+  ]
+}
