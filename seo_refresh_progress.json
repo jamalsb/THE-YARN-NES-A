@@ -30,8 +30,8 @@
         "beginner crochet ornaments"
       ],
       "date": "2026-12-05",
-      "commit_sha": null,
-      "verification_status": "pending_commit_and_live_verification"
+      "commit_sha": "5301b2d8478f02f56996f659bb48d2f20cc2131e",
+      "verification_status": "github_commit_and_refetch_verified; pages_build_success; cloudflare_worker_deployment_pending; public_url_still_serving_previous_content_at_check"
     },
     {
       "url": "https://www.theyarnnest.shop/how-to-make-a-crochet-border-for-a-blanket",
@@ -43,13 +43,14 @@
         "easy crochet blanket edging"
       ],
       "date": "2026-12-05",
-      "commit_sha": null,
-      "verification_status": "pending_commit_and_live_verification"
+      "commit_sha": "5301b2d8478f02f56996f659bb48d2f20cc2131e",
+      "verification_status": "github_commit_and_refetch_verified; pages_build_success; cloudflare_worker_deployment_pending; public_url_still_serving_previous_content_at_check"
     }
   ],
   "notes": [
     "The original blanket refresh was supplied by the owner as completed under commit 282bcc318f148db80c48fa4c7d3b58652cb03e27; that commit was verified in GitHub history.",
     "Christmas ornament image file exists in the repository and was visually inspected; the article's existing AliExpress affiliate URL was preserved. No new product card was added because no exact product image was verified.",
-    "The border article's existing hero image and affiliate URL were preserved; no new image or product card was introduced."
+    "The border article's existing hero image and affiliate URL were preserved; no new image or product card was introduced.",
+    "Refresh commit 5301b2d8478f02f56996f659bb48d2f20cc2131e was verified by re-fetching both article files and sitemap from main. GitHub Pages build for this commit completed successfully, but the Cloudflare Worker deployment list still showed the prior deployment at 2026-12-05T02:38:15Z and public URLs were still serving pre-refresh content at verification time."
   ]
 }
