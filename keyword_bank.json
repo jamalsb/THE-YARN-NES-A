@@ -2632,6 +2632,54 @@
       "research_priority": "medium",
       "source_note": "Pinterest recommendation. Search-volume and advertiser-competition evidence requires a fresh exact-match check; organic SEO difficulty is unverified.",
       "editorial_note": "Potential amigurumi tutorial or roundup. Check SERP intent and site overlap before approval."
+    },
+    {
+      "primary": "crochet flower bouquet",
+      "secondary": [
+        "crochet flower bouquet pattern",
+        "how to crochet a flower bouquet",
+        "crochet flowers for bouquets"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "source_note": "Owner-approved from Pinterest email ideas on 2026-12-07. Search volume and organic keyword difficulty have not been verified.",
+      "editorial_note": "A practical guide to making and arranging individual crochet flowers into a bouquet. Keep distinct from single flower appliques.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-07"
+    },
+    {
+      "primary": "crochet Christmas bell ornaments",
+      "secondary": [
+        "crochet bell ornament pattern",
+        "how to crochet Christmas bells",
+        "handmade crochet Christmas bell decorations"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "source_note": "Owner-approved from Pinterest email ideas on 2026-12-07. Search volume and organic keyword difficulty have not been verified.",
+      "editorial_note": "A focused bell-shaped Christmas ornament tutorial. Do not create a generic Christmas ornament roundup; an older broad Christmas ornaments article exists.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-07"
+    },
+    {
+      "primary": "crochet basket patterns",
+      "secondary": [
+        "easy crochet basket pattern",
+        "crochet storage basket pattern",
+        "how to crochet a sturdy basket"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "source_note": "Owner-approved from Pinterest email ideas on 2026-12-07. Search volume and organic keyword difficulty have not been verified.",
+      "editorial_note": "A useful guide to sturdy crochet basket patterns, shaping, bases, and yarn choices. Check for any new matching post before publishing.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-07"
     }
   ],
   "keyword_strategy": {
