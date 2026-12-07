@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "jamalsb/THE-YARN-NES-A",
   "site": "https://www.theyarnnest.shop/",
-  "last_checked_on": "2026-12-06",
+  "last_checked_on": "2026-12-07",
   "checked_posts": [
     {
       "published_at": "2026-12-01T02:51:22Z",
@@ -111,14 +111,15 @@
       "file": "crochet-tissue-box-cover-free-pattern.html",
       "canonical_url": "https://www.theyarnnest.shop/crochet-tissue-box-cover-free-pattern",
       "repository_sitemap": "present",
-      "live_public_sitemap": "not_confirmed_direct_fetch_unavailable",
-      "live_url_http_status": "not_verified_direct_fetch_unavailable",
-      "google_url_inspection": "completed_by_api_2026-12-06",
-      "google_index_status": "discovered_currently_not_indexed",
-      "last_crawl_time": null,
+      "live_public_sitemap": "not_confirmed_direct_fetch_unavailable; Google inspection cites sitemap",
+      "live_url_http_status": "not_verified_public_fetch_unavailable; Google page fetch SUCCESSFUL",
+      "google_url_inspection": "completed_by_api_2026-12-07",
+      "google_index_status": "indexed",
+      "last_crawl_time": "2026-12-06T06:16:32Z",
       "google_sitemap_reference": "https://www.theyarnnest.shop/sitemap.xml",
-      "action_needed": "Confirm deployed page responds successfully; review internal links and canonical; allow Google to crawl, then re-inspect. Request indexing manually in Search Console if live test permits.",
-      "last_checked_on": "2026-12-06"
+      "action_needed": "No indexing request needed. Verify live sitemap and direct browser response when accessible.",
+      "last_checked_on": "2026-12-07",
+      "google_selected_canonical_matches_declared": true
     },
     {
       "published_at": "2026-12-05T14:13:31Z",
@@ -135,6 +136,20 @@
       "google_sitemap_reference": "https://www.theyarnnest.shop/sitemap.xml",
       "action_needed": "No indexing request needed. Confirm deployed URL and exact live sitemap membership when direct fetch is available.",
       "last_checked_on": "2026-12-06"
+    },
+    {
+      "published_at": "2026-12-06T14:20:30Z",
+      "title": "The Best Crochet Projects for Beginners: What to Make First and Why",
+      "file": "crochet-projects-for-beginners.html",
+      "repository_sitemap": "present",
+      "live_public_sitemap": "not_confirmed_direct_fetch_unavailable",
+      "live_url_http_status": "not_verified_public_fetch_unavailable",
+      "google_url_inspection": "completed_by_api_2026-12-07",
+      "google_index_status": "unknown_to_google",
+      "last_crawl_time": null,
+      "action_needed": "Verify live deployment and public sitemap; confirm page is reachable, then allow Google to discover and crawl it. Request indexing manually in Search Console if a live test is available.",
+      "last_checked_on": "2026-12-07",
+      "canonical_url": "https://www.theyarnnest.shop/crochet-projects-for-beginners"
     }
   ],
   "sitemap_observations": {
@@ -142,35 +157,36 @@
     "google_search_console_apex_sitemap_last_downloaded": "2026-12-02T10:04:00.507Z",
     "both_last_downloads_precede_the_two_latest_posts": true,
     "note": "Repository sitemap inclusion is confirmed. Live public sitemap fetch, current direct URL response, and fresh Google index status are not confirmed. Sitemap submission/download is not URL Inspection and is not proof of indexing.",
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
     "repository_sitemap_contains_latest_two": true,
     "latest_two_urls": [
-      "https://www.theyarnnest.shop/how-to-crochet-a-parandi",
-      "https://www.theyarnnest.shop/crochet-baby-play-mat"
+      "https://www.theyarnnest.shop/crochet-projects-for-beginners",
+      "https://www.theyarnnest.shop/crochet-tissue-box-cover-free-pattern"
     ],
-    "live_public_sitemap": "Direct fetch unavailable in this run; exact membership not confirmed.",
-    "search_console_access": "Connected verified property sc-domain:theyarnnest.shop; URL Inspection API queried 2026-12-06.",
+    "live_public_sitemap": "Direct fetch unavailable; exact membership not confirmed for either URL.",
+    "search_console_access": "Connected verified property sc-domain:theyarnnest.shop; URL Inspection API queried 2026-12-07.",
     "live_blog_listing_observation": "Public blog page could be read from a crawler snapshot crawled two days earlier; it listed posts only through 2026-11-29 and did not yet show the 2026-12-01 posts. Because this is an old crawl snapshot, it is not proof that the current live page is missing them.",
-    "direct_url_observation": "Direct public URL fetch unavailable for both latest posts; do not infer 404."
+    "direct_url_observation": "Direct public fetch unavailable for both latest URLs; do not infer 404."
   },
   "limitations": [
-    "Direct fetch of live sitemap and latest public URLs unavailable in this run; this does not prove a 404.",
-    "Google Search Console URL Inspection reads existing index status and does not run a live URL test or request indexing."
+    "Google Search Console URL Inspection reads existing index status and does not run a live URL test or request indexing.",
+    "Direct fetch of live sitemap and latest public URLs unavailable on 2026-12-07; this does not prove a 404.",
+    "Google URL Inspection API reads existing index status and does not run a live crawl or submit an indexing request."
   ],
   "latest_run": {
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
     "newest_posts": [
       {
-        "url": "https://www.theyarnnest.shop/crochet-tissue-box-cover-free-pattern",
-        "published_at": "2026-12-05T21:13:13Z",
+        "url": "https://www.theyarnnest.shop/crochet-projects-for-beginners",
+        "published_at": "2026-12-06T14:20:30Z",
         "new_since_previous_run": true
       },
       {
-        "url": "https://www.theyarnnest.shop/crochet-doilies-free-pattern",
-        "published_at": "2026-12-05T14:13:31Z",
-        "new_since_previous_run": true
+        "url": "https://www.theyarnnest.shop/crochet-tissue-box-cover-free-pattern",
+        "published_at": "2026-12-05T21:13:13Z",
+        "new_since_previous_run": false
       }
     ],
-    "note": "Newest two posts selected from keyword_history.json published_at timestamps and verified against generated HTML canonical tags and repository sitemap. Google Search Console inspection completed for both. Tissue box cover is Discovered - currently not indexed; doilies page is Submitted and indexed. Direct public sitemap and URL fetch unavailable in this run."
+    "note": "Newest two posts selected from keyword_history.json published_at timestamps, checked against generated HTML canonical tags and repository sitemap. Google URL Inspection API read existing index status for both. New crochet-projects-for-beginners URL is unknown to Google; tissue box cover is submitted and indexed. Live public sitemap and direct URL fetch were inaccessible, so no 404 inferred and exact live sitemap membership remains unconfirmed."
   }
 }
