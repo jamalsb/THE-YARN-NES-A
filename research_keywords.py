@@ -80,6 +80,44 @@ def main():
     for item in existing.get("keywords", []):
         known.add(str(item.get("keyword", "")).strip().lower())
 
+    # Build the research brief after loading the existing keyword lists.
+    # The same prompt is used by Gemini and the fallback provider.
+    known_keywords = sorted(keyword for keyword in known if keyword)
+    prompt = f"""You are the SEO topic researcher for The Yarn Nest, a premium English-language
+crochet and yarn affiliate blog targeting readers in the United States.
+
+Find 8 to 12 genuinely distinct, useful article keyword ideas about crochet, yarn,
+knitting, yarn crafts, crochet tools, beginner projects, patterns, and related supplies.
+Prioritize specific reader questions and commercial or practical search intent where
+appropriate. Avoid broad generic phrases and avoid topics that would require unsupported
+claims or professional advice.
+
+Do not repeat or closely rephrase any keyword in this existing list:
+{json.dumps(known_keywords, ensure_ascii=False)}
+
+Return ONLY one valid JSON object with this exact structure:
+{{
+  "research_summary": "A short summary of the research and its limitations.",
+  "keywords": [
+    {{
+      "keyword": "specific keyword phrase",
+      "category": "crochet, yarn, knitting, tools, patterns, or crafts",
+      "search_intent": "informational, commercial, or transactional",
+      "why_useful": "Why this topic helps a real reader.",
+      "suggested_article_angle": "A distinct, practical article angle.",
+      "seasonality": "evergreen or a named season",
+      "evidence_note": "What evidence supports the idea and any limitation."
+    }}
+  ]
+}}
+
+Never invent search volume, keyword difficulty, ranking data, or citations. If Google Search
+grounding is available, use it to inform ideas and mention only sources actually returned.
+If a metric is unavailable, say it was not measured. Keep every idea distinct and suitable
+for a helpful, original article. This workflow is research-only: do not write or publish
+blog posts.
+"""
+
     provider = "Gemini with Google Search grounding"
     sources = []
     try:
