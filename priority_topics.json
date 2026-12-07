@@ -1,5 +1,5 @@
 {
-  "note": "Temporary four-article Pinterest editorial queue. Publish one queued topic per scheduled workflow run. The normal easiest-unused-keyword auto-blog resumes automatically after all four are published. Dates use Pakistan time (UTC+05:00).",
+  "note": "Temporary three-article Pinterest editorial queue. Publish one queued topic per scheduled auto-blog run, in listed order. The normal approved-keyword automation resumes after all three are published. Dates use Pakistan time (UTC+05:00).",
   "topics": [
     {
       "primary": "easy crochet gifts",
@@ -96,6 +96,42 @@
       "source_note": "Owner-approved second article from Pinterest recommendations. US Google Keyword Planner: 260 monthly searches; LOW advertiser competition, not organic SEO KD.",
       "published_file": "crochet-tissue-box-cover-free-pattern.html",
       "published_at": "2026-12-05T21:13:13Z"
+    },
+    {
+      "primary": "crochet flower bouquet",
+      "secondary": [
+        "crochet flower bouquet pattern",
+        "how to crochet a flower bouquet",
+        "crochet flowers for bouquets"
+      ],
+      "publish_on": "2026-12-07",
+      "status": "pending",
+      "approved_at": "2026-12-07",
+      "source_note": "Owner-approved Pinterest email idea. US search volume and organic SEO difficulty not verified. Run the site's existing duplicate-intent check before drafting."
+    },
+    {
+      "primary": "crochet Christmas bell ornaments",
+      "secondary": [
+        "crochet bell ornament pattern",
+        "how to crochet Christmas bells",
+        "handmade crochet Christmas bell decorations"
+      ],
+      "publish_on": "2026-12-07",
+      "status": "pending",
+      "approved_at": "2026-12-07",
+      "source_note": "Owner-approved Pinterest email idea. US search volume and organic SEO difficulty not verified. Run the site's existing duplicate-intent check before drafting."
+    },
+    {
+      "primary": "crochet basket patterns",
+      "secondary": [
+        "easy crochet basket pattern",
+        "crochet storage basket pattern",
+        "how to crochet a sturdy basket"
+      ],
+      "publish_on": "2026-12-07",
+      "status": "pending",
+      "approved_at": "2026-12-07",
+      "source_note": "Owner-approved Pinterest email idea. US search volume and organic SEO difficulty not verified. Run the site's existing duplicate-intent check before drafting."
     }
   ]
 }
