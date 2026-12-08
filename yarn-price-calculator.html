@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yarn Price Calculator | Calculate Skein Cost & Yarn Value</title>
+<meta name="description" content="Calculate the total cost of yarn for your crochet and knitting projects. Find skein totals, price per gram and estimated project cost in your currency.">
+<link rel="canonical" href="https://www.theyarnnest.shop/yarn-price-calculator">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#332d2a;--muted:#766b63;--accent:#a96548;--accent-dark:#814a35;--cream:#faf6f1;--line:#e9dfd5}
+*{box-sizing:border-box}body{margin:0;background:#faf8f5;color:var(--ink);font:16px/1.7 Poppins,Arial,sans-serif}a{color:var(--accent-dark)}.site-header{background:#fff;border-bottom:1px solid var(--line)}.header-inner{max-width:1100px;margin:auto;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:15px}.brand{font-weight:700;font-size:21px;text-decoration:none;color:var(--ink)}.brand span{color:var(--accent)}.navlinks{display:flex;gap:22px;flex-wrap:wrap}.navlinks a{text-decoration:none;font-size:14px}.wrap{max-width:900px;margin:38px auto;padding:0 20px}.intro{text-align:center;margin-bottom:28px}.eyebrow{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}.intro h1{font:700 clamp(32px,5vw,46px)/1.2 'Playfair Display',serif;margin:10px 0}.intro p{max-width:690px;margin:0 auto;color:var(--muted)}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,32px);box-shadow:0 8px 28px #34281d0a}.panel h2,.guide h2{font:700 25px 'Playfair Display',serif;margin:0 0 6px}.hint{color:var(--muted);font-size:13px;margin:0 0 22px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.field label{display:block;font-weight:600;font-size:13px;margin-bottom:7px}.field input,.field select{width:100%;min-height:48px;border:1px solid #d9cec3;border-radius:9px;padding:10px 12px;font:inherit;color:var(--ink);background:#fff}.field input:focus,.field select:focus{outline:3px solid #a9654826;border-color:var(--accent)}.section-label{font-weight:700;margin:26px 0 12px;padding-top:18px;border-top:1px solid var(--line)}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{border:0;border-radius:9px;padding:13px 22px;font:600 15px Poppins;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.secondary{background:#f4eee8;color:var(--ink)}.results{display:none;margin-top:24px;background:var(--cream);border:1px solid #e6d6c8;border-radius:14px;padding:22px}.results.show{display:block}.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.metric{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}.metric span{display:block;color:var(--muted);font-size:12px}.metric strong{display:block;font-size:22px;color:var(--accent-dark);margin-top:4px;overflow-wrap:anywhere}.note{font-size:13px;color:var(--muted);margin:15px 0 0}.error{color:#a12c2c;font-size:13px;margin-top:12px}.guide{margin-top:30px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(18px,4vw,30px)}.guide h3{font-size:17px;margin:22px 0 5px}.guide p,.guide li{color:#5f554e}.guide li{margin:6px 0}.example{background:var(--cream);border-left:4px solid var(--accent);padding:14px 18px;border-radius:8px}.footer{text-align:center;padding:28px 20px;color:var(--muted);font-size:13px;margin-top:40px;border-top:1px solid var(--line);background:#fff}
+@media(max-width:650px){.header-inner{align-items:flex-start;flex-direction:column}.grid,.result-grid{grid-template-columns:1fr}.wrap{margin-top:25px}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="header-inner"><a class="brand" href="/">🧶 The Yarn <span>Nest</span></a><nav class="navlinks" aria-label="Main navigation"><a href="/">Home</a><a href="/blog">Blog</a><a href="/yarn-calculator">Yarn Calculator</a><a href="/yarn-price-calculator" aria-current="page">Yarn Price Calculator</a></nav></div></header>
+<main class="wrap">
+<section class="intro"><div class="eyebrow">Crochet & Knitting Cost Tool</div><h1>Yarn Price Calculator</h1><p>Work out how much your yarn will cost before you start a project. Enter the skein size, price and quantity to see the total cost and price per gram.</p></section>
+<section class="panel" aria-labelledby="calc-title">
+<h2 id="calc-title">Calculate your yarn cost</h2><p class="hint">Use the information printed on your yarn label or shown by the seller. Choose the currency in which the skein price is listed.</p>
+<form id="priceForm" novalidate>
+<div class="section-label">1. Yarn details</div>
+<div class="grid">
+<div class="field"><label for="skeinWeight">Weight of one skein (grams)</label><input id="skeinWeight" type="number" min="0.01" step="any" value="100" required></div>
+<div class="field"><label for="skeinPrice">Price of one skein</label><input id="skeinPrice" type="number" min="0" step="any" value="6.50" required></div>
+<div class="field"><label for="quantity">Number of skeins needed</label><input id="quantity" type="number" min="1" step="1" value="8" required></div>
+<div class="field"><label for="currency">Currency</label><select id="currency"><option value="USD|$">US Dollar (USD $)</option><option value="EUR|€">Euro (EUR €)</option><option value="GBP|£">British Pound (GBP £)</option><option value="PKR|₨">Pakistani Rupee (PKR ₨)</option><option value="INR|₹">Indian Rupee (INR ₹)</option><option value="AUD|A$">Australian Dollar (AUD A$)</option><option value="CAD|C$">Canadian Dollar (CAD C$)</option></select></div>
+</div>
+<div class="actions"><button class="btn primary" type="submit">Calculate cost</button><button class="btn secondary" type="reset" id="resetBtn">Reset</button></div>
+<div id="error" class="error" role="alert" aria-live="polite"></div>
+</form>
+<div class="results" id="results" aria-live="polite">
+<h2>Your yarn cost estimate</h2><div class="result-grid">
+<div class="metric"><span>Total yarn weight</span><strong id="weightOut">—</strong></div>
+<div class="metric"><span>Total yarn cost</span><strong id="totalOut">—</strong></div>
+<div class="metric"><span>Price per gram</span><strong id="gramOut">—</strong></div>
+</div><p class="note" id="detailOut"></p><p class="note">This estimate uses the skein price you entered. Shipping, taxes, discounts and delivery charges are not included.</p>
+</div>
+</section>
+<section class="guide" aria-labelledby="how-to-use">
+<h2 id="how-to-use">How to Use This Calculator</h2>
+<p>Follow these steps to estimate the cost and total weight of the yarn you plan to buy.</p>
+<h3>Step 1: Check the yarn label or product listing</h3><p>Find the weight of one skein in grams and the price for one skein. Use the listed price before shipping or tax unless you want to calculate those separately.</p>
+<h3>Step 2: Enter the skein weight</h3><p>In <strong>Weight of one skein</strong>, enter the grams shown on the label, such as 50 g, 100 g or 200 g. Do not enter the total weight of all skeins here.</p>
+<h3>Step 3: Enter the price of one skein</h3><p>In <strong>Price of one skein</strong>, enter the cost of a single skein. Decimals are accepted, for example 6.50.</p>
+<h3>Step 4: Enter the number of skeins</h3><p>In <strong>Number of skeins needed</strong>, enter a whole number. If your project estimate is 7.2 skeins, plan to buy 8 skeins because yarn is usually sold in complete skeins.</p>
+<h3>Step 5: Choose the currency</h3><p>Select the currency used for the skein price. The calculator displays the result in that currency. It does not convert between currencies or check live exchange rates.</p>
+<h3>Step 6: Calculate and read your results</h3><p>Select <strong>Calculate cost</strong>. The results show total yarn weight, total cost for all skeins, and the cost per gram. Select <strong>Reset</strong> to return the fields to their original example values.</p>
+<h3>Worked example</h3><div class="example"><p>Suppose one skein weighs <strong>100 g</strong> and costs <strong>$6.50</strong>. You need <strong>8 skeins</strong>.</p><ul><li>Total yarn weight: 100 g × 8 = <strong>800 g</strong></li><li>Total yarn cost: $6.50 × 8 = <strong>$52.00</strong></li><li>Price per gram: $6.50 ÷ 100 = <strong>$0.065 per gram</strong></li></ul></div>
+<h3>Common mistakes to avoid</h3><ul><li>Entering the price of the full bundle instead of the price of one skein.</li><li>Entering total bundle weight instead of the weight of one skein.</li><li>Typing a fraction of a skein. Enter the whole number you expect to purchase.</li><li>Choosing a currency that does not match the price you entered.</li></ul>
+<h3>Calculation formulas</h3><ul><li><strong>Total yarn weight</strong> = skein weight × number of skeins.</li><li><strong>Total yarn cost</strong> = price per skein × number of skeins.</li><li><strong>Price per gram</strong> = price per skein ÷ skein weight in grams.</li></ul>
+<p><strong>Note:</strong> This tool compares yarn cost based on the information you provide. It does not estimate how many skeins your project needs. Use the <a href="/yarn-calculator">Yarn Calculator</a> first if you need an estimate of yarn quantity.</p>
+</section>
+</main>
+<footer class="footer">© 2026 The Yarn Nest. All rights reserved.</footer>
+<script>
+(function(){
+const form=document.getElementById('priceForm');
+const ids=['skeinWeight','skeinPrice','quantity','currency'];
+const results=document.getElementById('results');
+const error=document.getElementById('error');
+const money=(value,symbol)=>symbol+value.toFixed(2);
+form.addEventListener('submit',function(event){
+ event.preventDefault();
+ const weight=Number(document.getElementById('skeinWeight').value);
+ const price=Number(document.getElementById('skeinPrice').value);
+ const quantity=Number(document.getElementById('quantity').value);
+ const currency=document.getElementById('currency').value.split('|');
+ const code=currency[0],symbol=currency[1];
+ if(!Number.isFinite(weight)||weight<=0){error.textContent='Please enter a skein weight greater than zero.';results.classList.remove('show');return;}
+ if(!Number.isFinite(price)||price<0){error.textContent='Please enter a valid skein price. Price can be zero.';results.classList.remove('show');return;}
+ if(!Number.isInteger(quantity)||quantity<1){error.textContent='Please enter a whole number of skeins, at least 1.';results.classList.remove('show');return;}
+ const totalWeight=weight*quantity;
+ const totalCost=price*quantity;
+ const perGram=price/weight;
+ document.getElementById('weightOut').textContent=totalWeight.toLocaleString(undefined,{maximumFractionDigits:2})+' g';
+ document.getElementById('totalOut').textContent=money(totalCost,symbol)+' '+code;
+ document.getElementById('gramOut').textContent=money(perGram,symbol)+' / g';
+ document.getElementById('detailOut').textContent=quantity+' skeins × '+weight+' g each; '+money(price,symbol)+' per skein.';
+ error.textContent='';
+ results.classList.add('show');
+});
+form.addEventListener('reset',function(){
+ error.textContent='';
+ results.classList.remove('show');
+ document.getElementById('weightOut').textContent='—';
+ document.getElementById('totalOut').textContent='—';
+ document.getElementById('gramOut').textContent='—';
+ document.getElementById('detailOut').textContent='';
+});
+})();
+</script>
+</body>
+</html>
