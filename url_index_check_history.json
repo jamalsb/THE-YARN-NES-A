@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "jamalsb/THE-YARN-NES-A",
   "site": "https://www.theyarnnest.shop/",
-  "last_checked_on": "2026-12-07",
+  "last_checked_on": "2026-12-08",
   "checked_posts": [
     {
       "published_at": "2026-12-01T02:51:22Z",
@@ -144,12 +144,28 @@
       "repository_sitemap": "present",
       "live_public_sitemap": "not_confirmed_direct_fetch_unavailable",
       "live_url_http_status": "not_verified_public_fetch_unavailable",
-      "google_url_inspection": "completed_by_api_2026-12-07",
+      "google_url_inspection": "completed_by_api_2026-12-08",
+      "google_index_status": "indexed",
+      "last_crawl_time": "2026-12-07T12:28:19Z",
+      "action_needed": "No indexing request needed; verify live sitemap membership and direct public HTTP response when accessible.",
+      "last_checked_on": "2026-12-08",
+      "canonical_url": "https://www.theyarnnest.shop/crochet-projects-for-beginners",
+      "google_selected_canonical_matches_declared": true
+    },
+    {
+      "published_at": "2026-12-08",
+      "title": "What Is Yarn Weight? Complete Guide to Yarn Sizes & Types",
+      "file": "what-is-yarn-weight.html",
+      "canonical_url": "https://www.theyarnnest.shop/what-is-yarn-weight",
+      "repository_sitemap": "present",
+      "live_public_sitemap": "not_confirmed_direct_fetch_unavailable",
+      "live_url_http_status": "not_verified_public_fetch_unavailable",
+      "google_url_inspection": "completed_by_api_2026-12-08",
       "google_index_status": "unknown_to_google",
       "last_crawl_time": null,
-      "action_needed": "Verify live deployment and public sitemap; confirm page is reachable, then allow Google to discover and crawl it. Request indexing manually in Search Console if a live test is available.",
-      "last_checked_on": "2026-12-07",
-      "canonical_url": "https://www.theyarnnest.shop/crochet-projects-for-beginners"
+      "action_needed": "Add this published post to keyword_history.json with its primary keyword and published_at; verify deployed page and live sitemap; run Search Console Test Live URL and request indexing manually if available.",
+      "last_checked_on": "2026-12-08",
+      "keyword_history": "missing; found from generated HTML and sitemap datePublished"
     }
   ],
   "sitemap_observations": {
@@ -157,36 +173,38 @@
     "google_search_console_apex_sitemap_last_downloaded": "2026-12-02T10:04:00.507Z",
     "both_last_downloads_precede_the_two_latest_posts": true,
     "note": "Repository sitemap inclusion is confirmed. Live public sitemap fetch, current direct URL response, and fresh Google index status are not confirmed. Sitemap submission/download is not URL Inspection and is not proof of indexing.",
-    "checked_on": "2026-12-07",
+    "checked_on": "2026-12-08",
     "repository_sitemap_contains_latest_two": true,
     "latest_two_urls": [
       "https://www.theyarnnest.shop/crochet-projects-for-beginners",
       "https://www.theyarnnest.shop/crochet-tissue-box-cover-free-pattern"
     ],
-    "live_public_sitemap": "Direct fetch unavailable; exact membership not confirmed for either URL.",
-    "search_console_access": "Connected verified property sc-domain:theyarnnest.shop; URL Inspection API queried 2026-12-07.",
+    "live_public_sitemap": "Direct fetch unavailable; exact membership not independently confirmed for either latest URL.",
+    "search_console_access": "Connected verified property sc-domain:theyarnnest.shop; existing URL Inspection status read on 2026-12-08.",
     "live_blog_listing_observation": "Public blog page could be read from a crawler snapshot crawled two days earlier; it listed posts only through 2026-11-29 and did not yet show the 2026-12-01 posts. Because this is an old crawl snapshot, it is not proof that the current live page is missing them.",
-    "direct_url_observation": "Direct public fetch unavailable for both latest URLs; do not infer 404."
+    "direct_url_observation": "Public fetch tool could not access the live URLs; no 404 inferred."
   },
   "limitations": [
     "Google Search Console URL Inspection reads existing index status and does not run a live URL test or request indexing.",
     "Direct fetch of live sitemap and latest public URLs unavailable on 2026-12-07; this does not prove a 404.",
-    "Google URL Inspection API reads existing index status and does not run a live crawl or submit an indexing request."
+    "Google URL Inspection API reads existing index status and does not run a live crawl or submit an indexing request.",
+    "Google Search Console inspect_urls reads existing index status only; it does not run Test Live URL or submit a Request Indexing action.",
+    "Direct fetch of live sitemap and latest public URLs was unavailable on 2026-12-08; this does not prove a 404."
   ],
   "latest_run": {
-    "checked_on": "2026-12-07",
+    "checked_on": "2026-12-08",
     "newest_posts": [
       {
-        "url": "https://www.theyarnnest.shop/crochet-projects-for-beginners",
-        "published_at": "2026-12-06T14:20:30Z",
+        "url": "https://www.theyarnnest.shop/what-is-yarn-weight",
+        "published_at": "2026-12-08",
         "new_since_previous_run": true
       },
       {
-        "url": "https://www.theyarnnest.shop/crochet-tissue-box-cover-free-pattern",
-        "published_at": "2026-12-05T21:13:13Z",
+        "url": "https://www.theyarnnest.shop/crochet-projects-for-beginners",
+        "published_at": "2026-12-06T14:20:30Z",
         "new_since_previous_run": false
       }
     ],
-    "note": "Newest two posts selected from keyword_history.json published_at timestamps, checked against generated HTML canonical tags and repository sitemap. Google URL Inspection API read existing index status for both. New crochet-projects-for-beginners URL is unknown to Google; tissue box cover is submitted and indexed. Live public sitemap and direct URL fetch were inaccessible, so no 404 inferred and exact live sitemap membership remains unconfirmed."
+    "note": "Selected newest published HTML from available published_at/datePublished metadata and cross-checked repository sitemap. What Is Yarn Weight was absent from keyword_history.json but its HTML datePublished is 2026-12-08 and it is in sitemap. Search Console inspection: unknown to Google. Crochet Projects for Beginners is indexed. Direct live sitemap and page fetch were unavailable; no 404 inferred."
   }
 }
