@@ -2,7 +2,7 @@
   'use strict';
 
   // ---- Settings (change here) -------------------------------------------
-  var API_URL = 'https://api.apisfreellm.com/v1/chat/completions';
+  var API_URL = 'https://yarn-nest-ai-gateway.jamalsb176.workers.dev';
   var MODEL = 'free-ai';
   var MAX_HISTORY = 10;      // how many past messages to send each time
   var TIMEOUT_MS = 120000;   // free API can be slow
