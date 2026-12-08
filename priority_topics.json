@@ -105,9 +105,11 @@
         "crochet flowers for bouquets"
       ],
       "publish_on": "2026-12-07",
-      "status": "pending",
+      "status": "published",
       "approved_at": "2026-12-07",
-      "source_note": "Owner-approved Pinterest email idea. US search volume and organic SEO difficulty not verified. Run the site's existing duplicate-intent check before drafting."
+      "source_note": "Owner-approved Pinterest email idea. US search volume and organic SEO difficulty not verified. Run the site's existing duplicate-intent check before drafting.",
+      "published_file": "crochet-flower-bouquet.html",
+      "published_at": "2026-12-08T11:20:17Z"
     },
     {
       "primary": "crochet Christmas bell ornaments",
