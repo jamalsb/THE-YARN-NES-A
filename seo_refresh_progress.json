@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-07",
-  "next_queue_position": 8,
-  "next_queue_item": "best-yarn-for-crochet-bags.html",
+  "last_updated": "2026-12-08",
+  "next_queue_position": 10,
+  "next_queue_item": "what-is-dk-weight-yarn.html",
   "queue_order": [
     "how-to-crochet-a-blanket-for-beginners.html",
     "easy-crochet-christmas-ornaments.html",
@@ -11,7 +11,9 @@
     "easy-yarn-crafts-for-beginners.html",
     "scrap-yarn-crochet-projects.html",
     "best-crochet-kits-for-beginners.html",
-    "best-yarn-for-crochet-bags.html"
+    "best-yarn-for-crochet-bags.html",
+    "best-yarn-for-crochet-bags.html",
+    "crochet-triangle-shawl-pattern.html"
   ],
   "refreshed_pages": [
     {
@@ -102,6 +104,32 @@
       "date": "2026-12-07",
       "commit_sha": "8ceab3ef86beb57e194b8d9c06097a7af80f1fdd",
       "verification_status": "github_main_commit_and_refetch_verified; canonical_and_meta_present; BlogPosting_dateModified_updated; existing_image_alt_and_affiliate_card_preserved; internal_links_verified_against_main_tree; sitemap_lastmod_updated"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/best-yarn-for-crochet-bags",
+      "slug": "best-yarn-for-crochet-bags",
+      "title": "Best Yarn for Crochet Bags: Cotton, T-Shirt & Blends",
+      "primary_query_cluster": [
+        "best yarn for crochet bags",
+        "yarn for crochet bags",
+        "cotton yarn for crochet bags"
+      ],
+      "date": "2026-12-08",
+      "commit_sha": "pending",
+      "verification_status": "content_updated_pending_commit_and_live_verification"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/crochet-triangle-shawl-pattern",
+      "slug": "crochet-triangle-shawl-pattern",
+      "title": "Crochet Triangle Shawl Pattern: A Beginner-Friendly Guide",
+      "primary_query_cluster": [
+        "crochet triangle shawl pattern",
+        "triangle shawl crochet pattern",
+        "beginner crochet shawl"
+      ],
+      "date": "2026-12-08",
+      "commit_sha": "pending",
+      "verification_status": "content_updated_pending_commit_and_live_verification"
     }
   ],
   "notes": [
@@ -112,6 +140,7 @@
     "2026-12-05 refresh: Worsted-weight guide and Easy Yarn Crafts guide refreshed from Search Console query opportunities. Last 7 complete days showed 57 impressions / average position 18.16 for Easy Yarn Crafts; the current repository Worsted page had no matching canonical URL rows in the sampled report, while a legacy Shopify yarn-selection URL had 39 impressions / average position 6.97 and is not the current repo article URL. Semrush API returned 403 API UNITS BALANCE IS ZERO, so no fresh Semrush volume/KD is claimed. AliExpress product listings were reviewed through third-party indexers, but user's affiliate-program eligibility could not be verified; no new product cards or affiliate links were added.",
     "Final deployment check for the Dec 5 refreshes: GitHub main contains both updated HTML files and sitemap dates; public URLs returned readable pages but still served the pre-refresh content at 2026-12-05 08:34 PKT. Cloudflare Worker deployment list's newest deployment was 2026-12-05T03:20:13Z, before the two article commits at 03:36:07Z and 03:36:10Z. Do not claim the refreshed content is live until a later Worker deployment and public-page recheck confirm it.",
     "Content validation for the two Dec 5 pages: each has one canonical tag, one meta description and valid BlogPosting JSON-LD; all newly added internal article links resolve to existing main-branch files. The existing shared /favicon.svg reference was not found in the repository tree and was left untouched as an unrelated pre-existing site asset issue. The Easy Yarn Crafts hero image was visually accessible and its descriptive alt text was retained; the Worsted hero image URL was retained with its descriptive alt text, but the image host could not be independently fetched in the inspection tool. Existing AliExpress product images and affiliate URLs were preserved unchanged; short-link redirects could not be verified in the web inspection tool.",
-    "2026-12-07: refreshed Scrap Yarn Crochet Projects and Best Crochet Kits for Beginners based on 28-day Search Console page/query data. Both HTML files were re-fetched from main and new sections/dateModified/canonical/image/affiliate card were verified. Sitemap lastmod updated. No new affiliate links, products, image URLs, post queue or publishing workflow changes. Keyword metrics service was unavailable due to insufficient OpenSEO organization credits; Search Console queries and positions are not monthly volume or KD."
+    "2026-12-07: refreshed Scrap Yarn Crochet Projects and Best Crochet Kits for Beginners based on 28-day Search Console page/query data. Both HTML files were re-fetched from main and new sections/dateModified/canonical/image/affiliate card were verified. Sitemap lastmod updated. No new affiliate links, products, image URLs, post queue or publishing workflow changes. Keyword metrics service was unavailable due to insufficient OpenSEO organization credits; Search Console queries and positions are not monthly volume or KD.",
+    "2026-12-08: refreshed Best Yarn for Crochet Bags as FIFO queue item 8, then Crochet Triangle Shawl Pattern as a fresh GSC opportunity (23 impressions, average position 21 in the 28-day page report). OpenSEO keyword metrics unavailable because the organization has insufficient credits; GSC average position and impressions are not monthly search volume or organic KD. Existing affiliate URLs and image references were left unchanged. Pending commit and deployment verification."
   ]
 }
