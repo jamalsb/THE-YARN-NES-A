@@ -2,7 +2,7 @@ name: Daily Yarn Nest Health Check
 
 on:
   schedule:
-    - cron: "0 14 * * *"   # 19:00 Pakistan time, after both daily posts
+    - cron: "0 16 * * *"   # 21:00 Pakistan time, after both daily posts and their hourly retries
   workflow_dispatch:
 
 permissions:
@@ -17,4 +17,4 @@ jobs:
         with:
           python-version: "3.11"
       - name: Check today's automatic posts
-        run: python health_check.py --expected 2
+        run: python health_check.py

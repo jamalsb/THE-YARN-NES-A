@@ -1,6 +1,6 @@
 """Daily health check for The Yarn Nest automatic posts (standard library only).
 
-Checks that the expected number of posts were published today (UTC), and that each
+Checks that the expected number of posts were published today (Pakistan time), and that each
 recent post is complete: page file, h1, meta description, image, canonical URL, sitemap
 entry, blog card, no duplicate title, enough text, and affiliate links marked sponsored.
 Exits with status 1 when something is wrong, so GitHub emails the owner about the failed run.
@@ -62,14 +62,19 @@ def check_post(entry, sitemap, blog, other_titles):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--expected", type=int, default=2, help="posts expected today (UTC)")
+    ap.add_argument("--expected", type=int, default=None,
+                    help="posts expected today (Pakistan time); default: one per daily slot (10:00, 18:00) already passed")
     ap.add_argument("--history", default=str(ROOT / "keyword_history.json"))
     ap.add_argument("--recent-days", type=int, default=2)
     args = ap.parse_args()
 
     history = json.loads(Path(args.history).read_text(encoding="utf-8")) if Path(args.history).exists() else {"used": []}
     now = datetime.datetime.now(datetime.timezone.utc)
-    today = now.date().isoformat()
+    pkt = datetime.timezone(datetime.timedelta(hours=5))
+    now_pkt = now.astimezone(pkt)
+    today = now_pkt.date().isoformat()
+    if args.expected is None:
+        args.expected = sum(1 for hour in (10, 18) if now_pkt.hour >= hour)
     cutoff = now - datetime.timedelta(days=args.recent_days)
 
     def published(entry):
@@ -78,7 +83,7 @@ def main():
         except (KeyError, ValueError, AttributeError):
             return None
 
-    todays = [e for e in history.get("used", []) if (published(e) and published(e).date().isoformat() == today)]
+    todays = [e for e in history.get("used", []) if (published(e) and published(e).astimezone(pkt).date().isoformat() == today)]
     recent = [e for e in history.get("used", []) if (published(e) and published(e) >= cutoff)]
 
     titles = {}
@@ -93,11 +98,11 @@ def main():
 
     problems = []
     if len(todays) < args.expected:
-        problems.append(f"Only {len(todays)} of {args.expected} expected posts were published today ({today} UTC). Check the 'Auto Generate HTML Blog Post' runs in the Actions tab.")
+        problems.append(f"Only {len(todays)} of {args.expected} expected posts were published today ({today}, Pakistan time). Check the 'Auto Generate HTML Blog Post' runs in the Actions tab.")
     for entry in recent:
         problems += check_post(entry, sitemap, blog, titles)
 
-    lines = [f"# Yarn Nest daily check ({today} UTC)", "",
+    lines = [f"# Yarn Nest daily check ({today}, Pakistan time)", "",
              f"- Posts published today: {len(todays)} (expected {args.expected})",
              f"- Recent posts checked (last {args.recent_days} days): {len(recent)}"]
     lines += ["", "## Problems" if problems else "## All good"]

@@ -383,14 +383,28 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
         raise RuntimeError("Generated article did not contain an h1 title.")
     title = plain(title_match.group(1))
     if primary_keyword.lower() not in title.lower():
-        raise RuntimeError(f"Generated H1 does not contain the selected primary keyword: {primary_keyword}")
+        # The backup writer sometimes words the H1 differently. Repair it rather than lose the post.
+        fixed_title = f"{primary_keyword.title()}: {title}"
+        print(f"WARNING: H1 lacked the primary keyword; rewrote it as: {fixed_title}")
+        article = article.replace(title_match.group(0), f"<h1>{escape(fixed_title)}</h1>", 1)
+        title = fixed_title
     safe_title = escape(title)
     description_match = re.search(r"<!--\s*SEO_DESCRIPTION:\s*(.*?)\s*-->", article, re.I | re.S)
-    if not description_match:
-        raise RuntimeError("Generated article did not include the required SEO_DESCRIPTION comment.")
-    description = plain(description_match.group(1))
+    description = plain(description_match.group(1)) if description_match else ""
     if not (120 <= len(description) <= 180):
-        raise RuntimeError(f"SEO description length is outside the accepted range: {len(description)} characters")
+        # Build a valid meta description from the article's first paragraph.
+        first_p = next((plain(m) for m in re.findall(r"<p\b[^>]*>(.*?)</p>", article, re.I | re.S) if len(plain(m)) > 60), "")
+        base = first_p or f"A practical, beginner-friendly guide to {primary_keyword} from The Yarn Nest."
+        if primary_keyword.lower() not in base.lower():
+            base = f"{primary_keyword.capitalize()}: {base}"
+        for filler in (" Read the full guide at The Yarn Nest.", " Step-by-step tips for beginners.", " Simple, clear and practical."):
+            if len(base) >= 125:
+                break
+            base += filler
+        if len(base) > 160:
+            base = base[:157].rsplit(" ", 1)[0] + "..."
+        print(f"WARNING: SEO description was missing or the wrong length; rebuilt it ({len(base)} characters)")
+        description = base
     article = re.sub(r"<!--\s*SEO_DESCRIPTION:.*?-->", "", article, flags=re.I | re.S).strip()
     # Use the validated meta description as the card excerpt. (plain(article) starts with the H1,
     # which made every card repeat its own headline.)
@@ -427,9 +441,15 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
         filename = (slug + "-" if slug else "post-") + stamp + ".html"
     canonical_url = "https://www.theyarnnest.shop/" + filename.removesuffix(".html")
     # Every post must have a distinct, topic-relevant image. Download and compress it before publishing.
-    image_path, credit_url = pixabay_image(primary_keyword)
-    compress_image(image_path)
-    image_url = "https://www.theyarnnest.shop/" + image_path
+    # If no image can be found, the post is still published (images can be added by hand later).
+    image_path, credit_url, image_url = None, None, None
+    try:
+        image_path, credit_url = pixabay_image(primary_keyword)
+        compress_image(image_path)
+        image_url = "https://www.theyarnnest.shop/" + image_path
+    except Exception as image_exc:
+        print(f"WARNING: publishing without an image ({image_exc})")
+        image_path = credit_url = image_url = None
     published_at = now.isoformat(timespec="seconds").replace("+00:00", "Z")
 
     # Structured data for search engines: BlogPosting + BreadcrumbList.
@@ -439,7 +459,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
         "mainEntityOfPage": {"@type": "WebPage", "@id": canonical_url},
         "headline": title,
         "description": description,
-        "image": image_url,
+        **({"image": image_url} if image_url else {}),
         "keywords": ", ".join([primary_keyword] + secondary_keywords),
         "datePublished": published_at,
         "dateModified": published_at,
@@ -457,6 +477,16 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
             {"@type": "ListItem", "position": 3, "name": title, "item": canonical_url}
         ]
     }
+    og_image_tag = f'<meta property="og:image" content="{image_url}">' if image_url else ""
+    hero_figure = (
+        f'<figure class="article-featured-image"><img class="article-hero-img" src="/{image_path}" alt="{escape(title, quote=True)}" loading="eager" fetchpriority="high" width="1400">'
+        f'<figcaption>Image via <a href="{escape(credit_url, quote=True)}" target="_blank" rel="noopener noreferrer">Pixabay</a></figcaption></figure>'
+    ) if image_path else ""
+    card_media = (
+        f'<div class="blog-img"><img src="/{image_path}" alt="{escape(title, quote=True)}" loading="lazy" width="600" height="400"><span class="blog-cat">Yarn Crafts</span></div>'
+        if image_path else
+        f'<div class="blog-img" style="background:#f3e8dc;display:flex;align-items:center;justify-content:center;min-height:190px;color:#805039;font-size:3rem" role="img" aria-label="{escape(title, quote=True)}">🧶<span class="blog-cat">Yarn Crafts</span></div>'
+    )
     article_json = json.dumps(article_schema, ensure_ascii=False).replace("<", "\\u003c")
     breadcrumb_json = json.dumps(breadcrumb_schema, ensure_ascii=False).replace("<", "\\u003c")
     page = f"""<!DOCTYPE html>
@@ -468,7 +498,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 <meta property="og:title" content="{safe_title}">
 <meta property="og:description" content="{escape(description, quote=True)}">
 <meta property="og:url" content="{canonical_url}">
-<meta property="og:image" content="{image_url}">
+{og_image_tag}
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{article_json}</script>
@@ -486,7 +516,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 </head>
 <body>
 {SITE_HEADER}<main class="article-wrap"><a href="blog">← Back to Blog</a>
-<figure class="article-featured-image"><img class="article-hero-img" src="/{image_path}" alt="{escape(title, quote=True)}" loading="eager" fetchpriority="high" width="1400"><figcaption>Image via <a href="{escape(credit_url, quote=True)}" target="_blank" rel="noopener noreferrer">Pixabay</a></figcaption></figure>
+{hero_figure}
 {article}
 {affiliate_html}
 </main>
@@ -508,8 +538,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     post_file.write_text(page, encoding="utf-8")
     card = f"""
 <!-- POST {post_number} - AUTO GENERATED -->
-<article class="blog-card"><div class="blog-img"><img src="/{image_path}" alt="{escape(title, quote=True)}" loading="lazy" width="600" height="400">
-<span class="blog-cat">Yarn Crafts</span></div>
+<article class="blog-card">{card_media}
 <div class="blog-content"><span class="blog-date">{now.strftime("%B %d, %Y")}</span>
 <h3><a href="{filename.removesuffix('.html')}">{safe_title}</a></h3><p>{escape(excerpt)}</p>
 <a href="{filename.removesuffix('.html')}" class="read-more">Read Article</a>
@@ -538,7 +567,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
                 break
         queue_path.write_text(json.dumps(priority_queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    print(f"Created post {post_number}: {filename}; primary keyword: {primary_keyword}; compressed image: {image_path}; sitemap updated.")
+    print(f"Created post {post_number}: {filename}; primary keyword: {primary_keyword}; image: {image_path or 'none'}; sitemap updated.")
 
 if __name__ == "__main__":
     main()

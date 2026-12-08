@@ -1,10 +1,17 @@
 name: Auto Generate HTML Blog Post
 
+# GitHub often delays or skips scheduled runs, so this triggers every hour and should_post.py
+# decides whether a post is due (2 per Pakistan day: 10:00 and 18:00). A failed run is retried
+# automatically on the next hourly trigger.
 on:
   schedule:
-    - cron: "0 5 * * *"   # 10:00 Pakistan time
-    - cron: "0 13 * * *"  # 18:00 Pakistan time
+    - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Publish a post now even if today's quota is already met"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -16,6 +23,7 @@ concurrency:
 jobs:
   build-and-post:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -25,19 +33,29 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Is a post due?
+        id: gate
+        env:
+          FORCE: ${{ github.event.inputs.force }}
+        run: python should_post.py
+
       - name: Install Dependencies
+        if: steps.gate.outputs.run == 'true'
         run: pip install google-genai requests pillow
 
       - name: Generate Blog Post
+        if: steps.gate.outputs.run == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: python generate_post.py
 
       - name: Refresh homepage latest articles
+        if: steps.gate.outputs.run == 'true'
         run: python update_home.py
 
       - name: Commit and Push
+        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "YarnNest Bot"
           git config user.email "bot@yarnnest.local"
@@ -47,4 +65,9 @@ jobs:
             exit 0
           fi
           git commit -m "Add automatically generated crochet blog post"
-          git push
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            echo "Push attempt $attempt failed; retrying..."
+            sleep 5
+          done
+          exit 1
