@@ -115,8 +115,8 @@
         "cotton yarn for crochet bags"
       ],
       "date": "2026-12-08",
-      "commit_sha": "pending",
-      "verification_status": "content_updated_pending_commit_and_live_verification"
+      "commit_sha": "932bb6f856c95f54ab67bd2e37c3f193901c10d2",
+      "verification_status": "main_commit_and_refetch_verified; live_deployment_check_pending"
     },
     {
       "url": "https://www.theyarnnest.shop/crochet-triangle-shawl-pattern",
@@ -128,8 +128,8 @@
         "beginner crochet shawl"
       ],
       "date": "2026-12-08",
-      "commit_sha": "pending",
-      "verification_status": "content_updated_pending_commit_and_live_verification"
+      "commit_sha": "932bb6f856c95f54ab67bd2e37c3f193901c10d2",
+      "verification_status": "main_commit_and_refetch_verified; live_deployment_check_pending"
     }
   ],
   "notes": [
