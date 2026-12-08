@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Yarn Calculator | Estimate Yarn, Skeins & Cost | The Yarn Nest</title>
+<meta name="description" content="Estimate how much yarn your crochet or knitting project needs. Calculate yarn grams, skeins and project cost using your own gauge swatch.">
+<link rel="canonical" href="https://www.theyarnnest.shop/yarn-calculator">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#332d2a;--muted:#766b63;--accent:#a96548;--accent-dark:#814a35;--cream:#faf6f1;--line:#e9dfd5;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:#faf8f5;color:var(--ink);font:16px/1.7 Poppins,Arial,sans-serif}a{color:var(--accent-dark)}.site-header{background:#fff;border-bottom:1px solid var(--line)}.header-inner{max-width:1100px;margin:auto;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:15px}.brand{font-weight:700;font-size:21px;text-decoration:none;color:var(--ink)}.brand span{color:var(--accent)}.navlinks{display:flex;gap:22px;flex-wrap:wrap}.navlinks a{text-decoration:none;font-size:14px}.wrap{max-width:980px;margin:38px auto;padding:0 20px}.intro{text-align:center;margin-bottom:28px}.eyebrow{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}.intro h1{font:700 clamp(32px,5vw,46px)/1.2 'Playfair Display',serif;margin:10px 0}.intro p{max-width:690px;margin:0 auto;color:var(--muted)}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,32px);box-shadow:0 8px 28px #34281d0a}.panel h2{font:700 25px 'Playfair Display',serif;margin:0 0 6px}.hint{color:var(--muted);font-size:13px;margin:0 0 22px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.field label{display:block;font-weight:600;font-size:13px;margin-bottom:7px}.field input,.field select{width:100%;min-height:48px;border:1px solid #d9cec3;border-radius:9px;padding:10px 12px;font:inherit;color:var(--ink);background:#fff}.field input:focus,.field select:focus{outline:3px solid #a9654826;border-color:var(--accent)}.unit-row{display:grid;grid-template-columns:1fr 145px;gap:10px}.section-label{font-weight:700;margin:26px 0 12px;padding-top:18px;border-top:1px solid var(--line)}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{border:0;border-radius:9px;padding:13px 22px;font:600 15px Poppins;cursor:pointer}.primary{background:var(--accent);color:#fff}.primary:hover{background:var(--accent-dark)}.secondary{background:#f4eee8;color:var(--ink)}.results{display:none;margin-top:24px;background:var(--cream);border:1px solid #e6d6c8;border-radius:14px;padding:22px}.results.show{display:block}.results h2{margin-bottom:14px}.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.metric{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}.metric span{display:block;color:var(--muted);font-size:12px}.metric strong{display:block;font-size:23px;color:var(--accent-dark);margin-top:4px}.note{font-size:13px;color:var(--muted);margin:15px 0 0}.error{color:#a12c2c;font-size:13px;margin-top:12px}.guide{margin-top:28px}.guide h2{font:700 24px 'Playfair Display',serif}.guide p,.guide li{color:#5f554e}.footer{text-align:center;padding:28px 20px;color:var(--muted);font-size:13px;margin-top:40px;border-top:1px solid var(--line);background:#fff}
+@media(max-width:650px){.header-inner{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.result-grid{grid-template-columns:1fr}.unit-row{grid-template-columns:1fr 115px}.wrap{margin-top:25px}}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="header-inner"><a class="brand" href="/">🧶 The Yarn <span>Nest</span></a><nav class="navlinks" aria-label="Main navigation"><a href="/">Home</a><a href="/blog">Blog</a><a href="/yarn-calculator" aria-current="page">Yarn Calculator</a></nav></div></header>
+<main class="wrap">
+<section class="intro"><div class="eyebrow">Free crochet & knitting tool</div><h1>Yarn Calculator</h1><p>Estimate the yarn for your next project using a small test swatch. Enter your project size, the yarn used in your swatch, and your skein details.</p></section>
+<section class="panel" aria-labelledby="calc-title">
+<h2 id="calc-title">Calculate your yarn</h2><p class="hint">For the most useful estimate, make a swatch with the same yarn, hook or needles, and stitch pattern as your project.</p>
+<form id="yarnForm">
+<div class="section-label">1. Project dimensions</div>
+<div class="grid">
+<div class="field"><label for="shape">Project shape</label><select id="shape"><option value="rectangle">Rectangle or square</option><option value="circle">Circle</option></select></div>
+<div class="field"><label for="unit">Measurement unit</label><select id="unit"><option value="cm">Centimetres (cm)</option><option value="in">Inches (in)</option></select></div>
+<div class="field"><label for="length" id="lengthLabel">Project length (cm)</label><input id="length" type="number" min="0.1" step="any" value="100" required></div>
+<div class="field" id="widthField"><label for="width">Project width (cm)</label><input id="width" type="number" min="0.1" step="any" value="80" required></div>
+</div>
+<div class="section-label">2. Your test swatch</div>
+<div class="grid">
+<div class="field"><label for="swatchLength" id="swatchLengthLabel">Swatch length (cm)</label><input id="swatchLength" type="number" min="0.1" step="any" value="10" required></div>
+<div class="field" id="swatchWidthField"><label for="swatchWidth">Swatch width (cm)</label><input id="swatchWidth" type="number" min="0.1" step="any" value="10" required></div>
+<div class="field"><label for="swatchGrams">Yarn used for the swatch (grams)</label><input id="swatchGrams" type="number" min="0.1" step="any" value="8" required></div>
+<div class="field"><label for="extra">Extra yarn allowance</label><select id="extra"><option value="0.10">10% (small projects)</option><option value="0.15" selected>15% (recommended)</option><option value="0.20">20% (texture or shaping)</option><option value="0.25">25% (large motifs or uncertainty)</option></select></div>
+</div>
+<div class="section-label">3. Skein and optional cost</div>
+<div class="grid">
+<div class="field"><label for="skeinGrams">Weight of one skein (grams)</label><input id="skeinGrams" type="number" min="1" step="any" value="100" required></div>
+<div class="field"><label for="price">Price per skein (optional)</label><input id="price" type="number" min="0" step="any" placeholder="e.g. 6.50"></div>
+<div class="field"><label for="currency">Price currency</label><select id="currency"><option value="$">USD ($)</option><option value="€">EUR (€)</option><option value="£">GBP (£)</option><option value="₨">PKR (₨)</option><option value="₹">INR (₹)</option><option value="A$">AUD (A$)</option><option value="C$">CAD (C$)</option></select></div>
+</div>
+<div class="actions"><button class="btn primary" type="submit"><i class="fa-solid fa-calculator"></i> Calculate yarn</button><button class="btn secondary" type="reset" id="resetBtn">Reset</button></div>
+<div id="error" class="error" role="alert" aria-live="polite"></div>
+</form>
+<div class="results" id="results" aria-live="polite">
+<h2>Your estimate</h2><div class="result-grid">
+<div class="metric"><span>Estimated yarn needed</span><strong id="gramsOut">—</strong></div>
+<div class="metric"><span>Number of skeins to buy</span><strong id="skeinsOut">—</strong></div>
+<div class="metric"><span>Estimated yarn cost</span><strong id="costOut">—</strong></div>
+</div><p class="note" id="detailOut"></p><p class="note">This is an estimate, not a guarantee. Stitch tension, yarn fibre, hook or needle size, shaping, and finishing can change actual usage. When possible, buy enough yarn from the same dye lot.</p>
+</div>
+</section>
+<section class="guide"><h2>How to get a better estimate</h2><ol><li>Make a test swatch using the exact yarn and stitch pattern planned for your project.</li><li>Measure the swatch after any washing or blocking you expect to do.</li><li>Weigh the swatch yarn accurately in grams. If you unravel the swatch, weigh the yarn used before making the project.</li><li>Enter your finished project dimensions and skein weight. The calculator adds an allowance for joins, tails, and small variations.</li></ol><p><strong>Formula:</strong> project area ÷ swatch area × swatch yarn weight, plus your selected extra allowance.</p></section>
+</main>
+<footer class="footer">© 2026 The Yarn Nest · Made with 🧶 for yarn lovers · <a href="/privacy">Privacy Policy</a></footer>
+<script>
+(function(){
+const $=id=>document.getElementById(id), form=$('yarnForm');
+function syncUnits(){const u=$('unit').value, suffix=u==='in'?'in':'cm';$('lengthLabel').textContent='Project '+($('shape').value==='circle'?'diameter':'length')+' ('+suffix+')';$('widthField').style.display=$('shape').value==='circle'?'none':'';$('swatchLengthLabel').textContent='Swatch '+($('shape').value==='circle'?'diameter':'length')+' ('+suffix+')';$('swatchWidthField').style.display=$('shape').value==='circle'?'none':'';['length','width','swatchLength','swatchWidth'].forEach(id=>{const el=$(id);if(el)el.placeholder=suffix;});$('width').required=$('shape').value!=='circle';$('swatchWidth').required=$('shape').value!=='circle';}
+$('unit').addEventListener('change',syncUnits);$('shape').addEventListener('change',syncUnits);syncUnits();
+form.addEventListener('submit',function(e){e.preventDefault();$('error').textContent='';const shape=$('shape').value,unit=$('unit').value,factor=unit==='in'?2.54:1;const L=Number($('length').value)*factor,W=Number($('width').value)*factor,SL=Number($('swatchLength').value)*factor,SW=Number($('swatchWidth').value)*factor,G=Number($('swatchGrams').value),skein=Number($('skeinGrams').value),extra=Number($('extra').value),price=$('price').value===''?null:Number($('price').value);const vals=[L,SL,G,skein,extra];if(shape!=='circle')vals.push(W,SW);if(vals.some(v=>!Number.isFinite(v)||v<=0)|| (price!==null&&(!Number.isFinite(price)||price<0))){$('error').textContent='Please enter valid positive measurements and yarn weights. Price must be zero or more.';$('results').classList.remove('show');return;}
+const projectArea=shape==='circle'?Math.PI*Math.pow(L/2,2):L*W;const swatchArea=shape==='circle'?Math.PI*Math.pow(SL/2,2):SL*SW;const base=projectArea/swatchArea*G;const needed=base*(1+extra);const skeins=Math.ceil(needed/skein);const total=needed/skein*skein;const currency=$('currency').value;
+$('gramsOut').textContent=Math.ceil(needed)+' g';$('skeinsOut').textContent=skeins+' skein'+(skeins===1?'':'s');$('costOut').textContent=price===null?'Not entered':currency+(skeins*price).toFixed(2);$('detailOut').textContent='Base estimate: '+base.toFixed(1)+' g · Allowance: '+(extra*100)+'% · Buy '+skeins+' skein(s), providing '+(skeins*skein).toFixed(0)+' g in total.';$('results').classList.add('show');$('results').scrollIntoView({behavior:'smooth',block:'nearest'});});
+$('resetBtn').addEventListener('click',function(){setTimeout(()=>{$('results').classList.remove('show');$('error').textContent='';syncUnits();},0);});
+})();
+</script>
+</body>
+</html>
