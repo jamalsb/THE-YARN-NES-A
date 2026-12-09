@@ -434,7 +434,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
         article_text, re.I
     )
     unsupported_first_person = re.search(
-        r"\\bI (?:tried|tested|made|crocheted|knitted|used|measured|found)\\b",
+        r"\bI (?:tried|tested|made|crocheted|knitted|used|measured|found)\b",
         article_text
     )
     if word_count < 650 or h2_count < 4 or not faq_match or faq_questions < 3:
