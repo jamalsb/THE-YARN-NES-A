@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-08",
-  "next_queue_position": 10,
-  "next_queue_item": "what-is-dk-weight-yarn.html",
+  "last_updated": "2026-12-09",
+  "next_queue_position": 12,
+  "next_queue_item": "free-shawl-knitting-patterns.html",
   "queue_order": [
     "how-to-crochet-a-blanket-for-beginners.html",
     "easy-crochet-christmas-ornaments.html",
@@ -12,8 +12,12 @@
     "scrap-yarn-crochet-projects.html",
     "best-crochet-kits-for-beginners.html",
     "best-yarn-for-crochet-bags.html",
-    "best-yarn-for-crochet-bags.html",
-    "crochet-triangle-shawl-pattern.html"
+    "crochet-triangle-shawl-pattern.html",
+    "what-is-dk-weight-yarn.html",
+    "what-is-yarn-weight.html",
+    "free-shawl-knitting-patterns.html",
+    "mini-wool-carding-machine-guide.html",
+    "how-to-weave-in-ends-in-crochet-neatly.html"
   ],
   "refreshed_pages": [
     {
@@ -132,6 +136,32 @@
       "commit_sha": "932bb6f856c95f54ab67bd2e37c3f193901c10d2",
       "verification_status": "GitHub main refetch verified; Cloudflare deployment after article commit; public URL fetch unavailable in web reader, so live page content not independently confirmed",
       "metadata_sitemap_commit_sha": "c2c17786a21b75cdcca55eb46d344814925daf7b"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/what-is-dk-weight-yarn",
+      "slug": "what-is-dk-weight-yarn",
+      "title": "What Is DK Weight Yarn? A Beginner-Friendly Category 3 Guide",
+      "primary_query_cluster": [
+        "dk weight yarn",
+        "what is dk weight yarn",
+        "dk yarn gauge"
+      ],
+      "date": "2026-12-09",
+      "commit_sha": "a7cf3ce586be72347bd9c2efe70258c4e97dc7c5",
+      "verification_status": "GitHub main update committed; final refetch and public deployment check pending"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/what-is-yarn-weight",
+      "slug": "what-is-yarn-weight",
+      "title": "What Is Yarn Weight? A Complete Guide to Yarn Sizes, Types and Uses",
+      "primary_query_cluster": [
+        "what is yarn weight",
+        "yarn weight chart",
+        "yarn weight categories"
+      ],
+      "date": "2026-12-09",
+      "commit_sha": "3356b8d2f46b37057b2e14b77f4d31a7dde5ebda",
+      "verification_status": "GitHub main update committed; final refetch and public deployment check pending"
     }
   ],
   "notes": [
@@ -145,6 +175,7 @@
     "2026-12-07: refreshed Scrap Yarn Crochet Projects and Best Crochet Kits for Beginners based on 28-day Search Console page/query data. Both HTML files were re-fetched from main and new sections/dateModified/canonical/image/affiliate card were verified. Sitemap lastmod updated. No new affiliate links, products, image URLs, post queue or publishing workflow changes. Keyword metrics service was unavailable due to insufficient OpenSEO organization credits; Search Console queries and positions are not monthly volume or KD.",
     "2026-12-08: refreshed Best Yarn for Crochet Bags as FIFO queue item 8, then Crochet Triangle Shawl Pattern as a fresh GSC opportunity (23 impressions, average position 21 in the 28-day page report). OpenSEO keyword metrics unavailable because the organization has insufficient credits; GSC average position and impressions are not monthly search volume or organic KD. Existing affiliate URLs and image references were left unchanged. Pending commit and deployment verification.",
     "2026-12-08 follow-up validation: corrected triangle-shawl document title and Open Graph headline to match the H1/BlogPosting headline; confirmed sitemap lastmod entries are 2026-12-08 for both refreshed URLs.",
-    "2026-12-08 final QA correction: restored the original triangle-shawl datePublished (2026-12-01) while retaining dateModified (2026-12-08); synchronized the breadcrumb title. Aligned the crochet-bag H1, Open Graph title and BlogPosting headline with its updated document title. The latest Worker deployment at 2026-12-08T03:20:09Z followed the primary article commit at 03:19:30Z; the public bag page showed the new comparison table. The triangle URL could not be read by the web inspection client, so its live content is not claimed as verified."
+    "2026-12-08 final QA correction: restored the original triangle-shawl datePublished (2026-12-01) while retaining dateModified (2026-12-08); synchronized the breadcrumb title. Aligned the crochet-bag H1, Open Graph title and BlogPosting headline with its updated document title. The latest Worker deployment at 2026-12-08T03:20:09Z followed the primary article commit at 03:19:30Z; the public bag page showed the new comparison table. The triangle URL could not be read by the web inspection client, so its live content is not claimed as verified.",
+    "2026-12-09: refreshed DK yarn guide as next FIFO item and current canonical yarn-weight overview as the next suitable yarn-guide page. GSC 28-day data (2026-11-09 to 2026-12-06): DK page 39 impressions, 1 click, average position 40.1. A legacy Shopify yarn-selection URL received 173 impressions, 1 click, average position 15.9; current canonical /what-is-yarn-weight is present in sitemap but not separately surfaced in the page rows, so the mapping is an opportunity signal rather than confirmed URL equivalence. Added practical DK gauge-swatch steps and a yarn-listing comparison table; preserved existing product links, images, canonical URLs and publication dates. OpenSEO keyword metrics could not be retrieved because organization credits are insufficient."
   ]
 }
