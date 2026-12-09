@@ -382,10 +382,10 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     # Editorial quality gate: stop shallow drafts before they become public pages.
     article_text = plain(article)
     word_count = len(article_text.split())
-    h2_count = len(re.findall(r"<h2\\b", article, re.I))
-    faq_match = re.search(r"<h[2-3]\\b[^>]*>[^<]*(?:faq|frequently asked questions)[^<]*</h[2-3]>", article, re.I)
+    h2_count = len(re.findall(r"<h2\b", article, re.I))
+    faq_match = re.search(r"<h[2-3]\b[^>]*>[^<]*(?:faq|frequently asked questions)[^<]*</h[2-3]>", article, re.I)
     faq_text = article[faq_match.end():] if faq_match else ""
-    faq_questions = len(re.findall(r"\\?", plain(faq_text)))
+    faq_questions = len(re.findall(r"\?", plain(faq_text)))
     unsupported_experience = re.search(
         r"based on my personal experience|i personally tested|i have tested this|i tested this yarn|my hands-on test",
         article_text, re.I
@@ -402,7 +402,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
             "that has not been documented. No page was published."
         )
 
-    title_match = re.search(r"<h1\\b[^>]*>(.*?)</h1>", article, re.I | re.S)
+    title_match = re.search(r"<h1\b[^>]*>(.*?)</h1>", article, re.I | re.S)
     if not title_match:
         raise RuntimeError("Generated article did not contain an h1 title.")
     title = plain(title_match.group(1))
