@@ -182,6 +182,43 @@ def generate_article_text(prompt):
         return text
 
 
+def editorial_review_article(article, primary_keyword, secondary_keywords, knowledge_base):
+    """Run a separate AI editorial-review pass; this is not represented as human review."""
+    review_prompt = f"""You are the independent editorial reviewer for The Yarn Nest, a practical crochet and yarn publication.
+Review and improve the draft below before it can be published.
+
+PRIMARY KEYWORD: {primary_keyword}
+RELATED TERMS: {", ".join(secondary_keywords)}
+
+EDITORIAL REVIEW REQUIREMENTS:
+- Preserve accurate, useful information and improve clarity, flow, natural wording, and reader usefulness.
+- Remove generic filler, repeated points, robotic transitions, exaggerated claims, and unnecessary keyword repetition.
+- Make the opening answer the reader's likely question quickly.
+- Ensure each section gives topic-specific information, practical decision help, examples, or steps rather than vague advice.
+- Add cautions or troubleshooting only when supported by the reference knowledge or established craft knowledge.
+- Never invent personal experience, testing, quotes, reviews, measurements, customer stories, or credentials.
+- Never imply that the publisher personally made or tested a project or product.
+- Never invent product specifications, prices, availability, safety claims, or citations.
+- If a factual claim is uncertain, qualify it or tell readers to check the yarn label, pattern, or manufacturer.
+- Keep crochet, knitting, and other crafts technically distinct.
+- Retain a useful FAQ with 3-5 distinct questions and answers.
+- Retain the H1 and required SEO_DESCRIPTION comment. Keep the primary keyword in the H1 and naturally in the opening.
+- Return clean semantic HTML only, followed by the SEO_DESCRIPTION comment. No Markdown fences or explanation.
+
+REFERENCE KNOWLEDGE:
+{knowledge_base}
+
+DRAFT TO REVIEW:
+{article}
+"""
+    reviewed = generate_article_text(review_prompt).strip()
+    reviewed = re.sub(r"^\x60\x60\x60(?:html)?\s*|\s*\x60\x60\x60$", "", reviewed, flags=re.I).strip()
+    if not reviewed or "<h1" not in reviewed.lower():
+        raise RuntimeError("EDITORIAL REVIEW FAILED: reviewer returned an empty or invalid draft. No article was published.")
+    print("Editorial review pass completed (AI-assisted; not a human review).")
+    return reviewed
+
+
 # Same header, navigation and footer as the hand-made articles, so every automatic post has a menu,
 # a privacy/affiliate-disclosure link and works on mobile (js/main.js powers the hamburger button).
 SITE_HEADER = (
@@ -379,6 +416,10 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     article = generate_article_text(prompt).strip()
     article = re.sub(r"^\x60\x60\x60(?:html)?\s*|\s*\x60\x60\x60$", "", article, flags=re.I).strip()
 
+    # Separate AI-assisted editorial review. Publication stops if the review fails.
+    article = editorial_review_article(article, primary_keyword, secondary_keywords, knowledge_base)
+    article = re.sub(r"^\\x60\\x60\\x60(?:html)?\\s*|\\s*\\x60\\x60\\x60$", "", article, flags=re.I).strip()
+
     # Editorial quality gate: stop shallow drafts before they become public pages.
     article_text = plain(article)
     word_count = len(article_text.split())
@@ -387,8 +428,14 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     faq_text = article[faq_match.end():] if faq_match else ""
     faq_questions = len(re.findall(r"\?", plain(faq_text)))
     unsupported_experience = re.search(
-        r"based on my personal experience|i personally tested|i have tested this|i tested this yarn|my hands-on test",
+        r"based on my personal experience|i personally tested|i have tested this|i tested this yarn|my hands-on test|"
+        r"when i made this|when i crocheted this|in my own projects|from my own experience|"
+        r"my customers|my students|my workshop|i recommend from experience",
         article_text, re.I
+    )
+    unsupported_first_person = re.search(
+        r"\\bI (?:tried|tested|made|crocheted|knitted|used|measured|found)\\b",
+        article_text
     )
     if word_count < 650 or h2_count < 4 or not faq_match or faq_questions < 3:
         raise RuntimeError(
@@ -396,7 +443,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
             f"FAQ found={bool(faq_match)}, FAQ questions={faq_questions}. "
             "No page was published; improve the draft and retry."
         )
-    if unsupported_experience:
+    if unsupported_experience or unsupported_first_person:
         raise RuntimeError(
             "EDITORIAL QUALITY GATE FAILED: the draft appears to claim personal product/technique experience "
             "that has not been documented. No page was published."
