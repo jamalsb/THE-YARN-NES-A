@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "jamalsb/THE-YARN-NES-A",
   "site": "https://www.theyarnnest.shop/",
-  "last_checked_on": "2026-12-07",
+  "last_checked_on": "2026-12-09",
   "checked_posts": [
     {
       "published_at": "2026-12-01T02:51:22Z",
@@ -150,6 +150,38 @@
       "action_needed": "Verify live deployment and public sitemap; confirm page is reachable, then allow Google to discover and crawl it. Request indexing manually in Search Console if a live test is available.",
       "last_checked_on": "2026-12-07",
       "canonical_url": "https://www.theyarnnest.shop/crochet-projects-for-beginners"
+    },
+    {
+      "published_at": "2026-12-08T14:21:50Z",
+      "title": "How to Make Crochet Christmas Bell Ornaments: Pattern, Shaping, and Finishing Guide",
+      "file": "crochet-christmas-bell-ornaments.html",
+      "canonical_url": "https://www.theyarnnest.shop/crochet-christmas-bell-ornaments",
+      "repository_sitemap": "present",
+      "live_public_sitemap": "not_confirmed_direct_fetch_unavailable",
+      "live_url_http_status": "not_verified_public_fetch_unavailable; Google page fetch SUCCESSFUL",
+      "google_url_inspection": "completed_by_api_2026-12-09",
+      "google_index_status": "indexed",
+      "last_crawl_time": "2026-12-08T20:35:18Z",
+      "google_selected_canonical_matches_declared": true,
+      "google_page_fetch": "SUCCESSFUL",
+      "action_needed": "No indexing request needed. Directly verify public URL and live sitemap membership when network access is available.",
+      "last_checked_on": "2026-12-09"
+    },
+    {
+      "published_at": "2026-12-08T11:20:17Z",
+      "title": "How to Design and Assemble a Crochet Flower Bouquet",
+      "file": "crochet-flower-bouquet.html",
+      "canonical_url": "https://www.theyarnnest.shop/crochet-flower-bouquet",
+      "repository_sitemap": "present",
+      "live_public_sitemap": "not_confirmed_direct_fetch_unavailable",
+      "live_url_http_status": "not_verified_public_fetch_unavailable; Google page fetch SUCCESSFUL",
+      "google_url_inspection": "completed_by_api_2026-12-09",
+      "google_index_status": "indexed",
+      "last_crawl_time": "2026-12-08T22:55:56Z",
+      "google_selected_canonical_matches_declared": true,
+      "google_page_fetch": "SUCCESSFUL",
+      "action_needed": "No indexing request needed. Directly verify public URL and live sitemap membership when network access is available.",
+      "last_checked_on": "2026-12-09"
     }
   ],
   "sitemap_observations": {
@@ -157,36 +189,37 @@
     "google_search_console_apex_sitemap_last_downloaded": "2026-12-02T10:04:00.507Z",
     "both_last_downloads_precede_the_two_latest_posts": true,
     "note": "Repository sitemap inclusion is confirmed. Live public sitemap fetch, current direct URL response, and fresh Google index status are not confirmed. Sitemap submission/download is not URL Inspection and is not proof of indexing.",
-    "checked_on": "2026-12-07",
+    "checked_on": "2026-12-09",
     "repository_sitemap_contains_latest_two": true,
     "latest_two_urls": [
-      "https://www.theyarnnest.shop/crochet-projects-for-beginners",
-      "https://www.theyarnnest.shop/crochet-tissue-box-cover-free-pattern"
+      "https://www.theyarnnest.shop/crochet-christmas-bell-ornaments",
+      "https://www.theyarnnest.shop/crochet-flower-bouquet"
     ],
     "live_public_sitemap": "Direct fetch unavailable; exact membership not confirmed for either URL.",
-    "search_console_access": "Connected verified property sc-domain:theyarnnest.shop; URL Inspection API queried 2026-12-07.",
+    "search_console_access": "Connected verified property sc-domain:theyarnnest.shop; URL Inspection API queried 2026-12-09.",
     "live_blog_listing_observation": "Public blog page could be read from a crawler snapshot crawled two days earlier; it listed posts only through 2026-11-29 and did not yet show the 2026-12-01 posts. Because this is an old crawl snapshot, it is not proof that the current live page is missing them.",
-    "direct_url_observation": "Direct public fetch unavailable for both latest URLs; do not infer 404."
+    "direct_url_observation": "Direct public fetch unavailable for both latest URLs; Google page fetch SUCCESSFUL for both."
   },
   "limitations": [
     "Google Search Console URL Inspection reads existing index status and does not run a live URL test or request indexing.",
     "Direct fetch of live sitemap and latest public URLs unavailable on 2026-12-07; this does not prove a 404.",
-    "Google URL Inspection API reads existing index status and does not run a live crawl or submit an indexing request."
+    "Google URL Inspection API reads existing index status and does not run a live crawl or submit an indexing request.",
+    "Direct public fetch of sitemap and latest URLs unavailable on 2026-12-09; Google Page Fetch succeeded for both inspected URLs."
   ],
   "latest_run": {
-    "checked_on": "2026-12-07",
+    "checked_on": "2026-12-09",
     "newest_posts": [
       {
-        "url": "https://www.theyarnnest.shop/crochet-projects-for-beginners",
-        "published_at": "2026-12-06T14:20:30Z",
+        "url": "https://www.theyarnnest.shop/crochet-christmas-bell-ornaments",
+        "published_at": "2026-12-08T14:21:50Z",
         "new_since_previous_run": true
       },
       {
-        "url": "https://www.theyarnnest.shop/crochet-tissue-box-cover-free-pattern",
-        "published_at": "2026-12-05T21:13:13Z",
-        "new_since_previous_run": false
+        "url": "https://www.theyarnnest.shop/crochet-flower-bouquet",
+        "published_at": "2026-12-08T11:20:17Z",
+        "new_since_previous_run": true
       }
     ],
-    "note": "Newest two posts selected from keyword_history.json published_at timestamps, checked against generated HTML canonical tags and repository sitemap. Google URL Inspection API read existing index status for both. New crochet-projects-for-beginners URL is unknown to Google; tissue box cover is submitted and indexed. Live public sitemap and direct URL fetch were inaccessible, so no 404 inferred and exact live sitemap membership remains unconfirmed."
+    "note": "Selected from keyword_history.json published_at timestamps; verified exact canonical tags in generated HTML and repository sitemap membership. Google Search Console inspection confirms both Submitted and indexed with successful page fetch and matching canonicals. Direct live sitemap and browser HTTP checks were inaccessible; do not infer 404."
   }
 }
