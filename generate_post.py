@@ -378,7 +378,31 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     # Gemini first; if it stays unavailable, fall back to the free API.
     article = generate_article_text(prompt).strip()
     article = re.sub(r"^\x60\x60\x60(?:html)?\s*|\s*\x60\x60\x60$", "", article, flags=re.I).strip()
-    title_match = re.search(r"<h1\b[^>]*>(.*?)</h1>", article, re.I | re.S)
+
+    # Editorial quality gate: stop shallow drafts before they become public pages.
+    article_text = plain(article)
+    word_count = len(article_text.split())
+    h2_count = len(re.findall(r"<h2\\b", article, re.I))
+    faq_match = re.search(r"<h[2-3]\\b[^>]*>[^<]*(?:faq|frequently asked questions)[^<]*</h[2-3]>", article, re.I)
+    faq_text = article[faq_match.end():] if faq_match else ""
+    faq_questions = len(re.findall(r"\\?", plain(faq_text)))
+    unsupported_experience = re.search(
+        r"based on my personal experience|i personally tested|i have tested this|i tested this yarn|my hands-on test",
+        article_text, re.I
+    )
+    if word_count < 650 or h2_count < 4 or not faq_match or faq_questions < 3:
+        raise RuntimeError(
+            f"EDITORIAL QUALITY GATE FAILED: {word_count} words, {h2_count} H2 sections, "
+            f"FAQ found={bool(faq_match)}, FAQ questions={faq_questions}. "
+            "No page was published; improve the draft and retry."
+        )
+    if unsupported_experience:
+        raise RuntimeError(
+            "EDITORIAL QUALITY GATE FAILED: the draft appears to claim personal product/technique experience "
+            "that has not been documented. No page was published."
+        )
+
+    title_match = re.search(r"<h1\\b[^>]*>(.*?)</h1>", article, re.I | re.S)
     if not title_match:
         raise RuntimeError("Generated article did not contain an h1 title.")
     title = plain(title_match.group(1))
@@ -448,8 +472,10 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
         compress_image(image_path)
         image_url = "https://www.theyarnnest.shop/" + image_path
     except Exception as image_exc:
-        print(f"WARNING: publishing without an image ({image_exc})")
-        image_path = credit_url = image_url = None
+        raise RuntimeError(
+            f"IMAGE QUALITY GATE FAILED: no suitable, unused craft image could be prepared ({image_exc}). "
+            "No article was published; resolve the image issue and retry."
+        ) from image_exc
     published_at = now.isoformat(timespec="seconds").replace("+00:00", "Z")
 
     # Structured data for search engines: BlogPosting + BreadcrumbList.
@@ -513,6 +539,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     gtag('config', 'G-ZT8H6KLQH6');
   </script>
 <link rel="stylesheet" href="css/chat.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5619905086772247" crossorigin="anonymous"></script>
 </head>
 <body>
 {SITE_HEADER}<main class="article-wrap"><a href="blog">← Back to Blog</a>
