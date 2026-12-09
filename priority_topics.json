@@ -133,9 +133,11 @@
         "how to crochet a sturdy basket"
       ],
       "publish_on": "2026-12-07",
-      "status": "pending",
+      "status": "published",
       "approved_at": "2026-12-07",
-      "source_note": "Owner-approved Pinterest email idea. US search volume and organic SEO difficulty not verified. Run the site's existing duplicate-intent check before drafting."
+      "source_note": "Owner-approved Pinterest email idea. US search volume and organic SEO difficulty not verified. Run the site's existing duplicate-intent check before drafting.",
+      "published_file": "crochet-basket-patterns.html",
+      "published_at": "2026-12-09T12:45:31Z"
     }
   ]
 }
