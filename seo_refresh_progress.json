@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-09",
-  "next_queue_position": 12,
-  "next_queue_item": "free-shawl-knitting-patterns.html",
+  "last_updated": "2026-12-10",
+  "next_queue_position": 13,
+  "next_queue_item": "mini-wool-carding-machine-guide.html (pending verification)",
   "queue_order": [
     "how-to-crochet-a-blanket-for-beginners.html",
     "easy-crochet-christmas-ornaments.html",
@@ -162,6 +162,32 @@
       "date": "2026-12-09",
       "commit_sha": "3356b8d2f46b37057b2e14b77f4d31a7dde5ebda",
       "verification_status": "GitHub main refetch verified; metadata, canonical, existing image and affiliate card retained; sitemap lastmod verified; public URL unavailable to web inspection tool, so live content not confirmed"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/free-shawl-knitting-patterns",
+      "slug": "free-shawl-knitting-patterns",
+      "title": "Free Shawl Knitting Patterns: 12 Styles and How to Choose",
+      "primary_query_cluster": [
+        "free shawl knitting patterns",
+        "beginner shawl knitting patterns",
+        "how to choose a shawl knitting pattern"
+      ],
+      "date": "2026-12-10",
+      "commit_sha": "3be2e29ae9fcce0d6bc2e6a3c22cbbe23df8ea8f",
+      "verification_status": "article_updated_and_refetched; metadata_and_sitemap_checked; live_cloudflare_propagation_not_yet_verified"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/how-to-weave-in-ends-in-crochet-neatly",
+      "slug": "how-to-weave-in-ends-in-crochet-neatly",
+      "title": "How to Weave in Ends in Crochet Neatly: Easy Step-by-Step Guide for Beginners",
+      "primary_query_cluster": [
+        "how to weave in ends in crochet",
+        "weave in crochet ends neatly",
+        "hide yarn tails in crochet"
+      ],
+      "date": "2026-12-10",
+      "commit_sha": "cea72749766d5585b31a0200dc8e97a1cb485354",
+      "verification_status": "article_updated_and_refetched; metadata_and_sitemap_checked; live_cloudflare_propagation_not_yet_verified"
     }
   ],
   "notes": [
@@ -177,6 +203,7 @@
     "2026-12-08 follow-up validation: corrected triangle-shawl document title and Open Graph headline to match the H1/BlogPosting headline; confirmed sitemap lastmod entries are 2026-12-08 for both refreshed URLs.",
     "2026-12-08 final QA correction: restored the original triangle-shawl datePublished (2026-12-01) while retaining dateModified (2026-12-08); synchronized the breadcrumb title. Aligned the crochet-bag H1, Open Graph title and BlogPosting headline with its updated document title. The latest Worker deployment at 2026-12-08T03:20:09Z followed the primary article commit at 03:19:30Z; the public bag page showed the new comparison table. The triangle URL could not be read by the web inspection client, so its live content is not claimed as verified.",
     "2026-12-09: refreshed DK yarn guide as next FIFO item and current canonical yarn-weight overview as the next suitable yarn-guide page. GSC 28-day data (2026-11-09 to 2026-12-06): DK page 39 impressions, 1 click, average position 40.1. A legacy Shopify yarn-selection URL received 173 impressions, 1 click, average position 15.9; current canonical /what-is-yarn-weight is present in sitemap but not separately surfaced in the page rows, so the mapping is an opportunity signal rather than confirmed URL equivalence. Added practical DK gauge-swatch steps and a yarn-listing comparison table; preserved existing product links, images, canonical URLs and publication dates. OpenSEO keyword metrics could not be retrieved because organization credits are insufficient.",
-    "2026-12-09 final verification: article files were re-fetched from main and matched updated blob SHAs; sitemap lastmod for both yarn guides was set to 2026-12-09 and rechecked. DK public URL returned HTTP-readable content with updated H1 but the newly added gauge-swatch section was not present in the fetched public rendering, so full live propagation is not confirmed. The current yarn-weight overview URL was inaccessible to the web inspection client. Cloudflare deployment list showed recent Worker deployments, but timestamps could not be confidently correlated with these GitHub article commits; no claim of complete deployment is made."
+    "2026-12-09 final verification: article files were re-fetched from main and matched updated blob SHAs; sitemap lastmod for both yarn guides was set to 2026-12-09 and rechecked. DK public URL returned HTTP-readable content with updated H1 but the newly added gauge-swatch section was not present in the fetched public rendering, so full live propagation is not confirmed. The current yarn-weight overview URL was inaccessible to the web inspection client. Cloudflare deployment list showed recent Worker deployments, but timestamps could not be confidently correlated with these GitHub article commits; no claim of complete deployment is made.",
+    "2026-12-10: refreshed Free Shawl Knitting Patterns (FIFO item 12) and How to Weave in Ends in Crochet Neatly (the next safe, existing tutorial after the pending machine-product page). The shawl page now states clearly that it compares twelve styles rather than reproducing twelve downloadable patterns, and includes a concise pre-cast-on checklist. The crochet-finishing page now includes a fabric-specific table for dense, textured, open, and slippery-yarn fabrics. Mini Wool Carding Machine guide remains pending at queue position 13 because the listing's exact machine function and affiliate-program availability were not independently verifiable in this run; no changes were made to its existing affiliate URL. Search Console reads were blocked by Windsor.ai Free-plan account-count limits (three connected accounts versus one included). OpenSEO keyword metrics were blocked because 6 credits remained while the request required about 17. Therefore no fresh monthly search volume or organic KD is claimed. Existing image and affiliate URLs on the two refreshed pages were preserved. Sitemap lastmod entries updated; Cloudflare propagation and public live-page content remain to be checked independently."
   ]
 }
