@@ -1,5 +1,5 @@
 {
-  "note": "Temporary three-article Pinterest editorial queue. Publish one queued topic per scheduled auto-blog run, in listed order. The normal approved-keyword automation resumes after all three are published. Dates use Pakistan time (UTC+05:00).",
+  "note": "Owner-approved crochet editorial priority queue. Publish one queued topic per scheduled auto-blog run, in listed order. HYPD search volume and advertiser competition are market estimates; advertiser competition is not organic keyword difficulty. The normal approved-keyword automation resumes after the queue is complete. Dates use Pakistan time (UTC+05:00).",
   "topics": [
     {
       "primary": "easy crochet gifts",
@@ -138,6 +138,91 @@
       "source_note": "Owner-approved Pinterest email idea. US search volume and organic SEO difficulty not verified. Run the site's existing duplicate-intent check before drafting.",
       "published_file": "crochet-basket-patterns.html",
       "published_at": "2026-12-09T12:45:31Z"
+    },
+    {
+      "primary": "crochet upcycling ideas",
+      "secondary": [
+        "crochet upcycle",
+        "upcycled crochet projects",
+        "crochet from old clothes",
+        "yarn upcycling crafts"
+      ],
+      "publish_on": "2026-12-11",
+      "status": "pending",
+      "approved_at": "2026-12-11",
+      "source_note": "Owner explicitly approved this as the first topic. Pinterest 2026 Hobbies Trend Report reported +523% for the exact Pinterest phrase crochet upcycle; this is Pinterest growth, not Google volume or organic KD. Keep the article focused on refreshing/repairing existing clothing."
+    },
+    {
+      "primary": "crochet bag charms",
+      "secondary": [
+        "crochet bag charm patterns",
+        "crochet flower bag charm",
+        "small crochet charms for bags"
+      ],
+      "publish_on": "2026-12-11",
+      "status": "pending",
+      "approved_at": "2026-12-11",
+      "source_note": "Owner-approved priority topic. HYPD US English: 1,600 average monthly searches; advertiser competition HIGH (index 99), not organic SEO KD. Broader bag-charm interest is supported by trend reports; do not claim the growth statistic is crochet-specific."
+    },
+    {
+      "primary": "unique amigurumi",
+      "secondary": [
+        "unique amigurumi ideas",
+        "unusual amigurumi ideas",
+        "creative crochet plushie ideas"
+      ],
+      "publish_on": "2026-12-11",
+      "status": "pending",
+      "approved_at": "2026-12-11",
+      "source_note": "Owner-approved priority topic. HYPD US English: 20 average monthly searches; advertiser competition LOW (index 24), not organic SEO KD. Pinterest 2026 report separately reports +56% for unique amigurumi searches."
+    },
+    {
+      "primary": "cotton vs acrylic yarn",
+      "secondary": [
+        "acrylic yarn vs cotton yarn",
+        "cotton or acrylic yarn for crochet",
+        "cotton vs acrylic yarn for crochet"
+      ],
+      "publish_on": "2026-12-11",
+      "status": "pending",
+      "approved_at": "2026-12-11",
+      "source_note": "Owner-approved priority topic. HYPD US English: 880 average monthly searches; advertiser competition MEDIUM (index 36), not organic SEO KD. Avoid overlap with existing yarn guides by making this a balanced fiber comparison."
+    },
+    {
+      "primary": "how to start a crochet business",
+      "secondary": [
+        "crochet business",
+        "selling crochet items",
+        "crochet business ideas"
+      ],
+      "publish_on": "2026-12-11",
+      "status": "pending",
+      "approved_at": "2026-12-11",
+      "source_note": "Owner-approved priority topic. HYPD US English: 320 average monthly searches; advertiser competition LOW (index 20), not organic SEO KD. Explain practical basics without promising income."
+    },
+    {
+      "primary": "selling crochet items",
+      "secondary": [
+        "selling crochet items from home",
+        "where to sell crochet items",
+        "best places to sell handmade crochet"
+      ],
+      "publish_on": "2026-12-11",
+      "status": "pending",
+      "approved_at": "2026-12-11",
+      "source_note": "Owner-approved priority topic. HYPD US English: 590 average monthly searches; advertiser competition LOW (index 26), not organic SEO KD. Keep this focused on sales channels and product listings, not general business setup."
+    },
+    {
+      "primary": "how to price crochet items",
+      "secondary": [
+        "crochet pricing formula",
+        "how to calculate crochet item prices",
+        "pricing handmade crochet products"
+      ],
+      "publish_on": "2026-12-11",
+      "status": "pending",
+      "approved_at": "2026-12-11",
+      "source_note": "Owner-approved priority topic. HYPD US English: 260 average monthly searches; advertiser competition LOW (index 5), not organic SEO KD. Include materials, labor, fees and a transparent example."
     }
   ]
 }
