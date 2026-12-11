@@ -186,3 +186,24 @@ The user's suggested strategy is to prioritize long-tail phrases that combine us
 7. Include useful, original instructions, clear headings, FAQs, relevant internal links, descriptive image alt text, canonical URL, meta description, and valid structured data.
 8. Do not publish until keyword verification evidence is complete and the user explicitly approves publication. Keep automated publishing paused.
 
+
+
+## I. Owner-approved priority topics added to Auto Flow — 2026-12-11
+
+The owner asked for the newly researched crochet topics to take priority in the scheduled Auto Flow. The following US English estimates were checked with HYPD on 2026-12-11. HYPD's competition label/index is **advertiser competition**, not organic SEO keyword difficulty. Semrush keyword reports could not be retrieved because the connected API balance was zero. These figures must not be presented as organic KD.
+
+| Primary keyword | US average monthly searches | Advertiser competition | Index | CPC (USD) | Editorial note |
+|---|---:|---|---:|---:|---|
+| crochet upcycling ideas | Not returned for this exact phrase | Not returned | — | — | Pinterest 2026 report separately reports +523% for the phrase “crochet upcycle”; Pinterest growth is not Google volume. |
+| crochet bag charms | 1,600 | High | 99 | 0.64 | Broader bag-charm trend is strong; do not claim the trend statistic is crochet-specific. |
+| unique amigurumi | 20 | Low | 24 | Not returned | Pinterest separately reports +56% for unique amigurumi searches. |
+| cotton vs acrylic yarn | 880 | Medium | 36 | 0.37 | Differentiate from existing project-specific yarn guides. |
+| how to start a crochet business | 320 | Low | 20 | 7.90 | Practical business-startup guide; no income promises. |
+| selling crochet items | 590 | Low | 26 | 2.97 | Sales channels and product listings; distinct from startup guide. |
+| how to price crochet items | 260 | Low | 5 | 0.79 | Materials, labor, fees and a transparent example. |
+
+The owner-approved priority order is: crochet upcycling ideas, crochet bag charms, unique amigurumi, cotton vs acrylic yarn, how to start a crochet business, selling crochet items, and how to price crochet items. These have been placed in the priority queue as owner-approved editorial topics. They are not represented as Semrush-verified or as having organic KD scores.
+
+**Not queued:** “beginner crochet kit” was not added as a new article because the repository already contains best-crochet-kits-for-beginners.html and amigurumi-crochet-kit-buying-guide.html; a broad new kit guide risks duplicating existing search intent. Revisit only if a clearly distinct gap appears in the live SERP.
+
+**Research limitation:** Semrush keyword summary/KD reports were unavailable because the connected Semrush API balance was zero. HYPD data above provides search-volume estimates and advertiser competition only. Do not infer organic SEO difficulty from it. The selected topics were added under the owner's explicit editorial approval, with this limitation recorded.
