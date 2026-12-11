@@ -2680,6 +2680,155 @@
       "editorial_note": "A useful guide to sturdy crochet basket patterns, shaping, bases, and yarn choices. Check for any new matching post before publishing.",
       "approved_by": "owner",
       "approved_at": "2026-12-07"
+    },
+    {
+      "primary": "crochet bag charms",
+      "secondary": [
+        "crochet bag charm patterns",
+        "crochet flower bag charm",
+        "small crochet charms for bags"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "source_note": "HYPD US English estimate checked 2026-12-11: 1,600 average monthly searches; advertiser competition HIGH (index 99); CPC $0.64. This is advertiser competition, not organic SEO KD. Pinterest/Michaels trend data supports broader bag-charm interest; crochet-specific trend growth not claimed.",
+      "editorial_note": "Owner approved for the priority editorial queue on 2026-12-11. Before drafting, inspect the current US SERP and check the full site for overlapping intent. Do not describe HYPD advertiser competition as organic SEO difficulty.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-11",
+      "metrics": {
+        "source": "HYPD AI Keyword Research",
+        "checked_at": "2026-12-11",
+        "country": "US",
+        "monthly_searches": 1600,
+        "advertiser_competition": "HIGH",
+        "competition_index": 99,
+        "cpc_usd": 0.64
+      }
+    },
+    {
+      "primary": "unique amigurumi",
+      "secondary": [
+        "unique amigurumi ideas",
+        "unusual amigurumi ideas",
+        "creative crochet plushie ideas"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "medium",
+      "source_note": "HYPD US English estimate checked 2026-12-11: 20 average monthly searches; advertiser competition LOW (index 24). Pinterest 2026 Hobbies report separately reports +56% for unique amigurumi searches. No organic SEO KD or live SERP review yet.",
+      "editorial_note": "Owner approved for the priority editorial queue on 2026-12-11. Before drafting, inspect the current US SERP and check the full site for overlapping intent. Do not describe HYPD advertiser competition as organic SEO difficulty.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-11",
+      "metrics": {
+        "source": "HYPD AI Keyword Research",
+        "checked_at": "2026-12-11",
+        "country": "US",
+        "monthly_searches": 20,
+        "advertiser_competition": "LOW",
+        "competition_index": 24
+      }
+    },
+    {
+      "primary": "cotton vs acrylic yarn",
+      "secondary": [
+        "acrylic yarn vs cotton yarn",
+        "cotton or acrylic yarn for crochet",
+        "cotton vs acrylic yarn for crochet"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "source_note": "HYPD US English estimate checked 2026-12-11: 880 average monthly searches; advertiser competition MEDIUM (index 36); CPC $0.37. This is advertiser competition, not organic SEO KD. Distinguish from existing project-specific yarn guides.",
+      "editorial_note": "Owner approved for the priority editorial queue on 2026-12-11. Before drafting, inspect the current US SERP and check the full site for overlapping intent. Do not describe HYPD advertiser competition as organic SEO difficulty.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-11",
+      "metrics": {
+        "source": "HYPD AI Keyword Research",
+        "checked_at": "2026-12-11",
+        "country": "US",
+        "monthly_searches": 880,
+        "advertiser_competition": "MEDIUM",
+        "competition_index": 36,
+        "cpc_usd": 0.37
+      }
+    },
+    {
+      "primary": "how to start a crochet business",
+      "secondary": [
+        "crochet business",
+        "selling crochet items",
+        "crochet business ideas"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "source_note": "HYPD US English estimate checked 2026-12-11: 320 average monthly searches; advertiser competition LOW (index 20); CPC $7.90. CPC and advertiser competition are not organic ranking difficulty. Owner explicitly approved this crochet-business topic.",
+      "editorial_note": "Owner approved for the priority editorial queue on 2026-12-11. Before drafting, inspect the current US SERP and check the full site for overlapping intent. Do not describe HYPD advertiser competition as organic SEO difficulty.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-11",
+      "metrics": {
+        "source": "HYPD AI Keyword Research",
+        "checked_at": "2026-12-11",
+        "country": "US",
+        "monthly_searches": 320,
+        "advertiser_competition": "LOW",
+        "competition_index": 20,
+        "cpc_usd": 7.9
+      }
+    },
+    {
+      "primary": "selling crochet items",
+      "secondary": [
+        "selling crochet items from home",
+        "where to sell crochet items",
+        "best places to sell handmade crochet"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "source_note": "HYPD US English estimate checked 2026-12-11: 590 average monthly searches; advertiser competition LOW (index 26); CPC $2.97. Advertiser competition is not organic SEO KD. Keep distinct from the broader business-startup article.",
+      "editorial_note": "Owner approved for the priority editorial queue on 2026-12-11. Before drafting, inspect the current US SERP and check the full site for overlapping intent. Do not describe HYPD advertiser competition as organic SEO difficulty.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-11",
+      "metrics": {
+        "source": "HYPD AI Keyword Research",
+        "checked_at": "2026-12-11",
+        "country": "US",
+        "monthly_searches": 590,
+        "advertiser_competition": "LOW",
+        "competition_index": 26,
+        "cpc_usd": 2.97
+      }
+    },
+    {
+      "primary": "how to price crochet items",
+      "secondary": [
+        "crochet pricing formula",
+        "how to calculate crochet item prices",
+        "pricing handmade crochet products"
+      ],
+      "status": "approved",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "high",
+      "source_note": "HYPD US English estimate checked 2026-12-11: 260 average monthly searches; advertiser competition LOW (index 5); CPC $0.79. Advertiser competition is not organic SEO KD. Article should explain materials, labor time, fees and a transparent pricing example.",
+      "editorial_note": "Owner approved for the priority editorial queue on 2026-12-11. Before drafting, inspect the current US SERP and check the full site for overlapping intent. Do not describe HYPD advertiser competition as organic SEO difficulty.",
+      "approved_by": "owner",
+      "approved_at": "2026-12-11",
+      "metrics": {
+        "source": "HYPD AI Keyword Research",
+        "checked_at": "2026-12-11",
+        "country": "US",
+        "monthly_searches": 260,
+        "advertiser_competition": "LOW",
+        "competition_index": 5,
+        "cpc_usd": 0.79
+      }
     }
   ],
   "keyword_strategy": {
