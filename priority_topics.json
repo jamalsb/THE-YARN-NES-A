@@ -148,9 +148,11 @@
         "yarn upcycling crafts"
       ],
       "publish_on": "2026-12-11",
-      "status": "pending",
+      "status": "published",
       "approved_at": "2026-12-11",
-      "source_note": "Owner explicitly approved this as the first topic. Pinterest 2026 Hobbies Trend Report reported +523% for the exact Pinterest phrase crochet upcycle; this is Pinterest growth, not Google volume or organic KD. Keep the article focused on refreshing/repairing existing clothing."
+      "source_note": "Owner explicitly approved this as the first topic. Pinterest 2026 Hobbies Trend Report reported +523% for the exact Pinterest phrase crochet upcycle; this is Pinterest growth, not Google volume or organic KD. Keep the article focused on refreshing/repairing existing clothing.",
+      "published_file": "crochet-upcycling-ideas.html",
+      "published_at": "2026-12-11T10:14:13Z"
     },
     {
       "primary": "crochet bag charms",
