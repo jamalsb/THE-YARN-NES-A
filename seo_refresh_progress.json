@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-10",
-  "next_queue_position": 13,
-  "next_queue_item": "mini-wool-carding-machine-guide.html (pending verification)",
+  "last_updated": "2026-12-11",
+  "next_queue_position": 17,
+  "next_queue_item": "next unrefreshed suitable published article after crochet-basket-patterns.html; use Search Console opportunity when access returns",
   "queue_order": [
     "how-to-crochet-a-blanket-for-beginners.html",
     "easy-crochet-christmas-ornaments.html",
@@ -17,7 +17,9 @@
     "what-is-yarn-weight.html",
     "free-shawl-knitting-patterns.html",
     "mini-wool-carding-machine-guide.html",
-    "how-to-weave-in-ends-in-crochet-neatly.html"
+    "how-to-weave-in-ends-in-crochet-neatly.html",
+    "crochet-christmas-bell-ornaments.html",
+    "crochet-basket-patterns.html"
   ],
   "refreshed_pages": [
     {
@@ -188,6 +190,33 @@
       "date": "2026-12-10",
       "commit_sha": "cea72749766d5585b31a0200dc8e97a1cb485354",
       "verification_status": "GitHub main commit and re-fetch verified; one canonical tag; BlogPosting JSON-LD parses; dateModified and sitemap lastmod verified; public URL returned HTTP-readable page but still serves pre-refresh title/content; latest Cloudflare Worker deployment 2026-12-10T03:36:37Z predates these article commits; live refresh not yet deployed/confirmed"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/crochet-christmas-bell-ornaments",
+      "slug": "crochet-christmas-bell-ornaments",
+      "title": "How to Make Crochet Christmas Bell Ornaments: Pattern, Shaping, and Finishing Guide",
+      "primary_query_cluster": [
+        "crochet Christmas bell ornaments",
+        "crochet bell ornament pattern",
+        "how to crochet Christmas bells"
+      ],
+      "date": "2026-12-11",
+      "commit_sha": "8562689538de84d8a8d6b95713e9621f0f55980a",
+      "verification_status": "article_refresh_committed; awaiting final refetch and public deployment confirmation"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/crochet-basket-patterns",
+      "slug": "crochet-basket-patterns",
+      "title": "How to Choose the Right Crochet Basket Patterns for Your Home",
+      "primary_query_cluster": [
+        "crochet basket patterns",
+        "easy crochet basket pattern",
+        "crochet storage basket pattern",
+        "how to crochet a sturdy basket"
+      ],
+      "date": "2026-12-11",
+      "commit_sha": "451e878830b7c97d388868b02f65b819936b2f3b",
+      "verification_status": "article_refresh_committed; awaiting final refetch and public deployment confirmation"
     }
   ],
   "notes": [
@@ -205,6 +234,7 @@
     "2026-12-09: refreshed DK yarn guide as next FIFO item and current canonical yarn-weight overview as the next suitable yarn-guide page. GSC 28-day data (2026-11-09 to 2026-12-06): DK page 39 impressions, 1 click, average position 40.1. A legacy Shopify yarn-selection URL received 173 impressions, 1 click, average position 15.9; current canonical /what-is-yarn-weight is present in sitemap but not separately surfaced in the page rows, so the mapping is an opportunity signal rather than confirmed URL equivalence. Added practical DK gauge-swatch steps and a yarn-listing comparison table; preserved existing product links, images, canonical URLs and publication dates. OpenSEO keyword metrics could not be retrieved because organization credits are insufficient.",
     "2026-12-09 final verification: article files were re-fetched from main and matched updated blob SHAs; sitemap lastmod for both yarn guides was set to 2026-12-09 and rechecked. DK public URL returned HTTP-readable content with updated H1 but the newly added gauge-swatch section was not present in the fetched public rendering, so full live propagation is not confirmed. The current yarn-weight overview URL was inaccessible to the web inspection client. Cloudflare deployment list showed recent Worker deployments, but timestamps could not be confidently correlated with these GitHub article commits; no claim of complete deployment is made.",
     "2026-12-10: refreshed Free Shawl Knitting Patterns (FIFO item 12) and How to Weave in Ends in Crochet Neatly (the next safe, existing tutorial after the pending machine-product page). The shawl page now states clearly that it compares twelve styles rather than reproducing twelve downloadable patterns, and includes a concise pre-cast-on checklist. The crochet-finishing page now includes a fabric-specific table for dense, textured, open, and slippery-yarn fabrics. Mini Wool Carding Machine guide remains pending at queue position 13 because the listing's exact machine function and affiliate-program availability were not independently verifiable in this run; no changes were made to its existing affiliate URL. Search Console reads were blocked by Windsor.ai Free-plan account-count limits (three connected accounts versus one included). OpenSEO keyword metrics were blocked because 6 credits remained while the request required about 17. Therefore no fresh monthly search volume or organic KD is claimed. Existing image and affiliate URLs on the two refreshed pages were preserved. Sitemap lastmod entries updated; Cloudflare propagation and public live-page content remain to be checked independently.",
-    "2026-12-10 final verification: both refreshed HTML files were re-fetched from GitHub main and their blob SHAs matched the update results; canonical count is one on each page; BlogPosting JSON-LD parses; sitemap lastmod entries are 2026-12-10; seo_refresh_progress.json contains both entries. Public URLs are readable but still show the previous page title/content, so the edits are not live yet. Cloudflare's newest Worker deployment was 2026-12-10T03:36:37Z, earlier than the two article commits made during this run. Do not claim Cloudflare propagation. Search Console reads remain blocked by Windsor.ai Free plan's connected-account limit, and OpenSEO metric retrieval was refused because only 6 credits remained versus about 17 required."
+    "2026-12-10 final verification: both refreshed HTML files were re-fetched from GitHub main and their blob SHAs matched the update results; canonical count is one on each page; BlogPosting JSON-LD parses; sitemap lastmod entries are 2026-12-10; seo_refresh_progress.json contains both entries. Public URLs are readable but still show the previous page title/content, so the edits are not live yet. Cloudflare's newest Worker deployment was 2026-12-10T03:36:37Z, earlier than the two article commits made during this run. Do not claim Cloudflare propagation. Search Console reads remain blocked by Windsor.ai Free plan's connected-account limit, and OpenSEO metric retrieval was refused because only 6 credits remained versus about 17 required.",
+    "2026-12-11: mini-wool-carding-machine-guide.html remains pending at queue position 13 because the exact listing function and current affiliate-program eligibility were not independently verified; its content and link were left unchanged. The already refreshed how-to-weave-in-ends page was not repeated. Added two new distinct existing pages after the completed queue entries: crochet Christmas bell ornaments (seasonal relevance) and crochet basket patterns (evergreen storage intent). Added shape troubleshooting, secure finishing and storage cautions to the bell guide; added a practical pattern-selection table, swatch test and care/load limitations to the basket guide. Preserved titles, slugs, canonical URLs, design, images, and existing affiliate links. Search Console access was unavailable in this run, so selection used sitemap/site relevance rather than GSC metrics. Semrush phrase_these returned 403 API UNITS BALANCE IS ZERO; monthly volume, organic KD and advertiser competition were not available and are not estimated. Human-authored competitor research reviewed Cilla Crochets (Dec 6-10 bauble series), Hooked by Robin (Dec 8 puff-post border), Katia (Dec 8 crochet sweater roundup), and current December pattern roundups; only broad editorial observations were applied, without copying text."
   ]
 }
