@@ -123,6 +123,72 @@ alongside yarn, not just the yarn itself. ([Hooks & Needles](https://hooksneedle
 tools or eco-friendly/recycled yarn specifically to current buyer demand — both are candidate
 buying-guide topics with clear commercial intent.
 
+## 7. Fall/winter 2026 refresh (update: 2026-12-11)
+
+A second research pass turned up more specific, currently-trending techniques, projects, and
+colors for the fall/winter 2026 season — fresher and more concrete than the earlier general
+color/technique sections above.
+
+**Knitting — fall 2026:**
+- **Classic cables and aran** — uneven, architectural cable patterns worked in fingering to
+  worsted weight yarn on wooden needles.
+- **Preppy argyle** — diamond motifs with layered textures, sport to worsted weight.
+- **Short-sleeve cardigans** for changeable weather, often worked on mini 2 cm needles.
+- **Back-to-basics** knits — top-down raglans, stockinette, and garter stitch, appealing to
+  makers wanting a simpler, calming project.
+- **Chunky/oversized knits** — chunky scarves and cowls pitched as approachable beginner
+  projects.
+
+**Crochet — fall 2026:**
+- **Modern granny squares and patchwork** in cardigans, bags, blankets, and accessories, with
+  unexpected, non-traditional color mixes (reinforces the granny-square gap already noted in
+  Section 5 above).
+- **Textured, dimensional crochet** — bobbles, 3D flowers, raised motifs, open mesh.
+
+**Colors for fall/winter 2026 (second source, broadly consistent with Section 4):** deep rust,
+ochre, sage, emerald, sapphire, burgundy, and warm neutrals; hand-dyed yarn recommended
+specifically for texture-forward projects. ([KnitPro fall 2026 trends](https://www.knitpro.eu/usa/blog/fall-2026-knitting-crochet-trends))
+
+**Knitwear fashion — 2026, a different angle (apparel/runway-driven, not craft-blog-driven):**
+- **Knit wool skirts**, including sweater-skirts, for warmth and texture, styled with knee-high
+  boots and colorful stockings.
+- **Bold pastels** replacing muted neutrals as a winter color direction — a notable contrast to
+  the earthy/muted palette in Sections 4 and 7, worth flagging in an article as "two different
+  moods competing this winter" rather than picking one as the only truth.
+- **"Knits on knits"** — prelayered sweaters/cardigans/tops designed to look like multiple layers
+  in a single piece.
+- **Knit bonnets** — cozy, slightly retro head/neck warmers.
+([WhoWhatWear knitwear trends 2026](https://www.whowhatwear.com/fashion/knitwear-trends-2026))
+
+**Sustainability keeps surfacing as a recurring maker value, not just a passing trend:**
+- Recycled yarns made from plastic bottles and textile waste.
+- Plant-based fibers — bamboo, hemp, linen — as synthetic alternatives.
+- Alongside two techniques worth naming directly: **brioche knitting** (thick, ribbed, textured
+  fabric) and **mosaic knitting** (colorwork using only one color per row, easier than it looks
+  for colorwork-curious beginners).
+- General maker mood: oversized/chunky comfort pieces, "reimagined classics" (familiar
+  sweaters/scarves/blankets updated with modern proportions), minimalist clean-line design, and a
+  stated preference for handmade, one-of-a-kind pieces over mass production.
+([Mary Maxim: latest knitting trends for modern makers](https://www.marymaxim.com/blogs/knit-1/the-latest-knitting-trends-for-modern-makers))
+
+**Holiday/gift crochet (checked for site gaps):** Christmas-specific crochet content —
+stockings, ornaments, mug cozies, mini "Christmas treasures," themed blankets — is a strong,
+recurring seasonal search pattern every year, confirmed across multiple pattern sites and
+Ravelry listings this search turned up. The site already has Christmas ornament and bell
+ornament posts; a **crochet mug cozy** pattern and a **crochet Christmas stocking** pattern are
+the two common holiday formats the site doesn't yet cover.
+([example listings](https://www.ravelry.com/patterns/library/evergreen-mug-cozy), [Crochet Crowd gift roundup](https://thecrochetcrowd.com/51-christmas-crochet-gift-ideas/))
+
+**New angles this pass adds for the writer:**
+- **Brioche and mosaic knitting** are good "next skill to learn" human-interest hooks for readers
+  who've mastered basic crochet/knit and want a confidence-building next step — frame as "you're
+  ready for this" rather than intimidating.
+- The **pastel-vs-earthy color split** this winter is itself a story: two camps of makers are
+  choosing opposite moods for the same season, which an article can use to let the reader "pick
+  their side" instead of being told one trend is the only correct one.
+- **Mug cozy and Christmas stocking** patterns are a concrete, low-effort, high-seasonal-demand
+  gap worth prioritizing for the next holiday content cycle.
+
 ## How to use this file
 
 1. Pick a gap above that doesn't duplicate an existing post (checked against the current `.html`
