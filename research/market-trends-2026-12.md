@@ -134,3 +134,99 @@ buying-guide topics with clear commercial intent.
    by the trend data above, before moving into the practical how-to — that's the gap between the
    site's current how-to tone and what's actually driving people to search for this content in
    the first place.
+
+
+---
+
+## Deep research update: 2026-12-11
+
+Research scope: current 2026 craft and yarn consumer signals, Pinterest hobby searches, Etsy marketplace trends, a 3,076-person yarn-consumer survey, and recent human-written crochet tutorials. The focus is the US/English-language audience because that is the site's established research market. These sources measure different things; Pinterest search growth, Etsy marketplace activity, retailer sales, survey responses, and YouTube views are not interchangeable and none of them is Google monthly search volume.
+
+### 7. What people are making and searching for now
+
+#### A. Crochet upcycling and visible repair: a strong new editorial opportunity
+
+Pinterest's August 25, 2026 Hobbies Trend Report describes a growing interest in making existing clothes personal rather than replacing them. Its search signal for "crochet upcycle" is +523%. Related signals include "cardigan upcycle" +109%, "darning stitch" +91%, and "wool leg warmers" +62%. These are Pinterest search-growth figures, not Google keyword volumes or sales. Source: https://newsroom.pinterest.com/news/2026-pinterest-hobbies-trend-report/.
+
+What this suggests: readers may want to add crochet details to clothes they already own: a collar or cuff trim, a patch over a worn area, a decorative pocket, a lace panel, or a small motif added to a denim or knit item. The appeal is personal style plus reuse, not simply making another new object.
+
+Site fit and overlap: the existing scrap-yarn-crochet-projects.html is about using leftover yarn for small projects. That is related but not the same intent as repairing or refreshing an existing garment. A new article should focus on clothing upcycling and explain what can safely be added to different fabrics, how to secure crochet motifs, how to wash the finished item, and when a repair is not suitable. Avoid implying that a decorative patch restores structural strength to damaged fabric.
+
+Candidate article: "Crochet Upcycling Ideas: Refresh Clothes with Yarn and Simple Stitches". Validate the exact primary keyword and US SERP before approval.
+
+#### B. Small, playful accessories and bag charms
+
+Michaels' 2026 Creativity Trend Report reports bag-charm searches up 912% year over year as part of a broader move toward expressive, handmade gifts. Pinterest's 2026 report also shows strong interest in small, tactile, giftable craft projects, including clay bag charms (+1,499%) and beaded bag charms (+965%). These figures are about bag charms and related crafts overall; they do not prove that crochet bag charms alone grew by those amounts. Sources: https://www.prnewswire.com/news-releases/michaels-unveils-2026-creativity-trend-report-revealing-a-shift-towards-creative-living-in-the-analog-era-302709301.html and https://newsroom.pinterest.com/news/2026-pinterest-hobbies-trend-report/.
+
+What this suggests: a small crocheted charm can be a low-commitment way to use scraps, personalize a tote or backpack, or make a quick gift. The article should show scale, attachment options, yarn thickness, stuffing or no-stuffing choices, and how to make the attachment secure. Do not present the general bag-charm statistic as crochet-specific demand.
+
+Site fit and overlap: the site has a broad easy-crochet-gifts article and a scrap-yarn projects article, so a new post must be a genuinely focused tutorial or roundup about bag charms, not another generic gift list.
+
+Candidate article: "Crochet Bag Charms: Small Projects for Personalising Everyday Bags". Check the existing gift article's full scope and keyword overlap before selecting a primary query.
+
+#### C. Distinctive amigurumi, not just basic stuffed animals
+
+Pinterest's 2026 Hobbies report lists "unique amigurumi" at +56%. The same report places it in a wider movement toward tactile, beginner-friendly and giftable hobbies. Source: https://newsroom.pinterest.com/news/2026-pinterest-hobbies-trend-report/.
+
+What this suggests: readers may be interested in unusual silhouettes, miniature scenes, tiny food-inspired toys, sea creatures, and expressive handmade characters rather than only standard teddy bears. The opportunity is to explain what makes a design distinctive and how shape, texture, colour placement and finishing create personality.
+
+Site fit and overlap: amigurumi-crochet-kit-buying-guide.html already serves a buying-guide intent. A new article should not repeat kit selection. A pattern roundup or a practical guide to designing distinctive shapes could be separate, provided the live SERP confirms a distinct intent. Any pattern instructions must be original or properly licensed; do not reproduce another designer's pattern.
+
+Candidate article: "Unique Amigurumi Ideas: How to Make Small Crochet Toys Stand Out". Treat the Pinterest figure as a trend signal, not a promise of Google traffic.
+
+#### D. Craft kits and making together
+
+Michaels reports that searches for analog hobbies including knitting and crocheting rose 136% over six months, while yarn-accessory sales grew 40% year over year. Its report also lists Craft Night searches +103%, Girls Night Crafts +242%, and guided craft-kit sales +86% year over year. Etsy's Fall/Winter 2026 report describes holiday craft gatherings and reports DIY-activity searches +8,500%; this is a broad DIY figure, not a yarn-kit statistic. Sources: https://www.prnewswire.com/news-releases/michaels-unveils-2026-creativity-trend-report-revealing-a-shift-towards-creative-living-in-the-analog-era-302709301.html and https://www.etsy.com/seller-handbook/article/seller-trend-report-fall-and-winter-2026/1521255894814.
+
+What this suggests: a beginner-friendly crochet kit can be framed as an experience: everything needed for one achievable project, clear skill level, a realistic time estimate, a printed or accessible pattern, and a finished item the learner can keep or gift. Articles should explain exactly what a kit should contain and what a buyer may still need separately. Avoid calling a kit complete unless its contents have been checked.
+
+Candidate article: "What Should a Beginner Crochet Kit Include? A Practical Buying Guide". Before writing, check whether this overlaps the existing amigurumi kit guide; if so, keep the new article category-wide and genuinely broader.
+
+#### E. Yarn choice changes as makers gain experience
+
+The Yarn Industry Consumer Survey 2026, reported by Craft Industry Alliance, included 3,076 respondents across five yarn brands. It found that beginners often start with acrylic and synthetic yarns, while experienced makers gravitate more toward wool, other natural fibers and hand-dyed yarn. Crocheters showed a stronger preference for cotton and synthetics, while knitters, especially advanced knitters, leaned more heavily toward wool. The report also describes rising interest in sustainability and ethically sourced materials. Source: https://craftindustryalliance.org/yarn-industry-consumer-survey-results-2026/.
+
+The same report says YouTube is three times more likely than family members to be the entry point for beginners today. It also notes that clothing projects nearly double as skill increases, while home décor remains steady across skill levels.
+
+What this suggests: one universal "best yarn" answer is not useful. Readers need to match fiber to project, skill, care requirements, climate, budget and feel. Cotton may be practical for many crochet accessories and home projects; acrylic can be accessible and easy-care; wool offers warmth and elasticity but needs care-label attention. These are general material characteristics, not a claim that one fiber is best for every project.
+
+Candidate article: "Cotton, Acrylic or Wool: How to Choose Yarn for Your Crochet Project". This must be differentiated from existing yarn guides such as best-yarn-for-crochet-bags.html and any dishcloth-yarn guide already in the repository. A broad comparison should include project-specific pros and cons, care, drape, stitch definition, stretch, price considerations and sample swatching.
+
+#### F. Textured stitch projects and stitch-alongs remain active
+
+Recent human-written specialist publishing gives a useful editorial signal. Hooked by Robin's December 2026 archive includes a puff-post border, block-stitch square, modified mosaic granny square, V-stitch relief square and large puff-post square, each with video and written pattern support. The Crochet Crowd is publishing 2026 stitch-along and blanket studies, including textured and double-sided stitch concepts. Moogly's 2026 CAL uses a series of afghan blocks with named designers, yarn choices, sizing guidance, blocking notes and a community sharing element. Sources: https://www.hookedbyrobin.com/archive, https://thecrochetcrowd.com/crochet-study-of-staying-put-blanket-stitch-along/, and https://www.mooglyblog.com/cal-2026-24/.
+
+These examples show what established human makers are actively teaching and how they structure useful content. They are editorial observations, not proof of search volume. The repeated pattern is specific stitch instruction, a visible finished result, written steps alongside video, yarn and hook details, and community participation. The Yarn Nest should learn from the completeness and clarity, not imitate an individual creator's wording or signature style.
+
+### 8. Research-backed editorial shortlist
+
+Priority below reflects the combination of current trend evidence, potential reader usefulness, commercial relevance and apparent site gap. It is not a ranking by Google search volume or SEO difficulty.
+
+1. Crochet clothing upcycling and repair — strongest distinct Pinterest trend signal (+523% for crochet upcycle); practical, timely and sustainability-led. Keep the scope to safe decorative refreshes and simple repairs.
+2. Crochet bag charms — strong broader bag-charm demand signal (+912% at Michaels); a focused small-project tutorial could connect trends to yarn and tools. Confirm crochet-specific search demand.
+3. Unique amigurumi ideas — Pinterest reports +56%; build beyond the existing kit-buying guide and avoid repeating basic toy content.
+4. Beginner crochet kit buying guide — supported by rising craft-night and guided-kit activity; first check overlap with the amigurumi kit guide.
+5. Choosing cotton, acrylic or wool for a project — backed by the 3,076-person consumer survey; useful commercial intent, but must be carefully separated from existing project-specific yarn guides.
+6. Textured stitch sampler or stitch-along format — supported by recent specialist publishing; potentially useful as a series, but verify keyword demand and existing blanket/stitch page overlap first.
+7. Medieval-inspired knitting — Pinterest lists "medieval knitting" +275%; interesting but niche and not yet a priority. Research further before allocating an article.
+
+### 9. Human-writing and article-quality standard reinforced by this research
+
+The best specialist examples do not merely list ideas. They tell the reader what the finished project is, who it suits, what materials are needed, and where mistakes are likely. For The Yarn Nest:
+
+- Start with a recognisable reader situation or a concrete reason the topic matters. Do not invent a personal anecdote or claim the author made/tested an item unless that actually happened.
+- Explain the trend with its source, date, platform and measurement. Say "Pinterest searches rose" or "Etsy sales rose" rather than turning either into an unsupported claim about all crocheters.
+- Give useful specifics: yarn fiber and weight, approximate quantity only when supported, hook size, gauge or swatch advice, skill level, care, finishing and realistic limitations.
+- Use original examples and natural variation in sentence length. Avoid repetitive template openings, inflated claims, keyword stuffing and generic AI-sounding transitions.
+- For tutorials, show the finished result early, provide clear steps and close-up process images, explain stitch abbreviations, include troubleshooting and answer real beginner questions.
+- For buying guides, compare products by the reader's actual use case and explain trade-offs. Do not invent prices, test results, product specifications or affiliate availability.
+- Read relevant human-written work from Moogly, The Crochet Crowd, TL Yarn Crafts, Hooked by Robin and All About Ami before drafting. Learn their general editorial strengths, never copy their wording, distinctive voice, or pattern instructions.
+- Complete the existing Human Quality Check before an article is treated as ready: accuracy, originality, usefulness, depth, image relevance, internal links, disclosures, and whether a real reader would leave with a practical answer.
+
+### 10. What is not yet verified
+
+- No new candidate in this update has verified Google US monthly search volume, organic keyword difficulty, or a completed live Google SERP review.
+- Pinterest search-growth percentages, Etsy search/sales changes, Michaels retailer figures, survey responses and YouTube engagement are separate datasets with different audiences and methods. Do not combine them into one market-size estimate.
+- The trend report data supports editorial exploration only. It does not authorize adding keywords as verified, changing the automated workflow, or publishing an article.
+- Before any article is approved: check the full existing site for duplication, use Semrush/OpenSEO or another suitable SEO provider for US English keyword metrics, inspect the live Google SERP, confirm search intent, and record source/date/measurement in the keyword research ledger.
+
