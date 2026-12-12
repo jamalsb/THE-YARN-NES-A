@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-11",
-  "next_queue_position": 17,
-  "next_queue_item": "next unrefreshed suitable published article after crochet-basket-patterns.html; use Search Console opportunity when access returns",
+  "last_updated": "2026-12-12",
+  "next_queue_position": 19,
+  "next_queue_item": "next unrefreshed suitable published article after how-to-hold-crochet-hook.html; select using Search Console when access returns",
   "queue_order": [
     "how-to-crochet-a-blanket-for-beginners.html",
     "easy-crochet-christmas-ornaments.html",
@@ -19,7 +19,9 @@
     "mini-wool-carding-machine-guide.html",
     "how-to-weave-in-ends-in-crochet-neatly.html",
     "crochet-christmas-bell-ornaments.html",
-    "crochet-basket-patterns.html"
+    "crochet-basket-patterns.html",
+    "how-to-read-crochet-pattern.html",
+    "how-to-hold-crochet-hook.html"
   ],
   "refreshed_pages": [
     {
@@ -217,6 +219,34 @@
       "date": "2026-12-11",
       "commit_sha": "451e878830b7c97d388868b02f65b819936b2f3b",
       "verification_status": "GitHub main refetch verified; article section present; dateModified 2026-12-11; canonical retained; sitemap lastmod verified; Cloudflare latest deployment predates this commit; public page could not be independently inspected"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/how-to-read-crochet-pattern",
+      "slug": "how-to-read-crochet-pattern",
+      "title": "How to Read a Crochet Pattern: A Beginner-Friendly Guide",
+      "primary_query_cluster": [
+        "how to read a crochet pattern",
+        "crochet pattern abbreviations",
+        "US vs UK crochet terms",
+        "how to read crochet charts"
+      ],
+      "date": "2026-12-12",
+      "commit_sha": "274c4427326a6d5ada304346d654e23c6897f249",
+      "verification_status": "GitHub main commit and re-fetch verified; added punctuation/repeats, US/UK terminology, chart reading and start checklist; sitemap updated; live public propagation not yet checked"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/how-to-hold-crochet-hook",
+      "slug": "how-to-hold-crochet-hook",
+      "title": "How to Hold a Crochet Hook Properly",
+      "primary_query_cluster": [
+        "how to hold a crochet hook",
+        "pencil grip crochet",
+        "knife grip crochet",
+        "comfortable crochet hook grip"
+      ],
+      "date": "2026-12-12",
+      "commit_sha": "81454940168a389acda84e43403283a63eaa09b3",
+      "verification_status": "GitHub main commit and re-fetch verified; added hook-handle fit and grip check; sitemap updated; live public propagation not yet checked"
     }
   ],
   "notes": [
@@ -236,6 +266,7 @@
     "2026-12-10: refreshed Free Shawl Knitting Patterns (FIFO item 12) and How to Weave in Ends in Crochet Neatly (the next safe, existing tutorial after the pending machine-product page). The shawl page now states clearly that it compares twelve styles rather than reproducing twelve downloadable patterns, and includes a concise pre-cast-on checklist. The crochet-finishing page now includes a fabric-specific table for dense, textured, open, and slippery-yarn fabrics. Mini Wool Carding Machine guide remains pending at queue position 13 because the listing's exact machine function and affiliate-program availability were not independently verifiable in this run; no changes were made to its existing affiliate URL. Search Console reads were blocked by Windsor.ai Free-plan account-count limits (three connected accounts versus one included). OpenSEO keyword metrics were blocked because 6 credits remained while the request required about 17. Therefore no fresh monthly search volume or organic KD is claimed. Existing image and affiliate URLs on the two refreshed pages were preserved. Sitemap lastmod entries updated; Cloudflare propagation and public live-page content remain to be checked independently.",
     "2026-12-10 final verification: both refreshed HTML files were re-fetched from GitHub main and their blob SHAs matched the update results; canonical count is one on each page; BlogPosting JSON-LD parses; sitemap lastmod entries are 2026-12-10; seo_refresh_progress.json contains both entries. Public URLs are readable but still show the previous page title/content, so the edits are not live yet. Cloudflare's newest Worker deployment was 2026-12-10T03:36:37Z, earlier than the two article commits made during this run. Do not claim Cloudflare propagation. Search Console reads remain blocked by Windsor.ai Free plan's connected-account limit, and OpenSEO metric retrieval was refused because only 6 credits remained versus about 17 required.",
     "2026-12-11: mini-wool-carding-machine-guide.html remains pending at queue position 13 because the exact listing function and current affiliate-program eligibility were not independently verified; its content and link were left unchanged. The already refreshed how-to-weave-in-ends page was not repeated. Added two new distinct existing pages after the completed queue entries: crochet Christmas bell ornaments (seasonal relevance) and crochet basket patterns (evergreen storage intent). Added shape troubleshooting, secure finishing and storage cautions to the bell guide; added a practical pattern-selection table, swatch test and care/load limitations to the basket guide. Preserved titles, slugs, canonical URLs, design, images, and existing affiliate links. Search Console access was unavailable in this run, so selection used sitemap/site relevance rather than GSC metrics. Semrush phrase_these returned 403 API UNITS BALANCE IS ZERO; monthly volume, organic KD and advertiser competition were not available and are not estimated. Human-authored competitor research reviewed Cilla Crochets (Dec 6-10 bauble series), Hooked by Robin (Dec 8 puff-post border), Katia (Dec 8 crochet sweater roundup), and current December pattern roundups; only broad editorial observations were applied, without copying text.",
-    "Final verification 2026-12-11: both refreshed article files were re-fetched from GitHub main and their new sections/dateModified confirmed; sitemap entries were re-fetched with 2026-12-11 lastmod; seo_refresh_progress.json was re-fetched with next_queue_position 17. Latest Cloudflare Worker deployment returned by the API was 2026-12-10T16:45:34.809801Z, before the 2026-12-11 article commits. The web inspection client could not access either public article URL, so live page status remains unconfirmed; no manual Worker deployment was initiated."
+    "Final verification 2026-12-11: both refreshed article files were re-fetched from GitHub main and their new sections/dateModified confirmed; sitemap entries were re-fetched with 2026-12-11 lastmod; seo_refresh_progress.json was re-fetched with next_queue_position 17. Latest Cloudflare Worker deployment returned by the API was 2026-12-10T16:45:34.809801Z, before the 2026-12-11 article commits. The web inspection client could not access either public article URL, so live page status remains unconfirmed; no manual Worker deployment was initiated.",
+    "2026-12-12: Search Console 28-day page/query read was blocked by Windsor.ai Free plan account-count limit (3 connected accounts: GA4, Search Console, YouTube; Free includes 1). Mini Wool Carding Machine page was left untouched because its existing CTA promotes powered machinery; this run focused on safe crochet-learning content and did not modify that page or its affiliate URL. Refreshed how-to-read-crochet-pattern.html with punctuation/repeats, US/UK terminology, chart-reading and a start checklist; refreshed how-to-hold-crochet-hook.html with practical handle-fit and grip checks. Existing affiliate URLs and image URLs were unchanged. Sitemap dates updated. No new posts or publishing queue changes."
   ]
 }
