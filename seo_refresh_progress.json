@@ -231,7 +231,7 @@
         "how to read crochet charts"
       ],
       "date": "2026-12-12",
-      "commit_sha": "274c4427326a6d5ada304346d654e23c6897f249",
+      "commit_sha": "22b51ea8b55ff16bb535bac349bd1b10108f4f43",
       "verification_status": "GitHub main commit and re-fetch verified; added punctuation/repeats, US/UK terminology, chart reading and start checklist; sitemap updated; live public propagation not yet checked"
     },
     {
@@ -245,7 +245,7 @@
         "comfortable crochet hook grip"
       ],
       "date": "2026-12-12",
-      "commit_sha": "81454940168a389acda84e43403283a63eaa09b3",
+      "commit_sha": "bf4189595a2ca9dad8d74ae79be2af52d560e298",
       "verification_status": "GitHub main commit and re-fetch verified; added hook-handle fit and grip check; sitemap updated; live public propagation not yet checked"
     }
   ],
