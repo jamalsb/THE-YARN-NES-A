@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "jamalsb/THE-YARN-NES-A",
   "site": "https://www.theyarnnest.shop/",
-  "last_checked_on": "2026-12-11",
+  "last_checked_on": "2026-12-12",
   "checked_posts": [
     {
       "published_at": "2026-12-01T02:51:22Z",
@@ -198,6 +198,35 @@
       "last_checked_on": "2026-12-11",
       "google_page_fetch": "SUCCESSFUL",
       "google_selected_canonical_matches_declared": true
+    },
+    {
+      "published_at": "2026-12-11T10:14:13Z",
+      "title": "Crochet Upcycling Ideas: Transform Old Clothes into New Treasures",
+      "file": "crochet-upcycling-ideas.html",
+      "canonical_url": "https://www.theyarnnest.shop/crochet-upcycling-ideas",
+      "repository_sitemap": "present",
+      "live_public_sitemap": "not_confirmed_direct_fetch_unavailable",
+      "live_url_http_status": "not_verified_public_fetch_unavailable",
+      "google_url_inspection": "not_confirmed_2026-12-12_search_console_connector_has_no_url_inspection_action",
+      "google_index_status": "unknown",
+      "last_crawl_time": null,
+      "action_needed": "Open URL Inspection in Search Console, run Test Live URL and request indexing if eligible; verify live sitemap membership and HTTP response.",
+      "last_checked_on": "2026-12-12"
+    },
+    {
+      "published_at": "2026-12-11T09:00:00Z",
+      "title": "Häkeltiere für Anfänger: 7 einfache Tiere mit Schritt-für-Schritt-Tipps",
+      "file": "haekeltiere-fuer-anfaenger.html",
+      "canonical_url": "https://www.theyarnnest.shop/haekeltiere-fuer-anfaenger",
+      "repository_sitemap": "present",
+      "live_public_sitemap": "not_confirmed_direct_fetch_unavailable",
+      "live_url_http_status": "not_verified_public_fetch_unavailable",
+      "google_url_inspection": "not_confirmed_2026-12-12_search_console_connector_has_no_url_inspection_action",
+      "google_index_status": "unknown",
+      "last_crawl_time": null,
+      "action_needed": "This is a German-language one-off market test explicitly marked as requiring owner approval before auto-publishing. Confirm publication was intended; inspect URL in Search Console and verify live sitemap/HTTP response.",
+      "last_checked_on": "2026-12-12",
+      "note": "keyword_history marks this one-off German market test as requiring owner approval; it is already present as published in repository history and HTML."
     }
   ],
   "sitemap_observations": {
@@ -205,16 +234,16 @@
     "google_search_console_apex_sitemap_last_downloaded": "2026-12-02T10:04:00.507Z",
     "both_last_downloads_precede_the_two_latest_posts": true,
     "note": "Repository sitemap inclusion is confirmed. Live public sitemap fetch, current direct URL response, and fresh Google index status are not confirmed. Sitemap submission/download is not URL Inspection and is not proof of indexing.",
-    "checked_on": "2026-12-11",
+    "checked_on": "2026-12-12",
     "repository_sitemap_contains_latest_two": true,
     "latest_two_urls": [
-      "https://www.theyarnnest.shop/crochet-basket-patterns",
-      "https://www.theyarnnest.shop/crochet-christmas-bell-ornaments"
+      "https://www.theyarnnest.shop/crochet-upcycling-ideas",
+      "https://www.theyarnnest.shop/haekeltiere-fuer-anfaenger"
     ],
-    "live_public_sitemap": "Direct public fetch unavailable; exact current membership not independently confirmed.",
-    "search_console_access": "Connected verified property sc-domain:theyarnnest.shop; URL Inspection API queried 2026-12-11 for both latest URLs.",
+    "live_public_sitemap": "Direct fetch unavailable; exact current URL membership not independently confirmed.",
+    "search_console_access": "Windsor Search Console connector shows the verified property sc-domain:theyarnnest.shop is connected. Its available actions provide Search Analytics and sitemap metrics, not URL Inspection or Request Indexing; therefore no URL Inspection was claimed.",
     "live_blog_listing_observation": "Public blog page could be read from a crawler snapshot crawled two days earlier; it listed posts only through 2026-11-29 and did not yet show the 2026-12-01 posts. Because this is an old crawl snapshot, it is not proof that the current live page is missing them.",
-    "direct_url_observation": "Direct public fetch unavailable for both URLs; Google page fetch SUCCESSFUL for both."
+    "direct_url_observation": "Direct public fetch of sitemap and both latest article URLs failed in this run; no HTTP status or 404 inferred."
   },
   "limitations": [
     "Google Search Console URL Inspection reads existing index status and does not run a live URL test or request indexing.",
@@ -222,22 +251,23 @@
     "Google URL Inspection API reads existing index status and does not run a live crawl or submit an indexing request.",
     "Direct public fetch of sitemap and latest URLs unavailable on 2026-12-09; Google Page Fetch succeeded for both inspected URLs.",
     "2026-12-10: Direct public fetch of sitemap and latest post URLs unavailable; Search Console data read paused by Windsor.ai Free-plan account limit. No fresh URL Inspection or indexing status confirmed.",
-    "2026-12-11: Search Console URL Inspection API successfully refreshed both latest URLs. Direct public fetch of live sitemap and article URLs remained unavailable; no HTTP status inferred."
+    "2026-12-11: Search Console URL Inspection API successfully refreshed both latest URLs. Direct public fetch of live sitemap and article URLs remained unavailable; no HTTP status inferred.",
+    "2026-12-12: Repository keyword history, generated HTML canonical tags, and repository sitemap checked for both newest posts. Search Console property is connected through Windsor, but connector does not expose URL Inspection or Request Indexing. Direct public fetch of sitemap and both URLs failed; live membership and HTTP status remain unconfirmed."
   ],
   "latest_run": {
-    "checked_on": "2026-12-11",
+    "checked_on": "2026-12-12",
     "newest_posts": [
       {
-        "url": "https://www.theyarnnest.shop/crochet-basket-patterns",
-        "published_at": "2026-12-09T12:45:31Z",
-        "new_since_previous_run": false
+        "url": "https://www.theyarnnest.shop/crochet-upcycling-ideas",
+        "published_at": "2026-12-11T10:14:13Z",
+        "new_since_previous_run": true
       },
       {
-        "url": "https://www.theyarnnest.shop/crochet-christmas-bell-ornaments",
-        "published_at": "2026-12-08T14:21:50Z",
-        "new_since_previous_run": false
+        "url": "https://www.theyarnnest.shop/haekeltiere-fuer-anfaenger",
+        "published_at": "2026-12-11T09:00:00Z",
+        "new_since_previous_run": true
       }
     ],
-    "note": "Selected by published_at in keyword_history.json; generated HTML canonical tags confirmed; both URLs present in repository sitemap. Google Search Console URL Inspection API refreshed 2026-12-11: both Submitted and indexed with successful page fetch and matching Google/user canonicals. Direct public sitemap and URL fetch could not be verified in this run."
+    "note": "Selected by published_at in keyword_history.json; HTML canonical tags match; both URLs are present in repository sitemap. Direct public fetch unavailable. Search Console connector connected but lacks URL Inspection/Request Indexing actions; index status remains unknown."
   }
 }
