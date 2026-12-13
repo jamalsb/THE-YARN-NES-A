@@ -1,5 +1,5 @@
 {
-  "note": "Owner-approved editorial priority queue. Publish one queued topic per scheduled auto-blog run, in listed order, when its Pakistan-time publish_on date is due. Topics flagged manual_affiliate_links do not receive automatic affiliate cards; the owner will add product links and Shop Now buttons after publication. The normal approved-keyword automation resumes after the queue is complete. Dates use Pakistan time (UTC+05:00).",
+  "note": "Owner-approved editorial priority queue. Auto Flow alternates one machine-focused article with one regular crochet/yarn article. Machine topics are marked content_type=machine; all other queue topics are regular. Select the opposite content_type from the most recently published article. Publish one article per scheduled run when due. Topics flagged manual_affiliate_links and manual_images require the owner to add product links and images after publication. Normal approved-keyword automation supplies regular articles when no due regular queue topic remains. Dates use Pakistan time (UTC+05:00).",
   "topics": [
     {
       "primary": "recycle leftover yarn at home",
@@ -15,7 +15,8 @@
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Focus on practical home-scale ways to reuse yarn scraps and clearly explain which processes require specialist equipment. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
-      "image_source": "owner_added_aliexpress"
+      "image_source": "owner_added_aliexpress",
+      "content_type": "regular"
     },
     {
       "primary": "best wool carding machines for small craft projects",
@@ -30,7 +31,8 @@
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Distinguish this product-comparison article from the existing Mini Wool Carding Machine Buying Guide by focusing on comparison criteria and small-studio use; do not repeat the existing general explanation. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
-      "image_source": "owner_added_aliexpress"
+      "image_source": "owner_added_aliexpress",
+      "content_type": "machine"
     },
     {
       "primary": "fiber opening machine",
@@ -45,7 +47,8 @@
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Explain the distinct role of fiber opening before carding and spinning, including scale and limitations. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
-      "image_source": "owner_added_aliexpress"
+      "image_source": "owner_added_aliexpress",
+      "content_type": "machine"
     },
     {
       "primary": "wool spinning machine",
@@ -60,7 +63,8 @@
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Focus on machine types, workflow, buyer checks, and the difference between spinning and carding. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
-      "image_source": "owner_added_aliexpress"
+      "image_source": "owner_added_aliexpress",
+      "content_type": "machine"
     },
     {
       "primary": "electric yarn ball winder",
@@ -75,7 +79,8 @@
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Focus on winding and organizing existing yarn, not fiber recycling. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
-      "image_source": "owner_added_aliexpress"
+      "image_source": "owner_added_aliexpress",
+      "content_type": "machine"
     },
     {
       "primary": "yarn swift vs skein winder",
@@ -90,7 +95,8 @@
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Explain the different jobs of a yarn swift and a skein winder with a practical comparison. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
-      "image_source": "owner_added_aliexpress"
+      "image_source": "owner_added_aliexpress",
+      "content_type": "machine"
     },
     {
       "primary": "industrial textile waste recycling machine",
@@ -105,7 +111,8 @@
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Explain industrial-scale textile waste processing accurately and distinguish it from home craft tools. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
-      "image_source": "owner_added_aliexpress"
+      "image_source": "owner_added_aliexpress",
+      "content_type": "machine"
     },
     {
       "primary": "easy crochet gifts",
@@ -115,7 +122,8 @@
       "approved_at": "2026-12-03",
       "source_note": "Owner-approved from Semrush US keyword research: 720 monthly searches, organic KD 15, CPC $0.14. First priority for the 2026-12-03 automated article.",
       "published_file": "easy-crochet-gifts.html",
-      "published_at": "2026-12-03T04:51:08Z"
+      "published_at": "2026-12-03T04:51:08Z",
+      "content_type": "regular"
     },
     {
       "primary": "easy crochet bunny pattern for beginners",
@@ -129,7 +137,8 @@
       "approved_at": "2026-12-01",
       "source_note": "Selected from Pinterest email topic; Etsy keyword signal was consulted, not Google volume.",
       "published_file": "easy-crochet-bunny-pattern-for-beginners.html",
-      "published_at": "2026-12-01T23:41:21Z"
+      "published_at": "2026-12-01T23:41:21Z",
+      "content_type": "regular"
     },
     {
       "primary": "crochet baby toys",
@@ -143,7 +152,8 @@
       "approved_at": "2026-12-01",
       "source_note": "Selected from Pinterest email topic; Amazon keyword estimate was consulted, not Google volume.",
       "published_file": "crochet-baby-toys.html",
-      "published_at": "2026-12-02T11:40:35Z"
+      "published_at": "2026-12-02T11:40:35Z",
+      "content_type": "regular"
     },
     {
       "primary": "crochet baby play mat",
@@ -157,7 +167,8 @@
       "approved_at": "2026-12-01",
       "source_note": "Selected from Pinterest email and Pinterest trend idea; search metrics not verified.",
       "published_file": "crochet-baby-play-mat.html",
-      "published_at": "2026-12-03T15:44:10Z"
+      "published_at": "2026-12-03T15:44:10Z",
+      "content_type": "regular"
     },
     {
       "primary": "crochet sea turtle rug",
@@ -171,7 +182,8 @@
       "approved_at": "2026-12-01",
       "source_note": "Selected from Pinterest email topic; search metrics not verified.",
       "published_file": "crochet-sea-turtle-rug.html",
-      "published_at": "2026-12-04T05:52:35Z"
+      "published_at": "2026-12-04T05:52:35Z",
+      "content_type": "regular"
     },
     {
       "primary": "crochet doilies free pattern",
@@ -186,7 +198,8 @@
       "approved_at": "2026-12-04",
       "source_note": "Owner-approved first article from Pinterest recommendations. US Google Keyword Planner: 2,900 monthly searches; LOW advertiser competition, not organic SEO KD.",
       "published_file": "crochet-doilies-free-pattern.html",
-      "published_at": "2026-12-05T14:13:31Z"
+      "published_at": "2026-12-05T14:13:31Z",
+      "content_type": "regular"
     },
     {
       "primary": "crochet tissue box cover free pattern",
@@ -201,7 +214,8 @@
       "approved_at": "2026-12-04",
       "source_note": "Owner-approved second article from Pinterest recommendations. US Google Keyword Planner: 260 monthly searches; LOW advertiser competition, not organic SEO KD.",
       "published_file": "crochet-tissue-box-cover-free-pattern.html",
-      "published_at": "2026-12-05T21:13:13Z"
+      "published_at": "2026-12-05T21:13:13Z",
+      "content_type": "regular"
     },
     {
       "primary": "crochet flower bouquet",
@@ -215,7 +229,8 @@
       "approved_at": "2026-12-07",
       "source_note": "Owner-approved Pinterest email idea. US search volume and organic SEO difficulty not verified. Run the site's existing duplicate-intent check before drafting.",
       "published_file": "crochet-flower-bouquet.html",
-      "published_at": "2026-12-08T11:20:17Z"
+      "published_at": "2026-12-08T11:20:17Z",
+      "content_type": "regular"
     },
     {
       "primary": "crochet Christmas bell ornaments",
@@ -229,7 +244,8 @@
       "approved_at": "2026-12-07",
       "source_note": "Owner-approved Pinterest email idea. US search volume and organic SEO difficulty not verified. Run the site's existing duplicate-intent check before drafting.",
       "published_file": "crochet-christmas-bell-ornaments.html",
-      "published_at": "2026-12-08T14:21:50Z"
+      "published_at": "2026-12-08T14:21:50Z",
+      "content_type": "regular"
     },
     {
       "primary": "crochet basket patterns",
@@ -243,7 +259,8 @@
       "approved_at": "2026-12-07",
       "source_note": "Owner-approved Pinterest email idea. US search volume and organic SEO difficulty not verified. Run the site's existing duplicate-intent check before drafting.",
       "published_file": "crochet-basket-patterns.html",
-      "published_at": "2026-12-09T12:45:31Z"
+      "published_at": "2026-12-09T12:45:31Z",
+      "content_type": "regular"
     },
     {
       "primary": "crochet upcycling ideas",
@@ -258,7 +275,8 @@
       "approved_at": "2026-12-11",
       "source_note": "Owner explicitly approved this as the first topic. Pinterest 2026 Hobbies Trend Report reported +523% for the exact Pinterest phrase crochet upcycle; this is Pinterest growth, not Google volume or organic KD. Keep the article focused on refreshing/repairing existing clothing.",
       "published_file": "crochet-upcycling-ideas.html",
-      "published_at": "2026-12-11T10:14:13Z"
+      "published_at": "2026-12-11T10:14:13Z",
+      "content_type": "regular"
     },
     {
       "primary": "crochet bag charms",
@@ -272,7 +290,8 @@
       "approved_at": "2026-12-11",
       "source_note": "Owner-approved priority topic. HYPD US English: 1,600 average monthly searches; advertiser competition HIGH (index 99), not organic SEO KD. Broader bag-charm interest is supported by trend reports; do not claim the growth statistic is crochet-specific.",
       "published_file": "crochet-bag-charms.html",
-      "published_at": "2026-12-13T08:35:18Z"
+      "published_at": "2026-12-13T08:35:18Z",
+      "content_type": "regular"
     },
     {
       "primary": "unique amigurumi",
@@ -284,7 +303,8 @@
       "publish_on": "2026-12-11",
       "status": "pending",
       "approved_at": "2026-12-11",
-      "source_note": "Owner-approved priority topic. HYPD US English: 20 average monthly searches; advertiser competition LOW (index 24), not organic SEO KD. Pinterest 2026 report separately reports +56% for unique amigurumi searches."
+      "source_note": "Owner-approved priority topic. HYPD US English: 20 average monthly searches; advertiser competition LOW (index 24), not organic SEO KD. Pinterest 2026 report separately reports +56% for unique amigurumi searches.",
+      "content_type": "regular"
     },
     {
       "primary": "cotton vs acrylic yarn",
@@ -296,7 +316,8 @@
       "publish_on": "2026-12-11",
       "status": "pending",
       "approved_at": "2026-12-11",
-      "source_note": "Owner-approved priority topic. HYPD US English: 880 average monthly searches; advertiser competition MEDIUM (index 36), not organic SEO KD. Avoid overlap with existing yarn guides by making this a balanced fiber comparison."
+      "source_note": "Owner-approved priority topic. HYPD US English: 880 average monthly searches; advertiser competition MEDIUM (index 36), not organic SEO KD. Avoid overlap with existing yarn guides by making this a balanced fiber comparison.",
+      "content_type": "regular"
     },
     {
       "primary": "how to start a crochet business",
@@ -308,7 +329,8 @@
       "publish_on": "2026-12-11",
       "status": "pending",
       "approved_at": "2026-12-11",
-      "source_note": "Owner-approved priority topic. HYPD US English: 320 average monthly searches; advertiser competition LOW (index 20), not organic SEO KD. Explain practical basics without promising income."
+      "source_note": "Owner-approved priority topic. HYPD US English: 320 average monthly searches; advertiser competition LOW (index 20), not organic SEO KD. Explain practical basics without promising income.",
+      "content_type": "regular"
     },
     {
       "primary": "selling crochet items",
@@ -320,7 +342,8 @@
       "publish_on": "2026-12-11",
       "status": "pending",
       "approved_at": "2026-12-11",
-      "source_note": "Owner-approved priority topic. HYPD US English: 590 average monthly searches; advertiser competition LOW (index 26), not organic SEO KD. Keep this focused on sales channels and product listings, not general business setup."
+      "source_note": "Owner-approved priority topic. HYPD US English: 590 average monthly searches; advertiser competition LOW (index 26), not organic SEO KD. Keep this focused on sales channels and product listings, not general business setup.",
+      "content_type": "regular"
     },
     {
       "primary": "how to price crochet items",
@@ -332,7 +355,8 @@
       "publish_on": "2026-12-11",
       "status": "pending",
       "approved_at": "2026-12-11",
-      "source_note": "Owner-approved priority topic. HYPD US English: 260 average monthly searches; advertiser competition LOW (index 5), not organic SEO KD. Include materials, labor, fees and a transparent example."
+      "source_note": "Owner-approved priority topic. HYPD US English: 260 average monthly searches; advertiser competition LOW (index 5), not organic SEO KD. Include materials, labor, fees and a transparent example.",
+      "content_type": "regular"
     }
   ]
 }
