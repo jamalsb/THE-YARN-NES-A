@@ -207,3 +207,20 @@ The owner-approved priority order is: crochet upcycling ideas, crochet bag charm
 **Not queued:** “beginner crochet kit” was not added as a new article because the repository already contains best-crochet-kits-for-beginners.html and amigurumi-crochet-kit-buying-guide.html; a broad new kit guide risks duplicating existing search intent. Revisit only if a clearly distinct gap appears in the live SERP.
 
 **Research limitation:** Semrush keyword summary/KD reports were unavailable because the connected Semrush API balance was zero. HYPD data above provides search-volume estimates and advertiser competition only. Do not infer organic SEO difficulty from it. The selected topics were added under the owner's explicit editorial approval, with this limitation recorded.
+
+
+## J. Owner-approved yarn and textile equipment article queue — 2026-12-13
+
+The owner approved the following seven English-language topics for the front of the scheduled Auto Flow queue, in this exact order. They are editorially approved topics, not claims of verified search volume, organic keyword difficulty, or confirmed AliExpress availability. All are scheduled from 2026-12-14 Pakistan time. Product links and Shop Now buttons are intentionally left out of automatic generation; the owner will add them manually after publication.
+
+| Order | Primary topic | Planned article title |
+|---:|---|---|
+| 1 | recycle leftover yarn at home | How to Recycle Leftover Yarn at Home: Tools and Machines |
+| 2 | best wool carding machines for small craft projects | Best Wool Carding Machines for Small Craft Projects |
+| 3 | fiber opening machine | What Is a Fiber Opening Machine and How Does It Work? |
+| 4 | wool spinning machine | Wool Spinning Machines: Turning Loose Fibers into Yarn |
+| 5 | electric yarn ball winder | Electric Yarn Ball Winders: A Practical Guide for Crocheters |
+| 6 | yarn swift vs skein winder | Yarn Swift vs Skein Winder: What Is the Difference? |
+| 7 | industrial textile waste recycling machine | How Industrial Textile Waste Recycling Machines Work |
+
+Editorial safeguards: the wool-carding comparison must have a distinct product-comparison intent from the existing `mini-wool-carding-machine-guide.html`; the leftover-yarn article must focus on yarn scraps and tools rather than repeat the existing crochet clothing-upcycling article; explain clearly that yarn winding tools organize existing yarn and do not recycle fibers; distinguish home craft tools from industrial textile-processing machinery. No product availability, specifications, ratings, or prices may be invented.
