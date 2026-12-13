@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-12",
-  "next_queue_position": 19,
-  "next_queue_item": "next unrefreshed suitable published article after how-to-hold-crochet-hook.html; select using Search Console when access returns",
+  "last_updated": "2026-12-13",
+  "next_queue_position": 21,
+  "next_queue_item": "next unrefreshed suitable published article after crochet-upcycling-ideas.html; use Search Console if access returns, otherwise sitemap/site relevance",
   "queue_order": [
     "how-to-crochet-a-blanket-for-beginners.html",
     "easy-crochet-christmas-ornaments.html",
@@ -21,7 +21,9 @@
     "crochet-christmas-bell-ornaments.html",
     "crochet-basket-patterns.html",
     "how-to-read-crochet-pattern.html",
-    "how-to-hold-crochet-hook.html"
+    "how-to-hold-crochet-hook.html",
+    "best-yarn-for-beginners.html",
+    "crochet-upcycling-ideas.html"
   ],
   "refreshed_pages": [
     {
@@ -247,6 +249,34 @@
       "date": "2026-12-12",
       "commit_sha": "bf4189595a2ca9dad8d74ae79be2af52d560e298",
       "verification_status": "GitHub main commit and re-fetch verified; added hook-handle fit and grip check; sitemap updated; live public propagation not yet checked"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/best-yarn-for-beginners",
+      "slug": "best-yarn-for-beginners",
+      "title": "Best Yarn for Beginners: Top 3 Choices",
+      "primary_query_cluster": [
+        "best yarn for beginners",
+        "beginner crochet yarn",
+        "beginner knitting yarn",
+        "yarn fibre for first project"
+      ],
+      "date": "2026-12-13",
+      "commit_sha": "426e5ef9affbf43e44db63ec0fe4331efee42e11",
+      "verification_status": "github_main_refetch_verified; one canonical retained; BlogPosting JSON-LD dateModified updated; added fibre-use comparison and swatch checklist; existing image retained"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/crochet-upcycling-ideas",
+      "slug": "crochet-upcycling-ideas",
+      "title": "Crochet Upcycling Ideas: Transform Old Clothes into New Treasures",
+      "primary_query_cluster": [
+        "crochet upcycling ideas",
+        "upcycled crochet projects",
+        "how to prepare t-shirt yarn",
+        "crochet with fabric strips"
+      ],
+      "date": "2026-12-13",
+      "commit_sha": "83cb5d571db25630ac1014c3bf18f85f83ae0a08",
+      "verification_status": "github_main_refetch_verified; canonical retained; BlogPosting JSON-LD dateModified updated; added fabric-strip preparation and test-swatch troubleshooting; existing Pixabay image retained"
     }
   ],
   "notes": [
@@ -267,6 +297,7 @@
     "2026-12-10 final verification: both refreshed HTML files were re-fetched from GitHub main and their blob SHAs matched the update results; canonical count is one on each page; BlogPosting JSON-LD parses; sitemap lastmod entries are 2026-12-10; seo_refresh_progress.json contains both entries. Public URLs are readable but still show the previous page title/content, so the edits are not live yet. Cloudflare's newest Worker deployment was 2026-12-10T03:36:37Z, earlier than the two article commits made during this run. Do not claim Cloudflare propagation. Search Console reads remain blocked by Windsor.ai Free plan's connected-account limit, and OpenSEO metric retrieval was refused because only 6 credits remained versus about 17 required.",
     "2026-12-11: mini-wool-carding-machine-guide.html remains pending at queue position 13 because the exact listing function and current affiliate-program eligibility were not independently verified; its content and link were left unchanged. The already refreshed how-to-weave-in-ends page was not repeated. Added two new distinct existing pages after the completed queue entries: crochet Christmas bell ornaments (seasonal relevance) and crochet basket patterns (evergreen storage intent). Added shape troubleshooting, secure finishing and storage cautions to the bell guide; added a practical pattern-selection table, swatch test and care/load limitations to the basket guide. Preserved titles, slugs, canonical URLs, design, images, and existing affiliate links. Search Console access was unavailable in this run, so selection used sitemap/site relevance rather than GSC metrics. Semrush phrase_these returned 403 API UNITS BALANCE IS ZERO; monthly volume, organic KD and advertiser competition were not available and are not estimated. Human-authored competitor research reviewed Cilla Crochets (Dec 6-10 bauble series), Hooked by Robin (Dec 8 puff-post border), Katia (Dec 8 crochet sweater roundup), and current December pattern roundups; only broad editorial observations were applied, without copying text.",
     "Final verification 2026-12-11: both refreshed article files were re-fetched from GitHub main and their new sections/dateModified confirmed; sitemap entries were re-fetched with 2026-12-11 lastmod; seo_refresh_progress.json was re-fetched with next_queue_position 17. Latest Cloudflare Worker deployment returned by the API was 2026-12-10T16:45:34.809801Z, before the 2026-12-11 article commits. The web inspection client could not access either public article URL, so live page status remains unconfirmed; no manual Worker deployment was initiated.",
-    "2026-12-12: Search Console 28-day page/query read was blocked by Windsor.ai Free plan account-count limit (3 connected accounts: GA4, Search Console, YouTube; Free includes 1). Mini Wool Carding Machine page was left untouched because its existing CTA promotes powered machinery; this run focused on safe crochet-learning content and did not modify that page or its affiliate URL. Refreshed how-to-read-crochet-pattern.html with punctuation/repeats, US/UK terminology, chart-reading and a start checklist; refreshed how-to-hold-crochet-hook.html with practical handle-fit and grip checks. Existing affiliate URLs and image URLs were unchanged. Sitemap dates updated. No new posts or publishing queue changes."
+    "2026-12-12: Search Console 28-day page/query read was blocked by Windsor.ai Free plan account-count limit (3 connected accounts: GA4, Search Console, YouTube; Free includes 1). Mini Wool Carding Machine page was left untouched because its existing CTA promotes powered machinery; this run focused on safe crochet-learning content and did not modify that page or its affiliate URL. Refreshed how-to-read-crochet-pattern.html with punctuation/repeats, US/UK terminology, chart-reading and a start checklist; refreshed how-to-hold-crochet-hook.html with practical handle-fit and grip checks. Existing affiliate URLs and image URLs were unchanged. Sitemap dates updated. No new posts or publishing queue changes.",
+    "2026-12-13: Search Console page/query data was not available in this run; no current GSC impressions, clicks, CTR, or average positions are claimed. Keyword metrics service did not provide fresh US monthly volume, organic KD, or advertiser competition, so none are estimated. The next unrefreshed published pages selected from the sitemap and existing refresh history were best-yarn-for-beginners.html (beginner yarn selection intent) and crochet-upcycling-ideas.html (fabric-strip upcycling intent). The yarn guide gained a fibre-to-project comparison and a practical swatch check. The upcycling guide gained fabric preparation, strip consistency, and test-swatch troubleshooting. Existing slugs, canonical URLs, images, affiliate URLs, and publication dates were preserved. No new posts, affiliate links, or publishing schedule changes."
   ]
 }
