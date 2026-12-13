@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "jamalsb/THE-YARN-NES-A",
   "site": "https://www.theyarnnest.shop/",
-  "last_checked_on": "2026-12-12",
+  "last_checked_on": "2026-12-13",
   "checked_posts": [
     {
       "published_at": "2026-12-01T02:51:22Z",
@@ -207,11 +207,11 @@
       "repository_sitemap": "present",
       "live_public_sitemap": "not_confirmed_direct_fetch_unavailable",
       "live_url_http_status": "not_verified_public_fetch_unavailable",
-      "google_url_inspection": "not_confirmed_2026-12-12_search_console_connector_has_no_url_inspection_action",
+      "google_url_inspection": "not_confirmed_2026-12-13_windsor_search_console_read_paused_by_free_plan_account_limit; connector_has_no_url_inspection_action",
       "google_index_status": "unknown",
       "last_crawl_time": null,
-      "action_needed": "Open URL Inspection in Search Console, run Test Live URL and request indexing if eligible; verify live sitemap membership and HTTP response.",
-      "last_checked_on": "2026-12-12"
+      "action_needed": "Use Google Search Console URL Inspection manually; run Test Live URL and request indexing if eligible. Verify live public sitemap membership and direct HTTP response.",
+      "last_checked_on": "2026-12-13"
     },
     {
       "published_at": "2026-12-11T09:00:00Z",
@@ -221,11 +221,11 @@
       "repository_sitemap": "present",
       "live_public_sitemap": "not_confirmed_direct_fetch_unavailable",
       "live_url_http_status": "not_verified_public_fetch_unavailable",
-      "google_url_inspection": "not_confirmed_2026-12-12_search_console_connector_has_no_url_inspection_action",
+      "google_url_inspection": "not_confirmed_2026-12-13_windsor_search_console_read_paused_by_free_plan_account_limit; connector_has_no_url_inspection_action",
       "google_index_status": "unknown",
       "last_crawl_time": null,
-      "action_needed": "This is a German-language one-off market test explicitly marked as requiring owner approval before auto-publishing. Confirm publication was intended; inspect URL in Search Console and verify live sitemap/HTTP response.",
-      "last_checked_on": "2026-12-12",
+      "action_needed": "Use Google Search Console URL Inspection manually; run Test Live URL and request indexing if eligible. Verify live public sitemap membership and direct HTTP response.",
+      "last_checked_on": "2026-12-13",
       "note": "keyword_history marks this one-off German market test as requiring owner approval; it is already present as published in repository history and HTML."
     }
   ],
@@ -234,16 +234,18 @@
     "google_search_console_apex_sitemap_last_downloaded": "2026-12-02T10:04:00.507Z",
     "both_last_downloads_precede_the_two_latest_posts": true,
     "note": "Repository sitemap inclusion is confirmed. Live public sitemap fetch, current direct URL response, and fresh Google index status are not confirmed. Sitemap submission/download is not URL Inspection and is not proof of indexing.",
-    "checked_on": "2026-12-12",
+    "checked_on": "2026-12-13",
     "repository_sitemap_contains_latest_two": true,
     "latest_two_urls": [
       "https://www.theyarnnest.shop/crochet-upcycling-ideas",
       "https://www.theyarnnest.shop/haekeltiere-fuer-anfaenger"
     ],
-    "live_public_sitemap": "Direct fetch unavailable; exact current URL membership not independently confirmed.",
-    "search_console_access": "Windsor Search Console connector shows the verified property sc-domain:theyarnnest.shop is connected. Its available actions provide Search Analytics and sitemap metrics, not URL Inspection or Request Indexing; therefore no URL Inspection was claimed.",
+    "live_public_sitemap": "Direct fetch unavailable on 2026-12-13; exact current membership not independently confirmed.",
+    "search_console_access": "Windsor Search Console account is connected, but get_data reads are paused because the Free plan allows one account and three are connected (GA4, Search Console, YouTube). The connector does not expose URL Inspection or Request Indexing actions.",
     "live_blog_listing_observation": "Public blog page could be read from a crawler snapshot crawled two days earlier; it listed posts only through 2026-11-29 and did not yet show the 2026-12-01 posts. Because this is an old crawl snapshot, it is not proof that the current live page is missing them.",
-    "direct_url_observation": "Direct public fetch of sitemap and both latest article URLs failed in this run; no HTTP status or 404 inferred."
+    "direct_url_observation": "Direct fetch of sitemap and latest two article URLs unavailable; no HTTP status or 404 inferred.",
+    "sitemap_lastmod_vs_publication": "Three sitemap entries marked lastmod 2026-12-12 (best-yarn-for-beginners, how-to-hold-crochet-hook, how-to-read-crochet-pattern) are existing articles, not newly published posts: their BlogPosting datePublished values are 2024-10-24, 2024-10-20, and 2024-10-28 respectively. Do not treat lastmod as datePublished.",
+    "no_new_posts_dec12_dec13": "keyword_history.json contains no new published_at entries after 2026-12-11. The two newest actual posts remain the two published on 2026-12-11."
   },
   "limitations": [
     "Google Search Console URL Inspection reads existing index status and does not run a live URL test or request indexing.",
@@ -252,22 +254,25 @@
     "Direct public fetch of sitemap and latest URLs unavailable on 2026-12-09; Google Page Fetch succeeded for both inspected URLs.",
     "2026-12-10: Direct public fetch of sitemap and latest post URLs unavailable; Search Console data read paused by Windsor.ai Free-plan account limit. No fresh URL Inspection or indexing status confirmed.",
     "2026-12-11: Search Console URL Inspection API successfully refreshed both latest URLs. Direct public fetch of live sitemap and article URLs remained unavailable; no HTTP status inferred.",
-    "2026-12-12: Repository keyword history, generated HTML canonical tags, and repository sitemap checked for both newest posts. Search Console property is connected through Windsor, but connector does not expose URL Inspection or Request Indexing. Direct public fetch of sitemap and both URLs failed; live membership and HTTP status remain unconfirmed."
+    "2026-12-12: Repository keyword history, generated HTML canonical tags, and repository sitemap checked for both newest posts. Search Console property is connected through Windsor, but connector does not expose URL Inspection or Request Indexing. Direct public fetch of sitemap and both URLs failed; live membership and HTTP status remain unconfirmed.",
+    "2026-12-13: No newer published_at entries were found in keyword_history.json after 2026-12-11. Sitemap lastmod values dated 2026-12-12 belong to older articles with BlogPosting datePublished in October 2024; lastmod is not proof of new publication.",
+    "2026-12-13: GitHub generated HTML and repository sitemap confirm the two newest published posts are crochet-upcycling-ideas and haekeltiere-fuer-anfaenger. Direct public fetch of both URLs and live sitemap unavailable; no 404 inferred.",
+    "2026-12-13: Windsor Search Console reads paused due Free-plan account limit (3 connected accounts vs 1 allowed). No fresh URL Inspection or indexing status confirmed; no indexing request sent."
   ],
   "latest_run": {
-    "checked_on": "2026-12-12",
+    "checked_on": "2026-12-13",
     "newest_posts": [
       {
         "url": "https://www.theyarnnest.shop/crochet-upcycling-ideas",
         "published_at": "2026-12-11T10:14:13Z",
-        "new_since_previous_run": true
+        "new_since_previous_run": false
       },
       {
         "url": "https://www.theyarnnest.shop/haekeltiere-fuer-anfaenger",
         "published_at": "2026-12-11T09:00:00Z",
-        "new_since_previous_run": true
+        "new_since_previous_run": false
       }
     ],
-    "note": "Selected by published_at in keyword_history.json; HTML canonical tags match; both URLs are present in repository sitemap. Direct public fetch unavailable. Search Console connector connected but lacks URL Inspection/Request Indexing actions; index status remains unknown."
+    "note": "No newly published articles dated 2026-12-12 or 2026-12-13 were found in keyword_history.json. The two newest actual posts remain the 2026-12-11 posts, already tracked. Their HTML canonical tags match and both URLs are present in repository sitemap. Live public sitemap and direct URL fetch remain unverified. Search Console connector reads are paused by Windsor.ai Free-plan account limit; no URL Inspection or indexing request performed."
   }
 }
