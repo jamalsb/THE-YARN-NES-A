@@ -1,6 +1,98 @@
 {
-  "note": "Owner-approved crochet editorial priority queue. Publish one queued topic per scheduled auto-blog run, in listed order. HYPD search volume and advertiser competition are market estimates; advertiser competition is not organic keyword difficulty. The normal approved-keyword automation resumes after the queue is complete. Dates use Pakistan time (UTC+05:00).",
+  "note": "Owner-approved editorial priority queue. Publish one queued topic per scheduled auto-blog run, in listed order, when its Pakistan-time publish_on date is due. Topics flagged manual_affiliate_links do not receive automatic affiliate cards; the owner will add product links and Shop Now buttons after publication. The normal approved-keyword automation resumes after the queue is complete. Dates use Pakistan time (UTC+05:00).",
   "topics": [
+    {
+      "primary": "recycle leftover yarn at home",
+      "secondary": [
+        "recycling yarn scraps",
+        "reuse leftover yarn",
+        "yarn recycling tools",
+        "machines for recycling yarn"
+      ],
+      "publish_on": "2026-12-14",
+      "status": "pending",
+      "approved_at": "2026-12-13",
+      "manual_affiliate_links": true,
+      "source_note": "Owner-approved Auto Flow priority topic. Focus on practical home-scale ways to reuse yarn scraps and clearly explain which processes require specialist equipment. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually."
+    },
+    {
+      "primary": "best wool carding machines for small craft projects",
+      "secondary": [
+        "small wool carding machine",
+        "mini wool carder",
+        "wool carding equipment comparison"
+      ],
+      "publish_on": "2026-12-14",
+      "status": "pending",
+      "approved_at": "2026-12-13",
+      "manual_affiliate_links": true,
+      "source_note": "Owner-approved Auto Flow priority topic. Distinguish this product-comparison article from the existing Mini Wool Carding Machine Buying Guide by focusing on comparison criteria and small-studio use; do not repeat the existing general explanation. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually."
+    },
+    {
+      "primary": "fiber opening machine",
+      "secondary": [
+        "textile fiber opener",
+        "wool fiber opening equipment",
+        "opening textile waste"
+      ],
+      "publish_on": "2026-12-14",
+      "status": "pending",
+      "approved_at": "2026-12-13",
+      "manual_affiliate_links": true,
+      "source_note": "Owner-approved Auto Flow priority topic. Explain the distinct role of fiber opening before carding and spinning, including scale and limitations. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually."
+    },
+    {
+      "primary": "wool spinning machine",
+      "secondary": [
+        "wool yarn spinning machine",
+        "small electric spinning machine",
+        "spinning prepared wool into yarn"
+      ],
+      "publish_on": "2026-12-14",
+      "status": "pending",
+      "approved_at": "2026-12-13",
+      "manual_affiliate_links": true,
+      "source_note": "Owner-approved Auto Flow priority topic. Focus on machine types, workflow, buyer checks, and the difference between spinning and carding. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually."
+    },
+    {
+      "primary": "electric yarn ball winder",
+      "secondary": [
+        "electric yarn winder",
+        "automatic yarn ball winder",
+        "winding leftover yarn"
+      ],
+      "publish_on": "2026-12-14",
+      "status": "pending",
+      "approved_at": "2026-12-13",
+      "manual_affiliate_links": true,
+      "source_note": "Owner-approved Auto Flow priority topic. Focus on winding and organizing existing yarn, not fiber recycling. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually."
+    },
+    {
+      "primary": "yarn swift vs skein winder",
+      "secondary": [
+        "yarn swift",
+        "skein winder",
+        "yarn winding tools comparison"
+      ],
+      "publish_on": "2026-12-14",
+      "status": "pending",
+      "approved_at": "2026-12-13",
+      "manual_affiliate_links": true,
+      "source_note": "Owner-approved Auto Flow priority topic. Explain the different jobs of a yarn swift and a skein winder with a practical comparison. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually."
+    },
+    {
+      "primary": "industrial textile waste recycling machine",
+      "secondary": [
+        "textile waste recycling equipment",
+        "textile waste tearing machine",
+        "recycling yarn and fabric waste"
+      ],
+      "publish_on": "2026-12-14",
+      "status": "pending",
+      "approved_at": "2026-12-13",
+      "manual_affiliate_links": true,
+      "source_note": "Owner-approved Auto Flow priority topic. Explain industrial-scale textile waste processing accurately and distinguish it from home craft tools. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually."
+    },
     {
       "primary": "easy crochet gifts",
       "secondary": [],
