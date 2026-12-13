@@ -520,18 +520,19 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     if not slug or (ROOT / filename).exists():
         filename = (slug + "-" if slug else "post-") + stamp + ".html"
     canonical_url = "https://www.theyarnnest.shop/" + filename.removesuffix(".html")
-    # Every post must have a distinct, topic-relevant image. Download and compress it before publishing.
-    # If no image can be found, the post is still published (images can be added by hand later).
+    # Owner-priority topics marked manual_images deliberately skip automatic Pixabay downloads.
+    # The owner will add the relevant AliExpress product image after publication.
     image_path, credit_url, image_url = None, None, None
-    try:
-        image_path, credit_url = pixabay_image(primary_keyword)
-        compress_image(image_path)
-        image_url = "https://www.theyarnnest.shop/" + image_path
-    except Exception as image_exc:
-        raise RuntimeError(
-            f"IMAGE QUALITY GATE FAILED: no suitable, unused craft image could be prepared ({image_exc}). "
-            "No article was published; resolve the image issue and retry."
-        ) from image_exc
+    if not (priority_item and priority_item.get("manual_images")):
+        try:
+            image_path, credit_url = pixabay_image(primary_keyword)
+            compress_image(image_path)
+            image_url = "https://www.theyarnnest.shop/" + image_path
+        except Exception as image_exc:
+            raise RuntimeError(
+                f"IMAGE QUALITY GATE FAILED: no suitable, unused craft image could be prepared ({image_exc}). "
+                "No article was published; resolve the image issue and retry."
+            ) from image_exc
     published_at = now.isoformat(timespec="seconds").replace("+00:00", "Z")
 
     # Structured data for search engines: BlogPosting + BreadcrumbList.
