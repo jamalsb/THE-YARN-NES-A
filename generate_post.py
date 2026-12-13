@@ -310,11 +310,21 @@ def main():
     local_today = datetime.datetime.now(datetime.timezone.utc).astimezone(
         datetime.timezone(datetime.timedelta(hours=5))
     ).date().isoformat()
+    # Alternate strictly between machine-focused articles and the established regular
+    # crochet/yarn editorial flow. Older history entries without a type are regular articles.
+    last_published = history.get("used", [])[-1] if history.get("used") else {}
+    last_content_type = last_published.get("content_type", "regular")
+    desired_content_type = "machine" if last_content_type != "machine" else "regular"
+
+    def queue_content_type(item):
+        return item.get("content_type", "regular")
+
     priority_item = next((
         item for item in priority_queue.get("topics", [])
         if item.get("status", "pending") == "pending"
         and item.get("publish_on", "9999-12-31") <= local_today
         and normalize_keyword(item.get("primary")) not in used
+        and queue_content_type(item) == desired_content_type
     ), None)
 
     # Normal automation remains sorted by the easiest evidenced keyword.
@@ -637,7 +647,8 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
         "title": title,
         "file": filename,
         "published_at": published_at,
-        "affiliate_ids": [link["id"] for link in affiliate_picks]
+        "affiliate_ids": [link["id"] for link in affiliate_picks],
+        "content_type": "machine" if priority_item and priority_item.get("content_type") == "machine" else "regular"
     })
     history_path.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
