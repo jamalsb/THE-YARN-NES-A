@@ -6,6 +6,14 @@ name: Auto Generate HTML Blog Post
 on:
   schedule:
     - cron: "17 * * * *"
+  # GitHub's own schedule queue is the single biggest source of missed/late runs on this repo
+  # (GitHub documents that scheduled jobs on low-activity repos can be delayed or dropped, and
+  # that a cron edit can take up to 24h to actually take effect). repository_dispatch lets a
+  # reliable external cron service (e.g. cron-job.org, free) call the GitHub API at exactly
+  # 10:00 and 18:00 Pakistan time and get this job running immediately, independent of GitHub's
+  # queue. See README-WORKFLOW-RELIABILITY.md for the exact setup steps.
+  repository_dispatch:
+    types: [run-auto-blog]
   workflow_dispatch:
     inputs:
       force:
