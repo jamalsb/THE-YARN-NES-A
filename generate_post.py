@@ -303,7 +303,7 @@ def main():
         # keywords with explicit easy/low-difficulty evidence.
         return (3, 0, volume_rank, priority_rank)
 
-    # A four-post editorial queue takes precedence on its scheduled Pakistan dates.
+    # The owner-approved editorial priority queue takes precedence on its scheduled Pakistan dates.
     # Once all queued topics are published, normal easiest-keyword automation resumes.
     queue_path = ROOT / "priority_topics.json"
     priority_queue = json.loads(queue_path.read_text(encoding="utf-8")) if queue_path.exists() else {"topics": []}
@@ -341,7 +341,7 @@ def main():
     primary_keyword = keyword["primary"]
     secondary_keywords = keyword.get("secondary", [])
     # Affiliate (Buy Now) links come only from affiliate_links.json and are inserted by code, never written by the AI.
-    affiliate_picks = pick_links(primary_keyword, secondary_keywords, history.get("used", []))
+    affiliate_picks = [] if priority_item and priority_item.get("manual_affiliate_links") else pick_links(primary_keyword, secondary_keywords, history.get("used", []))
     affiliate_html = render_block(affiliate_picks)
 
     knowledge_path = ROOT / "yarn_knowledge_base.md"
