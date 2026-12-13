@@ -195,6 +195,7 @@ EDITORIAL REVIEW REQUIREMENTS:
 - Remove generic filler, repeated points, robotic transitions, exaggerated claims, and unnecessary keyword repetition.
 - Make the opening answer the reader's likely question quickly.
 - Ensure each section gives topic-specific information, practical decision help, examples, or steps rather than vague advice.
+- Check that the draft genuinely covers the important sub-questions implied by the search intent, not just the headline topic.
 - Add cautions or troubleshooting only when supported by the reference knowledge or established craft knowledge.
 - Never invent personal experience, testing, quotes, reviews, measurements, customer stories, or credentials.
 - Never imply that the publisher personally made or tested a project or product.
@@ -202,6 +203,7 @@ EDITORIAL REVIEW REQUIREMENTS:
 - If a factual claim is uncertain, qualify it or tell readers to check the yarn label, pattern, or manufacturer.
 - Keep crochet, knitting, and other crafts technically distinct.
 - Retain a useful FAQ with 3-5 distinct questions and answers.
+- Where the topic benefits from it, preserve practical tools such as size charts, comparison tables, worked calculations, checklists, step-by-step patterns, decision guides, and troubleshooting tables. Include only those that are accurate and useful for this particular topic.
 - Retain the H1 and required SEO_DESCRIPTION comment. Keep the primary keyword in the H1 and naturally in the opening.
 - Return clean semantic HTML only, followed by the SEO_DESCRIPTION comment. No Markdown fences or explanation.
 
@@ -368,6 +370,7 @@ MANDATORY READER-VALUE STANDARD:
 - Add original value through clear explanations, careful synthesis, and topic-specific insight. Never copy or lightly reword another article, and never invent facts to sound authoritative.
 - Be specific when reliable information is available. If a detail cannot be verified from the supplied knowledge base, qualify it or omit it rather than presenting it as fact.
 - Before returning the article, review it from the reader's perspective: Does it fully answer the search intent? Can the reader act on the information? Are important steps, explanations, examples, or cautions missing? Revise weak sections before returning the HTML.
+- Use a competitor/SERP review only when dated, source-linked competitor notes are explicitly present in the supplied knowledge base. Identify useful content gaps and reader needs, then create a more helpful original treatment. Never claim to have reviewed live top-ranking pages if that evidence is not supplied. Never copy competitor wording, structure verbatim, unique examples, or proprietary patterns.
 - Use the length needed to answer the topic thoroughly. Do not pad the article to reach a word count; completeness and usefulness matter more than length.
 
 SUBJECT KNOWLEDGE AND ACCURACY:
@@ -381,6 +384,8 @@ SEO AND SEARCH INTENT:
 - Primary keyword: "{primary_keyword}"
 - Related keywords: {", ".join(secondary_keywords)}
 - Match the likely search intent exactly. Do not force every related keyword into the article; use only terms that fit naturally and help the reader.
+- Use verified Search Console queries and documented keyword research as topic signals when available. Distinguish actual site queries from estimated keyword metrics.
+- If dated, source-linked SERP competitor notes exist in the knowledge base, compare reader needs and content coverage at a high level, then fill genuine gaps with original, accurate explanations. If no such notes exist, do not invent a competitor analysis or claim a competitor is ranked first.
 - Include the exact primary keyword naturally in the H1, first 100 words, SEO description, and one relevant subheading when it reads naturally.
 - Use relevant secondary phrases in suitable H2/H3 headings and body copy without keyword stuffing or awkward repetition.
 - Add helpful synonyms and related entities naturally, but never repeat keywords just to increase density.
@@ -395,7 +400,11 @@ ARTICLE STRUCTURE:
 - Return one compelling, accurate H1 title containing the primary keyword.
 - Start with a useful introduction that quickly answers what the reader will learn and who the guide is for. Avoid generic hooks.
 - Use 4-7 descriptive H2 sections in a logical order. Add H3s only when they improve navigation.
-- For tutorials, include materials/tools only when relevant, realistic step-by-step instructions, common mistakes and fixes, and practical finishing/care advice where appropriate.
+- For tutorials, include materials/tools only when relevant, realistic step-by-step instructions, common mistakes and fixes, and practical finishing/care advice where appropriate. Make steps complete enough for the stated skill level, and include a small practice example or sample pattern only when it is technically sound and helpful.
+- For sizing or quantity topics, include a grounded chart, measurement method, or worked calculation when it materially helps; state assumptions and explain that estimates vary.
+- For comparison topics, use a clear table when it improves understanding and explain the practical consequences of the differences.
+- For troubleshooting topics, connect each problem to likely causes and safe, specific fixes.
+- Choose article sections to fit the subject. Do not force every article into the same template or add irrelevant calculators, tables, or patterns.
 - Include a concise FAQ section with 3-5 questions that genuinely match reader questions. Do not repeat the same answer in different wording.
 - End with a useful conclusion and a natural next step.
 - Aim for 900-1,300 words only when the topic supports that depth. A shorter complete answer is better than padding.
