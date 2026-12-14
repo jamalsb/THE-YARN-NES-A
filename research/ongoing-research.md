@@ -104,3 +104,66 @@ This research identifies high-potential, distinct keyword opportunities for The 
 - Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm search volume and competition.
 - Status: candidate_unverified; US volume and organic KD not measured.
 
+
+## Research run: 2026-12-14
+
+Provider: Backup writer (unverified topic suggestions; no live search grounding)
+
+This research identifies 10 distinct, high-value keyword opportunities for The Yarn Nest, focusing on practical, commercial, and informational gaps not covered in the existing list. The keywords target specific reader pain points (e.g., tension, finishing, specific yarn types) and seasonal or niche project needs. As this is a backup mode without live search, all metrics are unverified editorial suggestions based on general crochet community knowledge and should be validated via manual SERP review.
+
+### how to fix uneven tension in crochet
+- Category: tools
+- Search intent: informational
+- Article angle: A step-by-step guide to identifying tight vs. loose stitches, choosing the right hook size for your hands, and exercises to loosen grip.
+- Why useful: Tension is the #1 struggle for beginners and intermediate crocheters; solving this builds trust and authority.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current top-ranking content and search volume.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### how to weave in ends in crochet without bulk
+- Category: tools
+- Search intent: informational
+- Article angle: Techniques for invisible ends using a tapestry needle vs. a crochet hook, with visual guides for different stitch types.
+- Why useful: Finishing is often overlooked; readers want professional-looking results without visible knots.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current top-ranking content and search volume.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### crochet gift tags pattern free
+- Category: patterns
+- Search intent: transactional
+- Article angle: A collection of 5 simple, festive gift tag patterns using scrap yarn, with tips on how to package them as part of a gift set.
+- Why useful: Low-barrier entry project that encourages affiliate clicks for yarn and hooks; highly shareable on Pinterest.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current top-ranking content and search volume.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### how to block crochet items without steam
+- Category: tools
+- Search intent: informational
+- Article angle: A guide to wet blocking vs. steam blocking, including how to shape granny squares, blankets, and amigurumi using pins and water.
+- Why useful: Many beginners are afraid of steam or don't have an iron; wet blocking is a safer alternative.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current top-ranking content and search volume.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### best yarn for crochet market bags
+- Category: yarn
+- Search intent: commercial
+- Article angle: Comparing cotton, hemp, and blended yarns for durability and washability, with recommendations for heavy-duty bags.
+- Why useful: Market bags are a popular, practical project requiring durable yarn; drives affiliate sales for specific yarn types.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current top-ranking content and search volume.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### easy crochet coasters for beginners
+- Category: patterns
+- Search intent: transactional
+- Article angle: Three simple coaster patterns using basic stitches, with tips on choosing yarn for stain resistance and durability.
+- Why useful: Quick projects that use minimal yarn; great for beginners to practice stitches and sell at craft fairs.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current top-ranking content and search volume.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### how to choose a crochet hook for thick yarn
+- Category: tools
+- Search intent: informational
+- Article angle: A guide to hook materials (aluminum vs. wood) and sizes for bulky yarn, with tips on avoiding hand fatigue.
+- Why useful: Chunky yarn requires specific hook sizes; readers often struggle to find the right match.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current top-ranking content and search volume.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
