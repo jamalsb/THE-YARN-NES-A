@@ -296,3 +296,45 @@ The best specialist examples do not merely list ideas. They tell the reader what
 - The trend report data supports editorial exploration only. It does not authorize adding keywords as verified, changing the automated workflow, or publishing an article.
 - Before any article is approved: check the full existing site for duplication, use Semrush/OpenSEO or another suitable SEO provider for US English keyword metrics, inspect the live Google SERP, confirm search intent, and record source/date/measurement in the keyword research ledger.
 
+
+
+## 11. Daily research update — 2026-12-14
+
+### Fresh specialist-publishing signals
+
+Checked current competitor/editorial pages on 2026-12-14. These are publishing and topic signals, not Google search-volume evidence:
+
+- **Hooked by Robin:** the archive lists *Crochet Puff Post Border* (8 Dec 2026), following block-stitch, modified-mosaic and V-stitch squares. The format pairs a specific stitch result with written instructions and video. https://www.hookedbyrobin.com/archive
+- **Cilla Crochets:** its 2026 Christmas bauble series ran 1–12 December, with distinct shapes, DK yarn, colour changes and embroidery. The 11–12 December entries include a snowflake bauble and the roundup consolidates the series. https://www.cillacrochets.com/crochet-pattern-roundups/bauble-crochet-patterns-2026 and https://www.cillacrochets.com/
+- **I Like Crochet:** its December 2026 issue groups winter wearables, snowflakes, ornaments, stockings and seasonal home décor, suggesting continued seasonal demand for giftable and cold-weather projects. https://www.ilikecrochet.com/toc/magazine-december-2026/
+- **Moogly:** the December 2 update points readers to the final 2026 CAL blocks, shawl parts and tutorial videos; the November 25 Block 24 is a Christmas spiral afghan square. https://www.mooglyblog.com/catch-up-december-2-2026/ and https://www.mooglyblog.com/cal-2026-24/
+- **The Crochet Crowd:** December publishing includes a two-row Christmas wave blanket tutorial and a 2026 stitch-along hub, with written pattern, diagram and video support. https://thecrochetcrowd.com/crochet-bough-berry-christmas-wave-blanket-tutorial/ and https://thecrochetcrowd.com/category/mikeyspatterns/crochet-stitch-alongs/
+
+**Editorial synthesis:** the strongest current specialist signals are textured borders and squares, seasonal small makes, snowflake motifs, winter accessories, and step-by-step stitch-along teaching. These are not proof of rising Google demand. The Yarn Nest already has Christmas ornaments, a blanket-border guide, granny-square and beginner pattern guides, so avoid creating near-duplicate pages. More differentiated opportunities are tension troubleshooting, no-steam blocking by fiber, practical bag construction, and small home/gift projects.
+
+### Monday keyword candidate screen — US English
+
+The candidates below are editorial opportunities only. Search intent is a working assessment from the wording and observed SERP/editorial formats, not a measured metric. On 2026-12-14, Windsor.ai confirmed the Search Console property connection but blocked data reads because three connector accounts exceed the Free plan's one-account limit. Semrush `phrase_these` returned HTTP 403, `API UNITS BALANCE IS ZERO`; OpenSEO showed only 6 credits, insufficient for a fresh keyword batch. Therefore **US monthly volume, organic KD, advertiser competition and CPC are unavailable for every candidate below**. Do not treat missing values as zero or infer organic KD from advertiser competition.
+
+| Candidate keyword | Working intent | Editorial fit / differentiation |
+|---|---|---|
+| how to fix uneven tension in crochet | Informational | Diagnose tight/loose fabric with measurable swatch checks and clear corrections. |
+| how to block crochet without steam | Informational | Fiber-specific wet/damp blocking, care-label limits and when blocking will not fix stitch-count errors. |
+| crochet coasters with tassel | Informational / transactional | Small home project with finishing, tassel attachment and yarn-use guidance. |
+| how to store crochet hooks safely | Informational / commercial | Compare simple storage approaches by hook type, portability and protection. |
+| crochet market bag with pockets | Informational / transactional | A genuinely functional bag design; include pocket placement, stretch and load limitations. |
+| best yarn for crochet shoes | Commercial investigation | Compare grip, abrasion, washability and structure without claiming one fiber suits every shoe. |
+| crochet gift tags pattern free | Informational / transactional | Small seasonal project using scraps; keep it distinct from the existing general crochet-gifts page. |
+| crochet winter scarf pattern | Informational / transactional | Winter accessory opportunity; distinguish by stitch texture, drape and yarn weight rather than generic pattern lists. |
+| crochet snowflake square pattern | Informational / transactional | Seasonal motif opportunity; distinguish a square motif from the existing ornament and bell pages. |
+| how to choose crochet hook for thick yarn | Informational | Match hook size to yarn label and swatch; explain material and grip trade-offs. |
+| crochet mug cozy pattern | Informational / transactional | A focused practical gift/home item; include fit, handle clearance and heat-use limitations. |
+| textured crochet blanket square pattern | Informational / transactional | Learn from current stitch-along formats; offer one original, clearly explained texture rather than copying a competitor design. |
+
+**Shortlist for further metric/SERP validation:** (1) how to fix uneven tension in crochet, (2) how to block crochet without steam, (3) crochet coasters with tassel, (4) crochet market bag with pockets, and (5) crochet snowflake square pattern. This is a fit-and-gap shortlist, not a volume/KD ranking. Check all five against the live US SERP and existing site URLs before any approval or publication.
+
+### Research handling
+
+- Keep these as unverified candidates; do not add them to the owner-approved Auto Flow queue or publish them.
+- The 2026-12-14 automated discovery file already contains related unverified candidates, including tension, blocking, hook selection, market bags, coasters and gift tags. Its recorded provider is “Backup writer (unverified topic suggestions; no live search grounding)”; this manual competitor review adds external editorial context but does not convert those entries into verified SEO metrics.
+- No AliExpress product or affiliate-program availability was tested today. Do not add a product card or claim a listing is eligible based on general marketplace search.
