@@ -26,13 +26,15 @@
         "wool carding equipment comparison"
       ],
       "publish_on": "2026-12-14",
-      "status": "pending",
+      "status": "published",
       "approved_at": "2026-12-13",
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Distinguish this product-comparison article from the existing Mini Wool Carding Machine Buying Guide by focusing on comparison criteria and small-studio use; do not repeat the existing general explanation. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
       "image_source": "owner_added_aliexpress",
-      "content_type": "machine"
+      "content_type": "machine",
+      "published_file": "best-wool-carding-machines-for-small-craft-projects.html",
+      "published_at": "2026-12-14T15:40:10Z"
     },
     {
       "primary": "fiber opening machine",
