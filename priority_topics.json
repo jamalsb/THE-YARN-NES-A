@@ -10,13 +10,15 @@
         "machines for recycling yarn"
       ],
       "publish_on": "2026-12-14",
-      "status": "pending",
+      "status": "published",
       "approved_at": "2026-12-13",
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Focus on practical home-scale ways to reuse yarn scraps and clearly explain which processes require specialist equipment. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
       "image_source": "owner_added_aliexpress",
-      "content_type": "regular"
+      "content_type": "regular",
+      "published_file": "recycle-leftover-yarn-at-home.html",
+      "published_at": "2026-12-15T12:49:52Z"
     },
     {
       "primary": "best wool carding machines for small craft projects",
