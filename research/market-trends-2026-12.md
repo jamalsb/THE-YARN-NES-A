@@ -338,3 +338,42 @@ The candidates below are editorial opportunities only. Search intent is a workin
 - Keep these as unverified candidates; do not add them to the owner-approved Auto Flow queue or publish them.
 - The 2026-12-14 automated discovery file already contains related unverified candidates, including tension, blocking, hook selection, market bags, coasters and gift tags. Its recorded provider is “Backup writer (unverified topic suggestions; no live search grounding)”; this manual competitor review adds external editorial context but does not convert those entries into verified SEO metrics.
 - No AliExpress product or affiliate-program availability was tested today. Do not add a product card or claim a listing is eligible based on general marketplace search.
+
+
+## Tuesday competitor review — 2026-12-15
+
+Target market: US English crochet and yarn readers. Review date: 2026-12-15. These are competitor editorial observations, not keyword-volume estimates.
+
+### Five competitor sites reviewed
+
+1. **Hooked by Robin** — [Crochet Puff Post Border](https://www.hookedbyrobin.com/blog/crochet-puff-post-border), dated 2026-12-08; its archive also lists a Block Stitch Square on 2026-12-01 and a Modified Mosaic Granny Square on 2026-11-24. Editorial emphasis: written pattern plus video and textured stitch teaching.
+2. **Cilla Crochets** — [12 Days of Christmas Crocheting 2026](https://www.cillacrochets.com/crochet-pattern-roundups/bauble-crochet-patterns-2026), published 2026-12-06; a daily set of 12 bauble designs, worked in the round with DK yarn, color changes and/or embroidery.
+3. **I Like Crochet** — [December 2026 issue](https://www.ilikecrochet.com/toc/magazine-december-2026/); winter accessories, snowflake motifs, ornaments, home decor and seasonal gift projects.
+4. **The Crochet Crowd** — [Bough & Berry Christmas Wave Blanket](https://thecrochetcrowd.com/crochet-bough-berry-christmas-wave-blanket-tutorial/), tutorial launched 2026-12-04; includes yarn amount, hook, gauge, finished size and a downloadable diagram. The site also promoted a December 2026 24 Days of Quickies collaboration.
+5. **Moogly** — [Crochet and Catch Up, 2026-12-02](https://www.mooglyblog.com/catch-up-december-2-2026/) previewed a new pattern using Universal Yarns Major; [MooglyCAL2026 Block 24](https://www.mooglyblog.com/cal-2026-24/) was published 2026-11-25 and completed the 24-square series, with a year-end reveal announced for 2026-12-30.
+
+### Content gaps and differentiation opportunities
+
+- A practical blanket-border tutorial can go beyond stitch inspiration by explaining corner spacing, edge-stitch counting, and how to test a border on a swatch before working around a full blanket. The Yarn Nest already has a border page, so any future work should improve that existing URL rather than create a near-duplicate.
+- A textured-square guide could explain how to keep multiple squares at a consistent finished size, including measuring across and vertically rather than diagonally, and when to adjust hook size or round count. Keep it distinct from the existing granny-square beginner tutorial.
+- Seasonal motif content should solve a specific reader problem (for example, snowflake-square finishing or joining motifs) rather than duplicate the existing Christmas ornament and bell pages.
+- The Crochet Crowd and Moogly demonstrate the value of pairing written instructions with gauge notes, clear material quantities, progress photos/video, and practical size-adjustment notes. The Yarn Nest can differentiate with concise written troubleshooting and fiber-specific yarn guidance.
+
+### Search Console page signals — 28 days, 2026-11-15 to 2026-12-12
+
+Source: connected Google Search Console property `sc-domain:theyarnnest.shop`, accessed through the The Yarn Nest OpenSEO project on 2026-12-15. These are Google Search Console clicks, impressions, CTR and average positions, not monthly keyword volume, organic KD, or live rankings.
+
+- `/crochet-projects-for-beginners`: 18 impressions, 0 clicks, 0% CTR, average position 9.6.
+- `/crochet-flower-bouquet`: 27 impressions, 0 clicks, 0% CTR, average position 7.3.
+- `/easy-crochet-christmas-ornaments`: 95 impressions, 7 clicks, 7.37% CTR, average position 7.3.
+- `/how-to-crochet-a-blanket-for-beginners`: 457 impressions, 3 clicks, 0.66% CTR, average position 8.9.
+- `/how-to-make-a-crochet-border-for-a-blanket`: 121 impressions, 2 clicks, 1.65% CTR, average position 12.6.
+- `/easy-yarn-crafts-for-beginners`: 57 impressions, 0 clicks, 0% CTR, average position 18.2.
+- `/what-is-worsted-weight-yarn`: 242 impressions, 0 clicks, 0% CTR, average position 30.1.
+- `/what-is-yarn-weight`: 219 impressions, 0 clicks, 0% CTR, average position 22.4.
+
+Average position is an aggregate over impressions and can vary by query, country, device and date. Do not describe it as a guaranteed current rank. Search Console query rows also include legacy Shopify URLs; do not merge those signals into a current canonical page without confirming the URL mapping.
+
+### Affiliate product verification
+
+The repository's `affiliate_links.json` contains saved AliExpress affiliate links, including yarn, hooks and stitch markers. This file alone does not prove that a listing is currently available, that the product page still matches the saved name/image, or that the affiliate link remains eligible and active. No new product was added or recommended today because live listing and program eligibility could not be independently verified.
