@@ -46,13 +46,15 @@
         "opening textile waste"
       ],
       "publish_on": "2026-12-14",
-      "status": "pending",
+      "status": "published",
       "approved_at": "2026-12-13",
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Explain the distinct role of fiber opening before carding and spinning, including scale and limitations. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
       "image_source": "owner_added_aliexpress",
-      "content_type": "machine"
+      "content_type": "machine",
+      "published_file": "fiber-opening-machine.html",
+      "published_at": "2026-12-16T06:38:30Z"
     },
     {
       "primary": "wool spinning machine",
