@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-15",
-  "next_queue_position": 25,
-  "next_queue_item": "haekeltiere-fuer-anfaenger.html; then continue with remaining unrefreshed published sitemap pages",
+  "last_updated": "2026-12-16",
+  "next_queue_position": 27,
+  "next_queue_item": "mini-wool-carding-machine-guide.html; then continue with remaining unrefreshed published sitemap pages in FIFO order",
   "queue_order": [
     "how-to-crochet-a-blanket-for-beginners.html",
     "easy-crochet-christmas-ornaments.html",
@@ -27,7 +27,9 @@
     "crochet-doilies-free-pattern.html",
     "crochet-tissue-box-cover-free-pattern.html",
     "crochet-projects-for-beginners.html",
-    "crochet-flower-bouquet.html"
+    "crochet-flower-bouquet.html",
+    "haekeltiere-fuer-anfaenger.html",
+    "easy-crochet-bunny-pattern-for-beginners.html"
   ],
   "refreshed_pages": [
     {
@@ -333,6 +335,32 @@
       "date": "2026-12-15",
       "commit_sha": "b1ca0abe008fbbd13d36d365ff8e38b94ca648bb",
       "verification_status": "GitHub main refetch verified; one canonical retained; BlogPosting and Breadcrumb JSON-LD parse; sitemap lastmod verified; referenced internal article files and hero images exist in main tree; Cloudflare 100% Worker deployment observed 2026-12-15T03:19:57Z after article/sitemap/progress commits, but deployment API did not expose the Git SHA and public URL content could not be fetched, so live page content is unconfirmed"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/haekeltiere-fuer-anfaenger",
+      "slug": "haekeltiere-fuer-anfaenger",
+      "title": "Häkeltiere für Anfänger: 7 einfache Tiere mit Schritt-für-Schritt-Tipps",
+      "primary_query_cluster": [
+        "Häkeltiere für Anfänger",
+        "Amigurumi für Anfänger",
+        "gehäkelte Tiere einfach"
+      ],
+      "date": "2026-12-16",
+      "commit_sha": "e53bd0e9f2f358074586df7c3cc6df1f465046b7",
+      "verification_status": "GitHub main refetch verified; one canonical retained; BlogPosting JSON-LD parsed and dateModified updated; revised child-safety, attachment and care guidance; existing SVG hero image and alt text retained; sitemap lastmod updated; live public content and Cloudflare deployment association not independently confirmed"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/easy-crochet-bunny-pattern-for-beginners",
+      "slug": "easy-crochet-bunny-pattern-for-beginners",
+      "title": "Easy Crochet Bunny Pattern for Beginners (Step-by-Step Amigurumi)",
+      "primary_query_cluster": [
+        "easy crochet bunny pattern for beginners",
+        "beginner amigurumi bunny",
+        "crochet bunny assembly"
+      ],
+      "date": "2026-12-16",
+      "commit_sha": "5ea2cbc13d3840cead3539c7a0adc655cccc4fad",
+      "verification_status": "GitHub main refetch verified; one canonical retained; BlogPosting JSON-LD parsed and dateModified updated; corrected overgeneralized decrease guidance and revised child-safety caveat; existing JPG hero image and alt text retained; existing affiliate link unchanged but redirect/listing mapping not independently verified; sitemap lastmod updated; live public content and Cloudflare deployment association not independently confirmed"
     }
   ],
   "notes": [
