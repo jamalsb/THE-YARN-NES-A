@@ -307,10 +307,12 @@
         "creative crochet plushie ideas"
       ],
       "publish_on": "2026-12-11",
-      "status": "pending",
+      "status": "published",
       "approved_at": "2026-12-11",
       "source_note": "Owner-approved priority topic. HYPD US English: 20 average monthly searches; advertiser competition LOW (index 24), not organic SEO KD. Pinterest 2026 report separately reports +56% for unique amigurumi searches.",
-      "content_type": "regular"
+      "content_type": "regular",
+      "published_file": "unique-amigurumi.html",
+      "published_at": "2026-12-16T18:02:18Z"
     },
     {
       "primary": "cotton vs acrylic yarn",

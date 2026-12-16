@@ -377,6 +377,21 @@
       "published_at": "2026-12-16T06:38:30Z",
       "affiliate_ids": [],
       "content_type": "machine"
+    },
+    {
+      "primary": "unique amigurumi",
+      "secondary": [
+        "unique amigurumi ideas",
+        "unusual amigurumi ideas",
+        "creative crochet plushie ideas"
+      ],
+      "title": "Fresh Inspiration and Design Tips for Unique Amigurumi",
+      "file": "unique-amigurumi.html",
+      "published_at": "2026-12-16T18:02:18Z",
+      "affiliate_ids": [
+        "beginner-animal-crochet-kit"
+      ],
+      "content_type": "regular"
     }
   ]
 }
