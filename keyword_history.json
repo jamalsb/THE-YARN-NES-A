@@ -392,6 +392,19 @@
         "beginner-animal-crochet-kit"
       ],
       "content_type": "regular"
+    },
+    {
+      "primary": "wool spinning machine",
+      "secondary": [
+        "wool yarn spinning machine",
+        "small electric spinning machine",
+        "spinning prepared wool into yarn"
+      ],
+      "title": "Choosing and Using a Wool Spinning Machine: A Practical Guide",
+      "file": "wool-spinning-machine.html",
+      "published_at": "2026-12-17T05:47:53Z",
+      "affiliate_ids": [],
+      "content_type": "machine"
     }
   ]
 }

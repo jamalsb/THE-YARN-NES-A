@@ -64,13 +64,15 @@
         "spinning prepared wool into yarn"
       ],
       "publish_on": "2026-12-14",
-      "status": "pending",
+      "status": "published",
       "approved_at": "2026-12-13",
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Focus on machine types, workflow, buyer checks, and the difference between spinning and carding. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
       "image_source": "owner_added_aliexpress",
-      "content_type": "machine"
+      "content_type": "machine",
+      "published_file": "wool-spinning-machine.html",
+      "published_at": "2026-12-17T05:47:53Z"
     },
     {
       "primary": "electric yarn ball winder",
