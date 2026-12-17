@@ -376,7 +376,7 @@
       ],
       "date": "2026-12-17",
       "commit_sha": "4c8162b621ef30f2e407479a583ad1b73e087398",
-      "verification_status": "GitHub main refetch verified; clarified mini terminology, compared carder types, added documentation and trained-adult safety checks; existing affiliate URL and image preserved"
+      "verification_status": "GitHub main refetch verified; clarified mini terminology, compared carder types, added documentation and trained-adult safety checks; existing affiliate URL and image preserved; Cloudflare Worker 100% deployment observed at 2026-12-17T03:49:47Z after GitHub article/progress commits; deployment record has no Git SHA; public URLs unavailable to web reader and runtime DNS lookup, so live page content not confirmed"
     },
     {
       "url": "https://www.theyarnnest.shop/how-to-crochet-a-parandi",
@@ -389,7 +389,7 @@
       ],
       "date": "2026-12-17",
       "commit_sha": "4c8162b621ef30f2e407479a583ad1b73e087398",
-      "verification_status": "GitHub main refetch verified; removed unsupported Pinterest trend claim, added measured-cord sizing and finishing guidance; existing affiliate URLs and image preserved; selected from Search Console signals"
+      "verification_status": "GitHub main refetch verified; removed unsupported Pinterest trend claim, added measured-cord sizing and finishing guidance; existing affiliate URLs and image preserved; selected from Search Console signals; Cloudflare Worker 100% deployment observed at 2026-12-17T03:49:47Z after GitHub article/progress commits; deployment record has no Git SHA; public URLs unavailable to web reader and runtime DNS lookup, so live page content not confirmed"
     }
   ],
   "notes": [
