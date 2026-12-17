@@ -324,10 +324,12 @@
         "cotton vs acrylic yarn for crochet"
       ],
       "publish_on": "2026-12-11",
-      "status": "pending",
+      "status": "published",
       "approved_at": "2026-12-11",
       "source_note": "Owner-approved priority topic. HYPD US English: 880 average monthly searches; advertiser competition MEDIUM (index 36), not organic SEO KD. Avoid overlap with existing yarn guides by making this a balanced fiber comparison.",
-      "content_type": "regular"
+      "content_type": "regular",
+      "published_file": "cotton-vs-acrylic-yarn.html",
+      "published_at": "2026-12-17T18:25:47Z"
     },
     {
       "primary": "how to start a crochet business",
