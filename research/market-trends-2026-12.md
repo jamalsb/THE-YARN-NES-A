@@ -377,3 +377,53 @@ Average position is an aggregate over impressions and can vary by query, country
 ### Affiliate product verification
 
 The repository's `affiliate_links.json` contains saved AliExpress affiliate links, including yarn, hooks and stitch markers. This file alone does not prove that a listing is currently available, that the product page still matches the saved name/image, or that the affiliate link remains eligible and active. No new product was added or recommended today because live listing and program eligibility could not be independently verified.
+
+
+## Thursday trends and opportunity review — 2026-12-17
+
+Target market: United States, English. Research date: 2026-12-17.
+
+### Current design and yarn signals
+
+- [Lion Brand 2026 trend guide](https://www.lionbrand.com/pages/trends-2026) highlights earthy palettes, organic textures, modern heritage, expressive color and personality-led pieces, including a waistcoat-stitch hat and wraps.
+- [I Like Crochet — December 2026 issue](https://www.ilikecrochet.com/toc/magazine-december-2026/) features winter accessories, snowflake motifs, ornaments and seasonal home décor.
+- [Cilla Crochets — latest patterns](https://www.cillacrochets.com/) lists its final December baubles, including snowflake embroidery (Dec 11) and a crystal-shaped ornament (Dec 12).
+- [Hooked on Homemade Happiness — 12 Days of Crochet Christmas](https://www.hookedonhomemadehappiness.com/12-days-of-crochet-christmas-free-crochet-patterns-giveaway/) is publishing daily free pattern PDFs from Dec 13–24.
+- [Underground Crafter — 2026 Holiday Stashdown CAL](https://undergroundcrafter.com/2026/09/28/2026-holiday-stashdown-crochet-along/) reached its final pattern on Dec 17, following a peppermint twist coaster (Dec 14) and Tunisian rainbow scarf (Dec 10).
+
+Editorial opportunity: practical winter accessory fit and sizing, textured stitches, snowflake motif finishing, and small stash projects. Avoid duplicating existing Christmas ornament and bell URLs; focus on a distinct problem-solving angle such as joining motifs neatly or choosing yarn for a warm, drapey cowl.
+
+### Keyword tool snapshot
+
+Provider: Ubersuggest keyword ideas, Google US, English, seed “crochet”; retrieved 2026-12-17. Volumes and difficulty are estimates. Organic SD is separate from Paid Difficulty (PD) and advertiser competition.
+
+| Keyword | Monthly volume | Organic SD | Paid difficulty (PD) | CPC USD | Intent |
+|---|---:|---:|---:|---:|---|
+| crochet patterns free | 40,500 | 32 | 24 | 0.33 | Informational |
+| crochet stitches | 27,100 | 22 | 25 | 0.55 | Informational |
+| crochet blanket | 27,100 | 18 | 85 | 0.44 | Informational / commercial investigation |
+| crochet hook size chart | 22,200 | 21 | 53 | 0.14 | Informational |
+| crochet ideas | 22,200 | 28 | 16 | 0.56 | Informational |
+| crochet coasters | 18,100 | 25 | 83 | 0.24 | Informational / transactional |
+| crochet hat pattern free | 14,800 | 24 | 17 | 0.47 | Informational |
+
+These are broad seed-derived terms, not automatically suitable targets. Check the existing article inventory and exact US SERP before approving a topic. Do not conflate advertiser competition with organic SD.
+
+### The Yarn Nest domain overview
+
+Ubersuggest, domain theyarnnest.shop, US location ID 2840, English, retrieved 2026-12-17: Domain Authority estimate 2; backlinks 21; referring domains 18; follow 5; no-follow 16; estimated organic keywords 8; estimated monthly organic traffic 3. These are Ubersuggest estimates, not Google metrics or Google's own ranking score. Its keyword sample includes “stuff to make with yarn” (volume 390, SD 32, PD 13), “how to make a blanket crochet” (volume 320, SD 35, PD 28), and “easy crochet blanket border” (volume 320, SD 32, PD 6). Rankings are estimates, not live positions.
+
+Semrush organic keyword data could not be retrieved because the account reports insufficient API units. No Semrush metrics are inferred.
+
+### Search Console page and query opportunity — last 28 days
+
+Source: connected Google Search Console property sc-domain:theyarnnest.shop, retrieved 2026-12-17 through Windsor.ai. Aggregate page/query signals, not live rankings.
+
+- /mini-wool-carding-machine-guide: 107 impressions, 3 clicks, 2.80% CTR, average position 13.15. Query sample: “mini carding machine” (2 impressions, average position 12.5), “small scale wool processing equipment” (3 impressions, average position 17.33), “wool carding machine” (3 impressions, average position 30).
+- /how-to-crochet-a-parandi: 83 impressions, 4 clicks, 4.82% CTR, average position 5.94. “crochet parandi pattern” had 3 impressions, 2 clicks, average position 5.67; “crochet parandi” had 13 impressions, 1 click, average position 8.23.
+
+Average position aggregates impressions and varies by query, country, device and date. It is not a guaranteed current rank.
+
+### Affiliate verification
+
+The repository affiliate bank contains a saved entry for “Mini Wool Yarn Carding Machine” and its saved AliExpress affiliate URL, as well as yarn and crochet-tool links. The affiliate file alone does not prove that a live listing, exact image, price, rating, shipping option or attribution still works. No new product was added or changed today. The existing mini-machine card was preserved without claiming current availability.

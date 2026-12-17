@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-16",
-  "next_queue_position": 27,
-  "next_queue_item": "mini-wool-carding-machine-guide.html; then continue with remaining unrefreshed published sitemap pages in FIFO order",
+  "last_updated": "2026-12-17",
+  "next_queue_position": 29,
+  "next_queue_item": "Next suitable unrefreshed published sitemap article selected by fresh Search Console opportunity.",
   "queue_order": [
     "how-to-crochet-a-blanket-for-beginners.html",
     "easy-crochet-christmas-ornaments.html",
@@ -29,7 +29,8 @@
     "crochet-projects-for-beginners.html",
     "crochet-flower-bouquet.html",
     "haekeltiere-fuer-anfaenger.html",
-    "easy-crochet-bunny-pattern-for-beginners.html"
+    "easy-crochet-bunny-pattern-for-beginners.html",
+    "how-to-crochet-a-parandi.html"
   ],
   "refreshed_pages": [
     {
@@ -361,6 +362,33 @@
       "date": "2026-12-16",
       "commit_sha": "5ea2cbc13d3840cead3539c7a0adc655cccc4fad",
       "verification_status": "GitHub main refetch verified; one canonical retained; BlogPosting JSON-LD parsed and dateModified updated; corrected overgeneralized decrease guidance and revised child-safety caveat; existing JPG hero image and alt text retained; existing affiliate link unchanged but redirect/listing mapping not independently verified; sitemap lastmod updated; live public content and Cloudflare deployment association not independently confirmed"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/mini-wool-carding-machine-guide",
+      "slug": "mini-wool-carding-machine-guide",
+      "title": "Mini Wool Carding Machine: Uses, Types & Buying Checklist",
+      "primary_query_cluster": [
+        "mini wool carding machine",
+        "wool carding equipment",
+        "small-scale wool processing equipment",
+        "mini carder vs drum carder"
+      ],
+      "date": "2026-12-17",
+      "commit_sha": "4c8162b621ef30f2e407479a583ad1b73e087398",
+      "verification_status": "GitHub main refetch verified; clarified mini terminology, compared carder types, added documentation and trained-adult safety checks; existing affiliate URL and image preserved"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/how-to-crochet-a-parandi",
+      "slug": "how-to-crochet-a-parandi",
+      "title": "How to Crochet a Parandi (Paranda): Beginner Pattern and Tutorial",
+      "primary_query_cluster": [
+        "crochet parandi pattern",
+        "crochet parandi",
+        "crochet paranda tutorial"
+      ],
+      "date": "2026-12-17",
+      "commit_sha": "4c8162b621ef30f2e407479a583ad1b73e087398",
+      "verification_status": "GitHub main refetch verified; removed unsupported Pinterest trend claim, added measured-cord sizing and finishing guidance; existing affiliate URLs and image preserved; selected from Search Console signals"
     }
   ],
   "notes": [
