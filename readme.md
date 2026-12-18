@@ -13,6 +13,7 @@ Crochet, knitting and yarn blog with affiliate product links. Live at https://ww
 - Keywords come from `keyword_bank.json`; only keywords that are owner-approved or verified are used. Used keywords are logged in `keyword_history.json`.
 - Affiliate links come only from `affiliate_links.json` and are inserted by code, never written by the AI.
 - Each run adds the article to `blog.html` and `sitemap.xml`, then `update_home.py` refreshes the "Latest Articles" section of `index.html`.
+- Standard article reading text: body paragraphs and list items render at **22px** with **1.5 line-height**. Headings, captions, affiliate disclosures and interface controls keep their separate styles.
 - `.github/workflows/daily-health-check.yml` checks every evening that two posts were published.
 
 Secrets needed in GitHub: `GEMINI_API_KEY`, `PIXABAY_API_KEY`.
