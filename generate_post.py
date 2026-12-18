@@ -506,8 +506,16 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     grid_start = blog.find('<div class="blog-grid">')
     if grid_start < 0:
         raise RuntimeError("blog-grid container not found.")
-    count = len(re.findall(r'<article\b[^>]*class=["\'][^"\']*\bblog-card\b', blog, re.I))
-    post_number = count + 1
+    # Permanent IDs come from the master register, not the number of blog cards.
+    register_path = ROOT / "research" / "master-article-register.md"
+    if not register_path.exists():
+        raise RuntimeError("Master Article Register is missing; refusing to publish an unnumbered article.")
+    register = register_path.read_text(encoding="utf-8")
+    registered_numbers = [int(value) for value in re.findall(r"^\| (\d{3}) \|", register, re.M)]
+    post_number = max(registered_numbers, default=0) + 1
+    article_number = f"{post_number:03d}"
+    if post_number > 999:
+        raise RuntimeError("Article numbering exceeded the 3-digit register format.")
     depth = 1
     token = re.compile(r"<div\b[^>]*>|</div>", re.I)
     grid_end = -1
@@ -612,6 +620,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 </head>
 <body>
 {SITE_HEADER}<main class="article-wrap"><a href="blog">← Back to Blog</a>
+<div class="article-number" style="display:inline-block;margin:14px 0 10px;padding:4px 10px;border:1px solid #b88955;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.05em;color:#8b5e34;background:#fbf7f1;">ARTICLE #{article_number}</div>
 {hero_figure}
 {article}
 {affiliate_html}
@@ -635,7 +644,8 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     card = f"""
 <!-- POST {post_number} - AUTO GENERATED -->
 <article class="blog-card">{card_media}
-<div class="blog-content"><span class="blog-date">{now.strftime("%B %d, %Y")}</span>
+<div class="blog-content"><span class="article-number" style="display:inline-block;margin:0 0 7px;padding:3px 8px;border:1px solid #b88955;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.05em;color:#8b5e34;background:#fbf7f1;">ARTICLE #{article_number}</span>
+<span class="blog-date">{now.strftime("%B %d, %Y")}</span>
 <h3><a href="{filename.removesuffix('.html')}">{safe_title}</a></h3><p>{escape(excerpt)}</p>
 <a href="{filename.removesuffix('.html')}" class="read-more">Read Article</a>
 </div></article>
@@ -654,6 +664,20 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     })
     history_path.write_text(json.dumps(history, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
+    # Append the permanent article ID to the master register in the same publication commit.
+    register_row = (
+        f"| {article_number} | {now.astimezone(datetime.timezone(datetime.timedelta(hours=5))).date().isoformat()} "
+        f"| {now.astimezone(datetime.timezone(datetime.timedelta(hours=5))).strftime('%H:%M:%S')} "
+        f"| {title.replace('|', '&#124;')} | `{filename.removesuffix('.html')}` |"
+    )
+    if re.search(rf"^\| {article_number} \|", register, re.M):
+        raise RuntimeError(f"Article number {article_number} already exists in the master register.")
+    maintenance_heading = "## Rules for future articles"
+    if maintenance_heading not in register:
+        raise RuntimeError("Master register maintenance section is missing; cannot safely append article ID.")
+    register = register.replace(maintenance_heading, register_row + "\\n\\n" + maintenance_heading, 1)
+    register_path.write_text(register, encoding="utf-8")
+
     # Mark a queued topic complete only after the article, blog card, sitemap and history are written.
     if priority_item:
         for item in priority_queue.get("topics", []):
@@ -664,7 +688,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
                 break
         queue_path.write_text(json.dumps(priority_queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    print(f"Created post {post_number}: {filename}; primary keyword: {primary_keyword}; image: {image_path or 'none'}; sitemap updated.")
+    print(f"Created article #{article_number} (post {post_number}): {filename}; primary keyword: {primary_keyword}; image: {image_path or 'none'}; sitemap and master register updated.")
 
 if __name__ == "__main__":
     main()
