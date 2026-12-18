@@ -20,6 +20,18 @@ document.addEventListener('DOMContentLoaded', function () {
     hamburger.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
   });
 
+  nav.querySelectorAll('.nav-dropdown > .nav-link').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      if (window.matchMedia('(max-width: 768px)').matches) {
+        const item = link.parentElement;
+        if (!item.classList.contains('dropdown-open')) {
+          event.preventDefault();
+          item.classList.add('dropdown-open');
+        }
+      }
+    });
+  });
+
   nav.querySelectorAll('a').forEach(function (link) {
     link.addEventListener('click', function () {
       hamburger.classList.remove('open');
