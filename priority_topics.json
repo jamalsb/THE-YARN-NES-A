@@ -345,10 +345,12 @@
         "crochet business ideas"
       ],
       "publish_on": "2026-12-11",
-      "status": "pending",
+      "status": "published",
       "approved_at": "2026-12-11",
       "source_note": "Owner-approved priority topic. HYPD US English: 320 average monthly searches; advertiser competition LOW (index 20), not organic SEO KD. Explain practical basics without promising income.",
-      "content_type": "regular"
+      "content_type": "regular",
+      "published_file": "how-to-start-a-crochet-business.html",
+      "published_at": "2026-12-18T08:16:16Z"
     },
     {
       "primary": "selling crochet items",
