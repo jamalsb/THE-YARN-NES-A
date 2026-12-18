@@ -1,5 +1,5 @@
 {
-  "note": "Owner-approved editorial priority queue. Auto Flow alternates one machine-focused article with one regular crochet/yarn article. Machine topics are marked content_type=machine; all other queue topics are regular. Select the opposite content_type from the most recently published article. Publish one article per scheduled run when due. Topics flagged manual_affiliate_links and manual_images require the owner to add product links and images after publication. Normal approved-keyword automation supplies regular articles when no due regular queue topic remains. Dates use Pakistan time (UTC+05:00).",
+  "note": "Owner-approved editorial priority queue. Auto Flow publishes regular crochet/yarn topics only. All machine-focused queue topics are paused until the owner explicitly reactivates them. Publish one article per scheduled run when due. Topics flagged manual_affiliate_links and manual_images require the owner to add product links and images after publication. Normal approved-keyword automation supplies regular articles when no due regular queue topic remains. Dates use Pakistan time (UTC+05:00).",
   "topics": [
     {
       "primary": "recycle leftover yarn at home",
@@ -82,13 +82,15 @@
         "winding leftover yarn"
       ],
       "publish_on": "2026-12-14",
-      "status": "pending",
+      "status": "paused",
       "approved_at": "2026-12-13",
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Focus on winding and organizing existing yarn, not fiber recycling. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
       "image_source": "owner_added_aliexpress",
-      "content_type": "machine"
+      "content_type": "machine",
+      "paused_at": "2026-12-18",
+      "pause_reason": "Owner requested pause of all machine-related automatic articles and keywords."
     },
     {
       "primary": "yarn swift vs skein winder",
@@ -98,13 +100,15 @@
         "yarn winding tools comparison"
       ],
       "publish_on": "2026-12-14",
-      "status": "pending",
+      "status": "paused",
       "approved_at": "2026-12-13",
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Explain the different jobs of a yarn swift and a skein winder with a practical comparison. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
       "image_source": "owner_added_aliexpress",
-      "content_type": "machine"
+      "content_type": "machine",
+      "paused_at": "2026-12-18",
+      "pause_reason": "Owner requested pause of all machine-related automatic articles and keywords."
     },
     {
       "primary": "industrial textile waste recycling machine",
@@ -114,13 +118,15 @@
         "recycling yarn and fabric waste"
       ],
       "publish_on": "2026-12-14",
-      "status": "pending",
+      "status": "paused",
       "approved_at": "2026-12-13",
       "manual_affiliate_links": true,
       "source_note": "Owner-approved Auto Flow priority topic. Explain industrial-scale textile waste processing accurately and distinguish it from home craft tools. AliExpress listings and search metrics have not yet been independently verified; owner will add product links and Shop Now buttons manually.",
       "manual_images": true,
       "image_source": "owner_added_aliexpress",
-      "content_type": "machine"
+      "content_type": "machine",
+      "paused_at": "2026-12-18",
+      "pause_reason": "Owner requested pause of all machine-related automatic articles and keywords."
     },
     {
       "primary": "easy crochet gifts",
