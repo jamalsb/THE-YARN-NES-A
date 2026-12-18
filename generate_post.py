@@ -675,7 +675,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     maintenance_heading = "## Rules for future articles"
     if maintenance_heading not in register:
         raise RuntimeError("Master register maintenance section is missing; cannot safely append article ID.")
-    register = register.replace(maintenance_heading, register_row + "\\n\\n" + maintenance_heading, 1)
+    register = register.replace(maintenance_heading, register_row + "\n\n" + maintenance_heading, 1)
     register_path.write_text(register, encoding="utf-8")
 
     # Mark a queued topic complete only after the article, blog card, sitemap and history are written.
