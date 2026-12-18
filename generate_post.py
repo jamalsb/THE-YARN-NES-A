@@ -310,11 +310,9 @@ def main():
     local_today = datetime.datetime.now(datetime.timezone.utc).astimezone(
         datetime.timezone(datetime.timedelta(hours=5))
     ).date().isoformat()
-    # Alternate strictly between machine-focused articles and the established regular
-    # crochet/yarn editorial flow. Older history entries without a type are regular articles.
-    last_published = history.get("used", [])[-1] if history.get("used") else {}
-    last_content_type = last_published.get("content_type", "regular")
-    desired_content_type = "machine" if last_content_type != "machine" else "regular"
+    # Machine-focused topics are paused. Keep automatic publishing on regular
+    # crochet/yarn topics only; never alternate into machine articles.
+    desired_content_type = "regular"
 
     def queue_content_type(item):
         return item.get("content_type", "regular")
