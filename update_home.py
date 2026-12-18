@@ -29,7 +29,9 @@ def parse_cards(blog_html):
         date = re.search(r'class="blog-date">([^<]+)<', raw)
         image = re.search(r'<img src="([^"]+)"(?:[^>]*?alt="([^"]*)")?', raw)
         category = re.search(r'class="blog-cat">([^<]+)<', raw)
+        number = re.search(r'class="article-number"[^>]*>\s*(ARTICLE #\d{3})\s*<', raw)
         cards.append({
+            "number": number.group(1) if number else "",
             "href": link.group(1),
             "title": link.group(2).strip(),
             "excerpt": excerpt.group(1).strip() if excerpt else "",
@@ -54,11 +56,15 @@ def render(card):
             f'<div class="blog-img" style="{PLACEHOLDER_STYLE}" role="img" '
             f'aria-label="{html.escape(html.unescape(card["title"]), quote=True)}">🧶</div>'
         )
+    number = (
+        f'<span class="article-number" style="display:inline-block;margin:0 0 7px;padding:3px 8px;border:1px solid #b88955;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.05em;color:#8b5e34;background:#fbf7f1;">{card["number"]}</span>'
+        if card.get("number") else ""
+    )
     date = f'<span class="blog-date">{card["date"]}</span>' if card["date"] else ""
     return (
         '<article class="blog-card">'
         f"{img_div}"
-        f'<div class="blog-content">{date}'
+        f'<div class="blog-content">{number}{date}'
         f'<h3><a href="{card["href"]}">{card["title"]}</a></h3>'
         f'<p>{card["excerpt"]}</p>'
         f'<a href="{card["href"]}" class="read-more">Read Article →</a></div></article>'
