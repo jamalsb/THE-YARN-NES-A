@@ -377,6 +377,54 @@
       "approved_at": "2026-12-11",
       "source_note": "Owner-approved priority topic. HYPD US English: 260 average monthly searches; advertiser competition LOW (index 5), not organic SEO KD. Include materials, labor, fees and a transparent example.",
       "content_type": "regular"
+    },
+    {
+      "primary": "crochet chicken plush",
+      "secondary": [
+        "handmade crochet chicken plush",
+        "crochet stuffed chicken pattern",
+        "farmhouse crochet chicken toy"
+      ],
+      "publish_on": "2026-12-18",
+      "status": "pending",
+      "approved_at": "2026-12-18",
+      "manual_affiliate_links": true,
+      "source_note": "Owner-approved topic from the December 18 Pinterest recommendations email. Pinterest listing wording: Chicken Plush, Handmade Crochet Stuffed Animal, Farmhouse Gift. Search volume and organic difficulty are not verified; do not invent metrics.",
+      "manual_images": false,
+      "image_source": "pixabay_relevant_craft_photo",
+      "content_type": "regular"
+    },
+    {
+      "primary": "spiral staircase crochet Christmas tree",
+      "secondary": [
+        "crochet Christmas tree decor",
+        "handmade crochet holiday tree",
+        "crochet Christmas tree pattern"
+      ],
+      "publish_on": "2026-12-18",
+      "status": "pending",
+      "approved_at": "2026-12-18",
+      "manual_affiliate_links": true,
+      "source_note": "Owner-approved topic from the December 18 Pinterest recommendations email. Pinterest listing wording: Unique Spiral Staircase Crochet Christmas Tree, Handmade Holiday Decor Pattern. Search volume and organic difficulty are not verified; do not invent metrics.",
+      "manual_images": false,
+      "image_source": "pixabay_relevant_craft_photo",
+      "content_type": "regular"
+    },
+    {
+      "primary": "crochet Christmas toilet paper cover",
+      "secondary": [
+        "Christmas toilet paper cover crochet pattern",
+        "Santa toilet paper cover crochet",
+        "crochet bathroom Christmas decor"
+      ],
+      "publish_on": "2026-12-19",
+      "status": "pending",
+      "approved_at": "2026-12-18",
+      "manual_affiliate_links": true,
+      "source_note": "Owner-approved topic from the December 18 Pinterest recommendations email. Pinterest listing wording: Christmas Toilet Paper Cover Crochet Pattern PDF, Santa. Search volume and organic difficulty are not verified; do not invent metrics.",
+      "manual_images": false,
+      "image_source": "pixabay_relevant_craft_photo",
+      "content_type": "regular"
     }
   ]
 }
