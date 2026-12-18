@@ -405,6 +405,7 @@ SEO AND SEARCH INTENT:
 - When current product specifications, prices, stock, or ranks are not present in the knowledge base, avoid precise claims and flag the facts for human verification before publishing.
 
 ARTICLE STRUCTURE:
+- READING TYPOGRAPHY (MANDATORY): All ordinary article body paragraphs and list items must render at 22px with line-height: 1.5. This replaces the old 17px body-text default. Keep headings, captions, affiliate disclosures, and interface controls at their separately designed sizes.
 - Return one compelling, accurate H1 title containing the primary keyword.
 - Start with a useful introduction that quickly answers what the reader will learn and who the guide is for. Avoid generic hooks.
 - Use 4-7 descriptive H2 sections in a logical order. Add H3s only when they improve navigation.
@@ -595,7 +596,10 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 <script type="application/ld+json">{article_json}</script>
 <script type="application/ld+json">{breadcrumb_json}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css">  <!-- Google tag (gtag.js) -->
+<link rel="stylesheet" href="css/style.css">
+<style>
+.article-wrap > p, .article-wrap li { font-size: 22px !important; line-height: 1.5 !important; }
+</style>  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZT8H6KLQH6"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
