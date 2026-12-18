@@ -13,8 +13,8 @@
 | 003 | 2024-10-24 | not recorded | Best Yarn for Beginners: Top 3 Choices | `best-yarn-for-beginners` |
 | 004 | 2024-10-26 | not recorded | Top 5 Crochet Hooks for Arthritic Hands | `best-crochet-hooks-arthritis` |
 | 005 | 2024-10-28 | not recorded | How to Read a Crochet Pattern for Beginners | `how-to-read-crochet-pattern` |
-| 006 | 2026-11-18 | not recorded |  | `easy-crochet-christmas-ornaments` |
-| 007 | 2026-11-18 | 11:20:07 |  | `modern-amigurumi-finishing-tips` |
+| 006 | 2026-11-18 | not recorded | Easy Crochet Christmas Ornaments: 5 Beginner Ideas | `easy-crochet-christmas-ornaments` |
+| 007 | 2026-11-18 | 11:20:07 | Modern Amigurumi Ideas and Finishing Tips | `modern-amigurumi-finishing-tips` |
 | 008 | 2026-11-18 | 19:58:47 | Chic Stitches: Modern Amigurumi Ideas to Elevate Your Crochet | `modern-amigurumi-ideas` |
 | 009 | 2026-11-19 | 14:40:31 | Easy Yarn Crafts for Beginners: 10 Simple Projects to Try | `easy-yarn-crafts-for-beginners` |
 | 010 | 2026-11-19 | 14:47:13 | How to Crochet a Blanket for Beginners: A Step-by-Step Guide | `how-to-crochet-a-blanket-for-beginners` |
