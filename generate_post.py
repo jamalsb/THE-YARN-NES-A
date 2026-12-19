@@ -349,7 +349,7 @@ def main():
     primary_keyword = keyword["primary"]
     secondary_keywords = keyword.get("secondary", [])
     # Affiliate (Buy Now) links come only from affiliate_links.json and are inserted by code, never written by the AI.
-    affiliate_picks = [] if priority_item and priority_item.get("manual_affiliate_links") else pick_links(primary_keyword, secondary_keywords, history.get("used", []))
+    affiliate_picks = []  # New articles are informational only; no affiliate links or Shop Now buttons.
     affiliate_html = render_block(affiliate_picks)
 
     knowledge_path = ROOT / "yarn_knowledge_base.md"
@@ -606,7 +606,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 <style>
-.article-wrap > p, .article-wrap li { font-size: 22px !important; line-height: 1.5 !important; }
+.article-wrap > p, .article-wrap li {{ font-size: 22px !important; line-height: 1.5 !important; }}
 </style>  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZT8H6KLQH6"></script>
   <script>
