@@ -2877,6 +2877,34 @@
       "editorial_note": "Pinterest-inspired priority article. Add only accurate pattern guidance, original helpful detail, and relevant craft images. Search volume and organic difficulty remain unverified.",
       "approved_by": "owner",
       "approved_at": "2026-12-18"
+    },
+    {
+      "primary": "DIY rope bowls",
+      "secondary": [
+        "DIY yarn bowls",
+        "no-sew yarn bowl",
+        "easy 10 minute DIY",
+        "beginner craft projects",
+        "beginner sewing project"
+      ],
+      "status": "unverified",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "normal",
+      "source_note": "User-provided topic and keyword suggestions on 2026-12-19. Search volume, organic difficulty, search intent and live US SERP review have not been verified.",
+      "editorial_note": "Develop a genuinely beginner-friendly rope bowl tutorial with a no-sew and no-crochet option. Explain materials and realistic time required; do not promise a 10-minute finish unless tested."
+    },
+    {
+      "primary": "yarn weight guide",
+      "secondary": [
+        "yarn yardage calculator"
+      ],
+      "status": "unverified",
+      "verification": null,
+      "target_country": "US",
+      "research_priority": "normal",
+      "source_note": "User-provided supporting keyword and content recommendation on 2026-12-19. Search volume, organic difficulty, search intent and live US SERP review have not been verified.",
+      "editorial_note": "Cover yarn-weight and yardage alternatives across multiple brands, and link to The Yarn Nest yarn calculator so readers can estimate required quantity and project cost."
     }
   ],
   "keyword_strategy": {
@@ -3100,6 +3128,16 @@
         "Skipped exact or close terms already present in the bank to avoid duplicate primary entries: free crochet patterns for beginners; free amigurumi crochet patterns.",
         "All newly added candidates remain unverified. Complete live US Google SERP review, intent validation and existing-page overlap checks before promoting any keyword to verified or assigning a new article URL.",
         "No articles were written or published and no website pages were changed."
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "scope": "User-provided DIY rope bowl and yarn guidance keyword additions",
+      "notes": [
+        "Added or updated the unverified DIY rope bowls topic cluster, including DIY yarn bowls, no-sew yarn bowl, easy 10 minute DIY, beginner craft projects and beginner sewing project.",
+        "Added or updated the unverified yarn weight guide cluster with yarn yardage calculator as a supporting term.",
+        "Editorial direction: include a no-sew/no-crochet approach, compare yarn weight and yardage alternatives across brands, and link to The Yarn Nest yarn calculator for quantity and cost estimates.",
+        "No search volume or organic difficulty has been invented. Validate US search intent, organic difficulty and live Google US SERP before selecting a publication target."
       ]
     }
   ]
