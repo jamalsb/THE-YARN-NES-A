@@ -9,13 +9,15 @@
         "farmhouse crochet chicken toy"
       ],
       "publish_on": "2026-12-18",
-      "status": "pending",
+      "status": "published",
       "approved_at": "2026-12-18",
-      "manual_affiliate_links": true,
+      "manual_affiliate_links": false,
       "source_note": "Owner-approved topic from the December 18 Pinterest recommendations email. Pinterest listing wording: Chicken Plush, Handmade Crochet Stuffed Animal, Farmhouse Gift. Search volume and organic difficulty are not verified; do not invent metrics.",
       "manual_images": false,
-      "image_source": "pixabay_relevant_craft_photo",
-      "content_type": "regular"
+      "image_source": "original_svg_illustrations",
+      "content_type": "regular",
+      "published_file": "crochet-chicken-plush.html",
+      "published_at": "2026-12-19T12:00:00+05:00"
     },
     {
       "primary": "spiral staircase crochet Christmas tree",
