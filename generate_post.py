@@ -369,14 +369,14 @@ def main():
             candidate_html = candidate_path.read_text(encoding="utf-8")
         except OSError:
             continue
-        h1_match = re.search(r"<h1\\b[^>]*>(.*?)</h1>", candidate_html, re.I | re.S)
+        h1_match = re.search(r"<h1\b[^>]*>(.*?)</h1>", candidate_html, re.I | re.S)
         title_match = re.search(r"<title[^>]*>(.*?)</title>", candidate_html, re.I | re.S)
-        meta_match = re.search(r'<meta\\s+name=["\\']description["\\']\\s+content=["\\'](.*?)["\\']', candidate_html, re.I | re.S)
+        meta_match = re.search(r"<meta\s+name=\"description\"\s+content=\"(.*?)\"", candidate_html, re.I | re.S)
         page_title = plain(h1_match.group(1)) if h1_match else (plain(title_match.group(1)) if title_match else candidate_path.stem.replace("-", " "))
         page_summary = plain(meta_match.group(1))[:180] if meta_match else ""
         internal_link_candidates.append({"url": "/" + candidate_path.stem, "title": page_title, "summary": page_summary})
     internal_link_candidates = internal_link_candidates[:120]
-    internal_link_inventory = "\\n".join(
+    internal_link_inventory = "\n".join(
         f'- {item["url"]} | {item["title"]} | {item["summary"]}'
         for item in internal_link_candidates
     )
@@ -475,7 +475,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     article = re.sub(r"^\\x60\\x60\\x60(?:html)?\\s*|\\s*\\x60\\x60\\x60$", "", article, flags=re.I).strip()
 
     # Require 4-5 contextual links to existing local article pages before publication.
-    internal_links = re.findall(r'<a\\b[^>]*href=["\\'](/[^"\\']+)["\\'][^>]*>(.*?)</a>', article, re.I | re.S)
+    internal_links = re.findall(r"<a\b[^>]*href=\"(/[^\"]+)\"[^>]*>(.*?)</a>", article, re.I | re.S)
     article_link_targets = []
     for href, anchor_html in internal_links:
         target = href.split("#", 1)[0].rstrip("/")
