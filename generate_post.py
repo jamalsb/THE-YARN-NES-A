@@ -203,6 +203,7 @@ EDITORIAL REVIEW REQUIREMENTS:
 - If a factual claim is uncertain, qualify it or tell readers to check the yarn label, pattern, or manufacturer.
 - Keep crochet, knitting, and other crafts technically distinct.
 - Retain a useful FAQ with 3-5 distinct questions and answers.
+- Preserve all 4-5 contextual internal article links from the draft, including exact href values and meaningful anchor text. Do not remove or invent links.
 - Where the topic benefits from it, preserve practical tools such as size charts, comparison tables, worked calculations, checklists, step-by-step patterns, decision guides, and troubleshooting tables. Include only those that are accurate and useful for this particular topic.
 - Retain the H1 and required SEO_DESCRIPTION comment. Keep the primary keyword in the H1 and naturally in the opening.
 - Return clean semantic HTML only, followed by the SEO_DESCRIPTION comment. No Markdown fences or explanation.
@@ -357,6 +358,29 @@ def main():
     if knowledge_path.exists():
         knowledge_base = knowledge_path.read_text(encoding="utf-8")[:24000]
 
+    # Build a verified list of existing article pages for contextual internal linking.
+    excluded_pages = {"index.html", "blog.html", "about.html", "contact.html", "privacy.html",
+                      "affiliate-disclosure.html", "editorial-policy.html", "404.html"}
+    internal_link_candidates = []
+    for candidate_path in sorted(ROOT.glob("*.html")):
+        if candidate_path.name.lower() in excluded_pages:
+            continue
+        try:
+            candidate_html = candidate_path.read_text(encoding="utf-8")
+        except OSError:
+            continue
+        h1_match = re.search(r"<h1\\b[^>]*>(.*?)</h1>", candidate_html, re.I | re.S)
+        title_match = re.search(r"<title[^>]*>(.*?)</title>", candidate_html, re.I | re.S)
+        meta_match = re.search(r'<meta\\s+name=["\\']description["\\']\\s+content=["\\'](.*?)["\\']', candidate_html, re.I | re.S)
+        page_title = plain(h1_match.group(1)) if h1_match else (plain(title_match.group(1)) if title_match else candidate_path.stem.replace("-", " "))
+        page_summary = plain(meta_match.group(1))[:180] if meta_match else ""
+        internal_link_candidates.append({"url": "/" + candidate_path.stem, "title": page_title, "summary": page_summary})
+    internal_link_candidates = internal_link_candidates[:120]
+    internal_link_inventory = "\\n".join(
+        f'- {item["url"]} | {item["title"]} | {item["summary"]}'
+        for item in internal_link_candidates
+    )
+
     prompt = f"""You are the senior human-style editor and specialist craft writer for The Yarn Nest, an English-language craft publication for readers in the United States.
 Your job is to produce genuinely useful, accurate, original editorial content, not generic AI-sounding filler.
 
@@ -387,6 +411,18 @@ SUBJECT KNOWLEDGE AND ACCURACY:
 - Explain unfamiliar terms briefly on first use. Give practical steps in the correct order when the topic is a tutorial.
 - Do not invent yarn fiber properties, hook/needle sizes, gauge, care instructions, safety claims, or product specifications. State that readers should check the yarn label or pattern where details depend on a specific product.
 - Do not give unsafe advice for projects involving children; mention age-appropriate supervision when relevant.
+
+INTERNAL LINKING (MANDATORY):
+- Add exactly 4 or 5 contextual internal links to other relevant existing The Yarn Nest articles.
+- Choose only from the VERIFIED INTERNAL ARTICLE INVENTORY below. Never invent URLs or filenames.
+- Place links naturally on meaningful, relevant words in the article body. Use descriptive anchor text, never "click here".
+- Spread links across relevant sections. Do not create a link dump or force irrelevant links.
+- Use standard anchors with the exact inventory URL, e.g. <a href="/existing-article-slug">relevant descriptive words</a>.
+- Do not link to the current article, homepage, blog listing, About, Contact, or policy pages.
+- If fewer than four genuinely relevant pages exist, stop and report the limitation rather than inventing links.
+
+VERIFIED INTERNAL ARTICLE INVENTORY:
+{internal_link_inventory}
 
 SEO AND SEARCH INTENT:
 - Primary keyword: "{primary_keyword}"
@@ -437,6 +473,24 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     # Separate AI-assisted editorial review. Publication stops if the review fails.
     article = editorial_review_article(article, primary_keyword, secondary_keywords, knowledge_base)
     article = re.sub(r"^\\x60\\x60\\x60(?:html)?\\s*|\\s*\\x60\\x60\\x60$", "", article, flags=re.I).strip()
+
+    # Require 4-5 contextual links to existing local article pages before publication.
+    internal_links = re.findall(r'<a\\b[^>]*href=["\\'](/[^"\\']+)["\\'][^>]*>(.*?)</a>', article, re.I | re.S)
+    article_link_targets = []
+    for href, anchor_html in internal_links:
+        target = href.split("#", 1)[0].rstrip("/")
+        if target and target not in ("/", "/blog", "/about", "/contact", "/privacy"):
+            article_link_targets.append((target, plain(anchor_html)))
+    if not (4 <= len(article_link_targets) <= 5):
+        raise RuntimeError(
+            f"INTERNAL LINK QUALITY GATE FAILED: expected 4-5 contextual internal article links, "
+            f"found {len(article_link_targets)}. No article was published."
+        )
+    for target, anchor_text in article_link_targets:
+        if not (ROOT / (target.lstrip("/") + ".html")).is_file():
+            raise RuntimeError(f"INTERNAL LINK QUALITY GATE FAILED: {target}.html does not exist. No article was published.")
+        if not anchor_text.strip():
+            raise RuntimeError(f"INTERNAL LINK QUALITY GATE FAILED: empty anchor text for {target}. No article was published.")
 
     # Editorial quality gate: stop shallow drafts before they become public pages.
     article_text = plain(article)
