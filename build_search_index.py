@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a lightweight full-text search index for The Yarn Nest articles."""
+"""Build a lightweight full-text search index for The Yarn Nest articles. Triggered by article updates."""
 from html.parser import HTMLParser
 from pathlib import Path
 import json, re
