@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff7e8"/><stop offset="1" stop-color="#f5d9b8"/></linearGradient><linearGradient id="blue" x2="1" y2="1"><stop stop-color="#20b9e8"/><stop offset="1" stop-color="#1454b8"/></linearGradient><linearGradient id="red" x2="0" y2="1"><stop stop-color="#ff7657"/><stop offset="1" stop-color="#c51e4b"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><circle cx="140" cy="130" r="90" fill="#d9f2b0"/><circle cx="1070" cy="120" r="110" fill="#f8c7a5"/><path d="M0 660 Q300 620 600 660 T1200 650 V800 H0Z" fill="#d4a16c"/>
+<g stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+<path d="M110 600 Q80 420 230 365 Q390 420 360 610Z" fill="url(#blue)"/><path d="M150 425 Q235 350 320 425" fill="none" stroke="#ffca39" stroke-width="24"/><circle cx="190" cy="475" r="27" fill="#fff"/><circle cx="280" cy="475" r="27" fill="#fff"/><circle cx="195" cy="478" r="12" fill="#222"/><circle cx="285" cy="478" r="12" fill="#222"/><path d="M205 540 Q240 570 275 540" fill="none" stroke="#fff" stroke-width="12"/>
+<path d="M440 610 Q420 470 505 405 Q590 340 675 405 Q760 470 740 610Z" fill="url(#red)"/><path d="M430 420 Q580 310 750 420 Q730 470 590 465 Q460 470 430 420Z" fill="#e83449"/><path d="M475 435 Q580 390 710 435" fill="none" stroke="#fff" stroke-width="13"/><circle cx="560" cy="525" r="12" fill="#fff"/><circle cx="640" cy="525" r="12" fill="#fff"/>
+<path d="M830 620 Q800 420 900 350 Q1000 280 1080 370 Q1140 450 1110 620Z" fill="#64bf45"/><path d="M865 385 Q965 280 1080 375 L1050 440 Q960 400 900 450Z" fill="#ff8c27"/><path d="M900 450 Q980 490 1060 445" fill="none" stroke="#ffe05d" stroke-width="18"/><path d="M860 550 Q770 500 785 420 Q850 445 880 500 M1080 540 Q1160 470 1150 405 Q1085 440 1060 500" fill="#269e59"/>
+</g>
+<g fill="none" stroke="#7b4a2b" stroke-width="8" opacity=".65"><path d="M70 690q30-28 60 0t60 0t60 0t60 0"/><path d="M790 700q30-28 60 0t60 0t60 0t60 0"/></g>
+<g><circle cx="100" cy="735" r="36" fill="#8c50c7"/><circle cx="100" cy="735" r="18" fill="#c49be8"/><circle cx="1130" cy="735" r="42" fill="#f2b92f"/><circle cx="1130" cy="735" r="20" fill="#ffe48a"/></g>
+<text x="600" y="90" text-anchor="middle" font-family="Georgia,serif" font-size="42" font-weight="bold" fill="#70442d">UNIQUE AMIGURUMI IDEAS</text>
+</svg>
