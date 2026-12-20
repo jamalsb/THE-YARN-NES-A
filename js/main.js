@@ -66,3 +66,7 @@ document.addEventListener('click', function (event) {
   }
 }, true);
 
+
+
+/* Load the shared article-search interface on pages using the site navigation script. */
+(function(){var s=document.createElement('script');s.src='/js/search.js';s.defer=true;document.head.appendChild(s);})();
