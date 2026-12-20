@@ -679,7 +679,7 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
 {article}
 {affiliate_html}
 </main>
-{SITE_FOOTER}<script src="js/share.js" defer></script><script src="js/related.js" defer></script><script src="js/newsletter.js" defer></script><script src="js/chat.js" defer></script></body></html>"""
+{SITE_FOOTER}<script src="js/share.js" defer></script><script src="js/related.js" defer></script><script src="js/newsletter.js" defer></script></body></html>"""
     post_file = ROOT / filename
     if post_file.exists():
         raise RuntimeError("Refusing to overwrite an existing post.")
