@@ -167,3 +167,58 @@ This research identifies 10 distinct, high-value keyword opportunities for The Y
 - Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current top-ranking content and search volume.
 - Status: candidate_unverified; US volume and organic KD not measured.
 
+
+## Research run: 2026-12-20
+
+Provider: Backup writer (unverified topic suggestions; no live search grounding)
+
+This research identifies 10 distinct, high-potential keyword opportunities for The Yarn Nest, focusing on specific reader pain points, material comparisons, and practical project guides. Since live search data is unavailable, these ideas are based on common gaps in beginner-to-intermediate crochet content and commercial intent patterns. Each suggestion is designed to drive targeted traffic and affiliate conversions without overlapping with the provided existing list.
+
+### how to fix uneven crochet edges
+- Category: tools
+- Search intent: informational
+- Article angle: A step-by-step guide on maintaining consistent tension and using edge stitches to create straight borders on blankets and scarves.
+- Why useful: Many beginners struggle with uneven edges, leading to frustration and abandoned projects. Solving this specific pain point builds trust and authority.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current ranking difficulty and content gaps.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### crochet bag with zipper tutorial
+- Category: patterns
+- Search intent: informational
+- Article angle: A detailed pattern for a simple tote or market bag featuring a zipper insertion technique, suitable for cotton or hemp yarn.
+- Why useful: Functional bags are popular gifts. Adding a zipper increases the perceived value and complexity, attracting intermediate crafters.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current ranking difficulty and content gaps.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### easy crochet coaster pattern free
+- Category: patterns
+- Search intent: transactional
+- Article angle: A collection of 3-5 simple, quick-to-make coaster patterns using scrap yarn, emphasizing practicality and gifting.
+- Why useful: Low time investment projects are great for beginners and gift-giving. Free patterns drive high traffic and affiliate clicks for yarn.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current ranking difficulty and content gaps.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### crochet amigurumi stuffing alternatives
+- Category: yarn
+- Search intent: commercial
+- Article angle: A comparison of stuffing materials (polyester, wool, cotton, recycled) for amigurumi, discussing firmness, washability, and cost.
+- Why useful: Standard polyester filling can be expensive or hard to find. Alternatives like wool roving or recycled fabric scraps offer cost savings.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current ranking difficulty and content gaps.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### how to read crochet charts for beginners
+- Category: tools
+- Search intent: informational
+- Article angle: A visual guide to common crochet chart symbols, with examples of how to translate a small chart into written instructions.
+- Why useful: Charts are essential for complex patterns but intimidating for beginners. Mastering this skill unlocks more advanced projects.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current ranking difficulty and content gaps.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### crochet blanket border ideas for beginners
+- Category: patterns
+- Search intent: informational
+- Article angle: A showcase of 5 simple, elegant border patterns (shell, single crochet, or gradient) that are easy to execute on any blanket size.
+- Why useful: Finishing a blanket with a neat border is a common goal. Simple border patterns are highly shareable and drive traffic.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current ranking difficulty and content gaps.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
