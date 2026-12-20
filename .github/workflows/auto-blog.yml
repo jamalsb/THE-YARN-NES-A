@@ -1,19 +1,8 @@
 name: Auto Generate HTML Blog Post
 
-# GitHub often delays or skips scheduled runs, so this triggers every hour and should_post.py
-# decides whether a post is due (2 per Pakistan day: 10:00 and 18:00). A failed run is retried
-# automatically on the next hourly trigger.
+# Automatic publishing is paused. Keep manual workflow_dispatch available
+# so a post can be run intentionally when the owner requests it.
 on:
-  schedule:
-    - cron: "17 * * * *"
-  # GitHub's own schedule queue is the single biggest source of missed/late runs on this repo
-  # (GitHub documents that scheduled jobs on low-activity repos can be delayed or dropped, and
-  # that a cron edit can take up to 24h to actually take effect). repository_dispatch lets a
-  # reliable external cron service (e.g. cron-job.org, free) call the GitHub API at exactly
-  # 10:00 and 18:00 Pakistan time and get this job running immediately, independent of GitHub's
-  # queue. See README-WORKFLOW-RELIABILITY.md for the exact setup steps.
-  repository_dispatch:
-    types: [run-auto-blog]
   workflow_dispatch:
     inputs:
       force:
