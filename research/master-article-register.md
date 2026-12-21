@@ -1,6 +1,6 @@
 # The Yarn Nest: Master Article Register
 
-**Total article cards numbered:** 48
+**Total article cards numbered:** 52
 
 **Rule:** Permanent article numbers follow original publication date, oldest to newest. Where a same-day publication time is available, it determines the order. If the exact time is not recorded, the existing blog-card order is used as a stable fallback. Numbers are internal identifiers and do not change URLs, titles, or SEO metadata.
 
@@ -57,7 +57,12 @@
 | 047 | 2026-12-17 | 18:25:47 | Cotton vs Acrylic Yarn: Which Is Best for Your Next Project? | `cotton-vs-acrylic-yarn` |
 | 048 | 2026-12-18 | 08:16:16 | How to Start a Crochet Business: A Practical Guide for Beginners | `how-to-start-a-crochet-business` |
 
+| 049 | 2026-12-19 | 12:00:00 | Crochet Chicken Plush: Beginner’s Guide & Design Tips | crochet-chicken-plush |
+| 050 | 2026-12-19 | — | Easy Modern Openwork Crochet Patterns for Summer: Step-by-Step Guide | easy-modern-openwork-crochet-patterns-for-summer |
+| 051 | 2026-12-20 | — | 15 Last-Minute Crochet & Knit Gift Ideas You Can Finish Before New Year’s | last-minute-crochet-knit-gift-ideas-new-years |
+| 052 | 2026-12-21 | — | 30 Free Crochet Dishcloth Patterns You'll Love: Easy, Beautiful Ideas for Every Skill Level | 30-free-crochet-dishcloth-patterns |
+
 ## Rules for future articles
-- The next new article receives the next unused number: **049**.
+- The next new article receives the next unused number: **053**.
 - Never reuse or silently change an existing number.
 - Keep this file as the master source of truth for article numbers.
