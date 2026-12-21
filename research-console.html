@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>The Yarn Nest | Research Console</title>
+  <style>
+    :root{color-scheme:light;--brown:#704b31;--ink:#493326;--muted:#75675e;--line:#e5d2bd;--paper:#fffaf4}
+    *{box-sizing:border-box}body{margin:0;background:#f7efe6;color:var(--ink);font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+    main{max-width:900px;margin:38px auto;padding:0 16px}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;margin:18px 0;box-shadow:0 8px 24px rgba(74,48,29,.06)}
+    h1,h2{font-family:Georgia,serif;color:var(--ink)}h1{font-size:clamp(28px,5vw,38px);margin:0 0 8px}h2{font-size:22px;margin:0 0 14px}
+    p{color:var(--muted)}label{display:block;font-weight:650;margin:14px 0 6px}input,select{width:100%;padding:12px 13px;border:1px solid #d7c4b1;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+    .grid{display:grid;grid-template-columns:2fr 1fr;gap:14px}@media(max-width:620px){.grid{grid-template-columns:1fr}}
+    button{border:0;border-radius:999px;background:var(--brown);color:white;font-weight:700;padding:12px 22px;font:inherit;cursor:pointer;margin-top:18px}
+    button:disabled{opacity:.55;cursor:wait}.note{font-size:13px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px}
+    #status{margin:12px 0;color:var(--muted)}.result{padding:16px 0;border-bottom:1px solid #eee}.result:last-child{border-bottom:0}
+    .result a{color:var(--brown);font-weight:700;text-decoration:none}.result a:hover{text-decoration:underline}
+    .pos{display:inline-block;font-size:12px;background:#f2e7dc;padding:2px 8px;border-radius:99px;margin-right:8px}
+    .snippet{margin:7px 0;color:#65584e}.small{font-size:12px;color:#8a7b70}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:#f7efe6;border:1px solid var(--line);border-radius:999px;padding:6px 10px;font-size:13px}
+  </style>
+</head>
+<body>
+<main>
+  <p style="font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#986b43">The Yarn Nest</p>
+  <h1>Google SERP Research Console</h1>
+  <p>Search Google results through your private SerpApi connection. This page is not linked from the public site navigation.</p>
+  <section class="panel">
+    <h2>Secure access</h2>
+    <label for="accessToken">Dashboard access token</label>
+    <input id="accessToken" type="password" autocomplete="off" spellcheck="false" placeholder="Paste the Cloudflare dashboard access token">
+    <p class="note">This is the separate dashboard token, not your SerpApi API key. It is used only in this browser session and is not saved to local storage.</p>
+    <div class="grid">
+      <div><label for="query">Google search query</label><input id="query" maxlength="250" placeholder="e.g. crochet gnome napkin rings"></div>
+      <div><label for="country">Search country</label><select id="country"><option value="us">United States</option><option value="gb">United Kingdom</option><option value="ca">Canada</option><option value="au">Australia</option><option value="pk">Pakistan</option></select></div>
+    </div>
+    <button id="searchButton" type="button">Search Google Results</button>
+    <div id="status" role="status" aria-live="polite"></div>
+  </section>
+  <section class="panel" id="resultsPanel" hidden>
+    <h2>Organic search results</h2>
+    <div id="summary" class="small"></div>
+    <div id="results"></div>
+  </section>
+  <section class="panel" id="questionsPanel" hidden>
+    <h2>Related questions</h2><div id="questions" class="chips"></div>
+    <h2 style="margin-top:22px">Related searches</h2><div id="related" class="chips"></div>
+  </section>
+  <p class="small">The Yarn Nest Research Console · SerpApi results may vary by country and search time.</p>
+</main>
+<script>
+(() => {
+  const endpoint = "https://yarn-nest-search-console-api.jamalsb176.workers.dev/api/serp";
+  const tokenInput = document.getElementById("accessToken");
+  const queryInput = document.getElementById("query");
+  const countryInput = document.getElementById("country");
+  const button = document.getElementById("searchButton");
+  const status = document.getElementById("status");
+  const resultsPanel = document.getElementById("resultsPanel");
+  const questionsPanel = document.getElementById("questionsPanel");
+  const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  button.addEventListener("click", async () => {
+    const token = tokenInput.value.trim();
+    const query = queryInput.value.trim();
+    if (!token) { status.textContent = "Enter the dashboard access token first."; tokenInput.focus(); return; }
+    if (query.length < 2) { status.textContent = "Enter a search query of at least 2 characters."; queryInput.focus(); return; }
+    button.disabled = true;
+    status.textContent = "Searching Google through SerpApi…";
+    resultsPanel.hidden = true;
+    questionsPanel.hidden = true;
+    try {
+      const url = new URL(endpoint);
+      url.searchParams.set("q", query);
+      url.searchParams.set("gl", countryInput.value);
+      url.searchParams.set("hl", "en");
+      const response = await fetch(url, {headers: {"Authorization":"Bearer " + token}});
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || ("Request failed (" + response.status + ")"));
+      const rows = data.organicResults || [];
+      document.getElementById("summary").textContent = (data.searchInformation?.total_results ?? "Unknown") + " estimated results · " + rows.length + " organic listings returned · " + data.country.toUpperCase();
+      document.getElementById("results").innerHTML = rows.length ? rows.map(item =>
+        '<article class="result"><div><span class="pos">#' + esc(item.position) + '</span><a href="' + esc(item.link) + '" target="_blank" rel="noopener noreferrer">' + esc(item.title) + '</a></div><div class="small">' + esc(item.displayedLink || item.link) + '</div><p class="snippet">' + esc(item.snippet || "") + '</p></article>'
+      ).join("") : "<p>No organic results were returned for this query.</p>";
+      const qs = data.relatedQuestions || [];
+      const rs = data.relatedSearches || [];
+      document.getElementById("questions").innerHTML = qs.length ? qs.map(x => '<span class="chip">' + esc(x.question) + '</span>').join("") : '<span class="small">No related questions returned.</span>';
+      document.getElementById("related").innerHTML = rs.length ? rs.map(x => '<span class="chip">' + esc(x) + '</span>').join("") : '<span class="small">No related searches returned.</span>';
+      resultsPanel.hidden = false;
+      questionsPanel.hidden = false;
+      status.textContent = "Search complete.";
+    } catch (error) {
+      status.textContent = error.message || "Search failed. Please try again.";
+    } finally {
+      button.disabled = false;
+    }
+  });
+})();
+</script>
+</body>
+</html>
