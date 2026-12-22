@@ -94,7 +94,7 @@ For more background, see The Yarn Nest guide to [What Is Yarn Weight?](https://w
 
 ## 3. Gauge, Measurements, and Fit
 
-Gauge is the number of stitches and rows in a measured area. It matters because it helps you estimate the finished dimensions. The Craft Yarn Council recommends making a gauge swatch because matching the pattern gauge is important when size matters. For this project, use the following **target gauge** as a starting point:
+Gauge is the number of stitches and rows in a measured area. It matters because it helps you estimate the finished dimensions. The Craft Yarn Council recommends making a gauge swatch because matching the pattern gauge is important when size matters. For this project, a 5 mm hook is the sample starting point, but it is not a universal recommendation for every Category 4 yarn. The Craft Yarn Council lists 5.5–6.5 mm as a typical hook range for medium-weight yarn, while the published Moogly example uses a 5 mm hook. Your measured gauge, not the hook label alone, determines whether the fabric suits this design. Use the following **target gauge** as a starting point:
 
 - 13 single crochet stitches across 10 cm.
 - 14 rows of single crochet across 10 cm.
