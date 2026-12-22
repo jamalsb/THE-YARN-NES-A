@@ -92,7 +92,7 @@ Read the yarn label for fibre content, recommended hook size, and care informati
 
 For more background, see The Yarn Nest guide to [What Is Yarn Weight?](https://www.theyarnnest.shop/what-is-yarn-weight), the explanation of [Worsted Weight Yarn](https://www.theyarnnest.shop/what-is-worsted-weight-yarn), and our comparison of [Cotton vs Acrylic Yarn](https://www.theyarnnest.shop/cotton-vs-acrylic-yarn).
 
-[Image placement 2: Four yarn colours, a 5 mm crochet hook, yarn needle, scissors, and measuring tape arranged together. Alt text: Materials for making crochet gnome napkin rings.]
+
 
 ## 3. Gauge, Measurements, and Fit
 
