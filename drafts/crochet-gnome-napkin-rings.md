@@ -261,7 +261,7 @@ Do not sew the pieces down immediately. First arrange them on the front of the b
 1. Find the beard's wide Row 1 edge (9 sc) and place that edge at the top, with the tapered 3-stitch end pointing down.
 2. Centre the beard on the band. Keep its lower point clear of the table-facing edge of the band.
 3. Place the hat above the beard with its wide Row 5 lower edge (9 sc) aligned with the beard's wide Row 1 upper edge (9 sc). The two edges should meet or overlap only slightly. Match the ends and centre stitch before pinning.
-4. Position the nose centrally over the join between the hat and beard, just below the hat's lower edge. The nose should not hide the whole join.
+4. Position the nose centrally across the join, with its upper edge touching or slightly overlapping the hat and the rest resting on the upper beard. Keep it small enough that the hat and beard shapes remain visible.
 5. Use removable clips or pins to hold the pieces temporarily.
 6. Look at the gnome from the front and from a short distance away. Adjust the pieces until the face looks balanced.
 
