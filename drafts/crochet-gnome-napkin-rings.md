@@ -34,7 +34,7 @@ You can make a traditional winter gnome with a red hat and pale beard, a woodlan
 
 **A note about the pattern:** This is an original written design for a simple crocheted band and gnome face. It is not a reproduction of another designer's pattern. The sample measurements below are planning targets, not a claim that every yarn will produce identical dimensions. Make one complete sample and test it with the napkins you intend to use before making a set.
 
-[Image placement 1: Finished gnome napkin ring on a neatly folded cloth napkin, photographed from the front in bright natural light. Alt text: Crochet gnome napkin ring with a pointed red hat and soft beard.]
+![Crochet gnome napkin ring with a pointed red hat and soft beard on a folded linen napkin](/images/1-compressed.webp)
 
 ## 1. What You Will Make
 
@@ -46,6 +46,8 @@ The finished design has:
 - A compact beard panel attached to the front of the band.
 - A pointed triangular hat placed over the top of the beard.
 - A small rounded nose positioned between the hat and beard.
+
+![Close-up detail of the red hat, ivory beard, beige nose, and crochet stitches](/images/2-compressed.webp)
 
 The sample is intended to create a decorative front approximately 5 to 6 cm wide and around 5 to 6 cm high, depending on gauge and finishing. The band is approximately 2.5 to 3 cm wide. Its loop circumference must be adjusted to the folded napkin you actually use. There is no universal napkin-ring circumference: paper napkins, thick linen napkins, and differently folded cotton napkins take up different amounts of space.
 
@@ -180,7 +182,7 @@ Four rows create a sample band around 3 cm high. For a narrower band, work three
 
 The result should be a soft loop. Before adding the gnome, slide it over the folded napkin. It should move on and off without force and should not fall off when the napkin is lifted gently. If it is too tight or loose, adjust the band now. Do not try to solve a major sizing problem by stretching the finished crochet.
 
-[Image placement 3: Close-up of the flat band rectangle beside the same rectangle joined into a loop. Alt text: Crochet napkin ring band before and after joining the ends.]
+![Red crochet napkin ring band being made with yarn and a crochet hook](/images/3-compressed.webp)
 
 ## 6. Crochet the Beard Panel
 
@@ -210,7 +212,7 @@ This creates a tapered beard with a broad upper section and a narrower lower poi
 
 For a textured look, use a yarn with a gentle twist or work a few surface slip stitches vertically down the panel. Keep the surface details secure and low-profile. Long loose strands can catch on napkins and are harder to clean, so avoid adding unsecured fringe to a table accessory.
 
-[Image placement 4: Beard panel shown flat with the seven rows visible and a ruler for scale. Alt text: Small tapered crochet beard panel for a gnome napkin ring.]
+![Making the ivory-white crocheted beard for a handmade gnome napkin ring](/images/4-compressed.webp)
 
 ## 7. Crochet the Pointed Hat
 
@@ -236,7 +238,7 @@ The hat should have a narrow tip and a broad lower edge. If your yarn or tension
 
 For a simple brim, attach a contrasting yarn at one lower corner and work slip stitches evenly along the bottom edge. Do not pull the slip stitches tight, or the edge may curl. Fasten off and weave in the end. A plain hat is also attractive and is easier to keep flat.
 
-[Image placement 5: Triangular hat piece beside the beard panel, with the hat's lower edge visibly wider. Alt text: Crochet pointed gnome hat and tapered beard pieces.]
+![Crocheting a pointed crimson-red hat for a handmade gnome napkin ring](/images/5-compressed.webp)
 
 ## 8. Make the Nose
 
@@ -278,6 +280,9 @@ Place the nose at the centre of the face. Use small stitches around its base. Ch
 
 Turn the ring over and inspect the back. Weave in all loose ends. Check that no long strands or bulky knots are left where they could catch on the napkin. Slide the ring over the folded napkin again to make sure the decoration does not interfere with the opening.
 
+
+![Attaching the small beige crocheted nose to the gnome's ivory beard](/images/6-compressed.webp)
+
 ## 10. Fit Adjustments for Different Napkins
 
 The band is the only part that must match the napkin circumference. The gnome face can stay the same size for most small adjustments.
@@ -307,6 +312,8 @@ Write down these details for your sample:
 
 This record will make it easier to repeat the design consistently. It is also more reliable than trying to remember how many stitches you used after completing several pieces.
 
+![Finished crochet gnome napkin ring fitted around a folded linen napkin](/images/7-compressed.webp)
+
 ## 11. Colour Ideas and Seasonal Variations
 
 The same pattern can look quite different when you change the colours. Choose combinations that provide clear contrast between the hat and beard.
@@ -335,7 +342,7 @@ You can make each hat a different colour while keeping the beard and band consis
 
 Taupe, cream, grey, and muted green can work with different tablecloths and napkin colours. Neutral shades are especially useful if you do not want to store separate decorations for every season.
 
-[Image placement 6: A small group of finished gnomes with different hat colours arranged together. Alt text: Crochet gnome napkin rings in winter, woodland, pastel, and neutral colour combinations.]
+
 
 ## 12. How to Make a Coordinated Set
 
@@ -403,7 +410,7 @@ If washing is permitted, handle the item gently so the band does not stretch and
 
 These are decorative table accessories, not toys. Keep them away from young children and pets if they include small parts, loose fibres, or detachable embellishments. Before each use, check that the nose and other pieces remain firmly attached.
 
-[Image placement 7: Finished napkin ring being gently checked on a folded napkin, with the back seam also visible. Alt text: Finished crochet gnome napkin ring checked for fit and secure stitching.]
+
 
 ## 15. Crocheted Band or Wooden Ring?
 
@@ -527,7 +534,7 @@ The following sources were consulted for crochet terminology, yarn selection, ga
 ## Editorial and Production Notes — Do Not Publish This Section
 
 - Article remains a draft. Do not publish until final editorial approval.
-- Target image plan: create and add 7 original, high-contrast, relevant images at the marked positions. Confirm image rights, compression, mobile layout, and descriptive alt text.
+- Images: seven numbered compressed WebP files have been added to the article with descriptive alt text and placed beside the matching tutorial sections. Still verify the rendered images, mobile layout, and final image order before publication.
 - Pattern status: written with explicit stitch counts and sample gauge calculations, but it has not been physically crocheted and wear-tested. Make a physical sample, record actual yarn consumption and finished measurements, and revise any instruction that does not work as written before publication.
 - Validate every internal and external URL, including redirects and mobile loading.
 - Confirm the live page title, meta description, canonical URL, headings, structured data if used, and blog-card excerpt after publication.
