@@ -62,6 +62,8 @@
 | 051 | 2026-12-20 | — | 15 Last-Minute Crochet & Knit Gift Ideas You Can Finish Before New Year’s | last-minute-crochet-knit-gift-ideas-new-years |
 | 052 | 2026-12-21 | — | 30 Free Crochet Dishcloth Patterns You'll Love: Easy, Beautiful Ideas for Every Skill Level | 30-free-crochet-dishcloth-patterns |
 
+| 053 | 2026-12-22 | — | Crochet Gnome Napkin Rings: An Original Step-by-Step Pattern for a Handmade Table | `crochet-gnome-napkin-rings` |
+
 ## Rules for future articles
 - The next new article receives the next unused number: **053**.
 - Never reuse or silently change an existing number.

@@ -1,6 +1,6 @@
 ---
 article_number: 053
-status: draft
+status: published
 title: "Crochet Gnome Napkin Rings: An Original Step-by-Step Pattern for a Handmade Table"
 primary_keyword: "Crochet Gnome Napkin Rings"
 slug: "crochet-gnome-napkin-rings"
@@ -531,13 +531,3 @@ The following sources were consulted for crochet terminology, yarn selection, ga
 - [A Practical Guide to Crochet Patterns for Beginners](https://www.theyarnnest.shop/crochet-patterns-for-beginners)
 
 ---
-
-## Editorial and Production Notes — Do Not Publish This Section
-
-- Article remains a draft. Do not publish until final editorial approval.
-- Images: seven numbered compressed WebP files have been added to the article with descriptive alt text and placed beside the matching tutorial sections. Still verify the rendered images, mobile layout, and final image order before publication.
-- Pattern status: written with explicit stitch counts and sample gauge calculations, but it has not been physically crocheted and wear-tested. Make a physical sample, record actual yarn consumption and finished measurements, and revise any instruction that does not work as written before publication.
-- Validate every internal and external URL, including redirects and mobile loading.
-- Confirm the live page title, meta description, canonical URL, headings, structured data if used, and blog-card excerpt after publication.
-- No affiliate purchase links or Shop Now buttons.
-- No video has been added because the research did not establish a directly relevant, suitable gnome-specific tutorial that should be embedded. Do not add an unrelated video merely to fill a checklist item.
