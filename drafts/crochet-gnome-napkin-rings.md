@@ -49,7 +49,7 @@ The finished design has:
 
 ![Close-up detail of the red hat, ivory beard, beige nose, and crochet stitches](/images/2-compressed.webp)
 
-The sample is intended to create a decorative front approximately 5 to 6 cm wide and around 5 to 6 cm high, depending on gauge and finishing. The band is approximately 2.5 to 3 cm wide. Its loop circumference must be adjusted to the folded napkin you actually use. There is no universal napkin-ring circumference: paper napkins, thick linen napkins, and differently folded cotton napkins take up different amounts of space.
+The sample face is expected to be about 6.5 to 7 cm wide and roughly 7 to 8 cm high, using the target gauge below. These are estimates from the stitch and row counts, not verified finished measurements. The beard panel is about 6.9 cm wide across its 9-stitch first row and about 5 cm tall across seven rows; the hat is about 6.9 cm wide across its 9-stitch lower edge and about 3.6 cm tall across five rows. The hat overlaps the upper part of the beard, so the combined height is less than the sum of both pieces. Actual dimensions vary with yarn, hook, tension, and sewing. The band is approximately 2.5 to 3 cm wide. Its loop circumference must be adjusted to the folded napkin you actually use. There is no universal napkin-ring circumference: paper napkins, thick linen napkins, and differently folded cotton napkins take up different amounts of space.
 
 ### Why a separate band and face?
 
@@ -186,7 +186,7 @@ The result should be a soft loop. Before adding the gnome, slide it over the fol
 
 ## 6. Crochet the Beard Panel
 
-The beard is a small triangular panel. Its wider lower edge gives the gnome its familiar silhouette. Work it in cream, white, grey, or another colour that contrasts with the hat.
+The beard is a small tapered panel. Its wider 9-stitch foundation edge forms the upper edge of the beard, and the decreases shape the lower edge into a point. When you position it on the band, keep the wide foundation edge at the top and the 3-stitch final row at the bottom. Work it in cream, white, grey, or another colour that contrasts with the hat.
 
 **Foundation:** Ch 10.
 
@@ -206,7 +206,7 @@ The beard is a small triangular panel. Its wider lower edge gives the gnome its 
 
 FO, leaving a sewing tail.
 
-This creates a tapered beard with a broad upper section and a narrower lower point. If you prefer a rounded beard, work Rows 1–6 without decreases, then round the lower corners slightly when sewing it onto the band. Keep the beard compact enough that it does not hang far below the band or catch on the table.
+This creates a tapered beard: Row 1 is the wide upper edge (9 sc), and Row 7 is the narrow lower point (3 sc). Keep this orientation when assembling the face. At the target gauge, the panel is approximately 6.9 cm wide and 5 cm tall, although your swatch may produce different dimensions. If you prefer a rounded beard, work Rows 1–6 without decreases, then round the lower corners slightly when sewing it onto the band. Keep the beard compact enough that it does not hang far below the band or catch on the table.
 
 ### Optional beard texture
 
@@ -258,11 +258,12 @@ The nose should be small compared with the hat and beard. A very large nose can 
 
 Do not sew the pieces down immediately. First arrange them on the front of the band and check their proportions.
 
-1. Place the beard in the centre of the band. Its top edge should sit near the upper edge of the band, leaving enough room for the hat.
-2. Place the hat over the upper edge of the beard. Its lower edge can overlap the beard slightly.
-3. Position the nose near the centre, just below the hat brim.
-4. Use removable clips or pins to hold the pieces temporarily.
-5. Look at the gnome from the front and from a short distance away. Adjust the pieces until the face looks balanced.
+1. Find the beard's wide Row 1 edge (9 sc) and place that edge at the top, with the tapered 3-stitch end pointing down.
+2. Centre the beard on the band. Keep its lower point clear of the table-facing edge of the band.
+3. Place the hat above the beard with its wide Row 5 lower edge (9 sc) aligned with the beard's wide Row 1 upper edge (9 sc). The two edges should meet or overlap only slightly. Match the ends and centre stitch before pinning.
+4. Position the nose centrally over the join between the hat and beard, just below the hat's lower edge. The nose should not hide the whole join.
+5. Use removable clips or pins to hold the pieces temporarily.
+6. Look at the gnome from the front and from a short distance away. Adjust the pieces until the face looks balanced.
 
 ### Sew on the beard
 
@@ -270,7 +271,7 @@ Use the beard's yarn tail and a yarn needle. Sew around the upper and side edges
 
 ### Sew on the hat
 
-Place the hat over the upper edge of the beard. Sew along its lower edge and down the sides where they touch the beard or band. The tip can remain flexible, but it should not curl excessively. If the tip flips forward, add a small securing stitch at the back.
+Place the hat with its 9-stitch Row 5 edge against the beard's 9-stitch Row 1 edge. Match the centre stitch first, then align the two ends. Sew the lower hat edge to the beard with small, even stitches, catching the band as well where the pieces sit against it. A slight overlap is fine, but avoid bunching either panel. The tip can remain flexible, but it should not curl excessively. If the tip flips forward, add a small securing stitch at the back.
 
 ### Sew on the nose
 
