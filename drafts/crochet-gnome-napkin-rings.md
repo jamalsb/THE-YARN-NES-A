@@ -6,14 +6,14 @@ primary_keyword: "Crochet Gnome Napkin Rings"
 slug: "crochet-gnome-napkin-rings"
 category: "Crochet Patterns & Home Décor"
 seo_title: "Crochet Gnome Napkin Rings: Free Step-by-Step Crochet Pattern"
-meta_description: "Make crochet gnome napkin rings with this original step-by-step pattern, exact stitch counts, sizing guidance, yarn advice, finishing tips, and creative variations."
+meta_description: "Ready to add a little handmade charm to your table? Follow this crochet gnome napkin ring pattern with clear steps, stitch counts, and assembly guidance."
 ---
 
 # Crochet Gnome Napkin Rings: An Original Step-by-Step Pattern for a Handmade Table
 
 **Primary keyword:** Crochet Gnome Napkin Rings  
 **SEO title:** Crochet Gnome Napkin Rings: Free Step-by-Step Crochet Pattern  
-**Meta description:** Make crochet gnome napkin rings with this original step-by-step pattern, exact stitch counts, sizing guidance, yarn advice, finishing tips, and creative variations.  
+**Meta description:** Ready to add a little handmade charm to your table? Follow this crochet gnome napkin ring pattern with clear steps, stitch counts, and assembly guidance.  
 **Suggested URL:** `/crochet-gnome-napkin-rings`  
 **Category:** Crochet Patterns & Home Décor  
 **Skill level:** Confident beginner  
