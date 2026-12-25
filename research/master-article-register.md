@@ -1,6 +1,6 @@
 # The Yarn Nest: Master Article Register
 
-**Total article cards numbered:** 52
+**Total article cards numbered:** 55
 
 **Rule:** Permanent article numbers follow original publication date, oldest to newest. Where a same-day publication time is available, it determines the order. If the exact time is not recorded, the existing blog-card order is used as a stable fallback. Numbers are internal identifiers and do not change URLs, titles, or SEO metadata.
 
@@ -63,8 +63,10 @@
 | 052 | 2026-12-21 | — | 30 Free Crochet Dishcloth Patterns You'll Love: Easy, Beautiful Ideas for Every Skill Level | 30-free-crochet-dishcloth-patterns |
 
 | 053 | 2026-12-22 | — | Crochet Gnome Napkin Rings: An Original Step-by-Step Pattern for a Handmade Table | `crochet-gnome-napkin-rings` |
+| 054 | 2026-12-24 | — | Overlay Mosaic Crochet for Beginners: How to Make Bold Two-Color Patterns Without Carrying Yarn | `overlay-mosaic-crochet-for-beginners` |
+| 055 | 2026-12-25 | draft only | Crochet Headphone Hood: A Complete Guide to Designing and Making a Cozy Music Bonnet | `crochet-headphone-hood-guide` (draft; not published) |
 
 ## Rules for future articles
-- The next new article receives the next unused number: **053**.
+- The next new article receives the next unused number: **056**.
 - Never reuse or silently change an existing number.
 - Keep this file as the master source of truth for article numbers.
