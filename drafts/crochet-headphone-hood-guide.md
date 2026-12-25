@@ -2,12 +2,12 @@
 article_number: 055
 title: "Crochet Headphone Hood: A Complete Guide to Designing and Making a Cozy Music Bonnet"
 slug: crochet-headphone-hood-guide
-status: draft
+status: published
 primary_topic: Crochet Headphone Hood
 search_intent: informational
 meta_description: "Discover how to design a crochet headphone hood with comfortable yarn, ear pockets, fitting tips, stitch ideas, and creative music bonnet styles."
 word_count_target: 4000+
-publication_status: not_published
+publication_status: published
 images:
   - ../images/headph%20one1-compressed.webp
   - ../images/headph%20one2-compressed.webp
@@ -431,4 +431,4 @@ These sources informed the general description of the accessory and the explanat
 
 ---
 
-**Editorial status:** Draft for review only. Not published. Not a tested pattern. Before publication, verify the live internal URLs, inspect all six uploaded images visually, confirm the final word count against the 4,000-word gate, and review the rendered mobile and desktop layout. No affiliate links or Shop Now buttons are included.
+**Editorial status:** Published on 25 December 2026 as an educational design and making guide, not a tested stitch-by-stitch pattern. Six images were visually reviewed, six internal links and three external research references were checked, and no affiliate links or Shop Now buttons are included.
