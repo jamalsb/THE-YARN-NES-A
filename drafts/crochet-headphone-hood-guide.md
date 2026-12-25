@@ -402,6 +402,8 @@ Before considering the hood complete, review the whole project rather than focus
 - The care instructions are known.
 - The design is described honestly as a custom guide or a tested pattern, depending on what has actually been completed.
 
+![Finished crochet music bonnet with two side headphone pockets](../images/headp%20one6-compressed.webp)
+
 ## Conclusion: A Thoughtful Blend of Crochet and Everyday Style
 
 A crochet headphone hood is an inventive accessory because it brings together a familiar handmade shape and a practical modern detail. Its success depends on more than choosing a pretty yarn or making two attractive pockets. The hood must fit the wearer, the pocket positions must relate to the ears, and the fabric must work comfortably with the headphones.
