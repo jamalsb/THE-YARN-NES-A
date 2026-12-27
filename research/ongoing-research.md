@@ -222,3 +222,66 @@ This research identifies 10 distinct, high-potential keyword opportunities for T
 - Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm current ranking difficulty and content gaps.
 - Status: candidate_unverified; US volume and organic KD not measured.
 
+
+## Research run: 2026-12-27
+
+Provider: Backup writer (unverified topic suggestions; no live search grounding)
+
+This research identifies 10 distinct, high-value keyword opportunities for The Yarn Nest, focusing on specific reader pain points, material properties, and project-specific needs that are not covered in the existing list. The ideas prioritize practical utility and commercial intent where applicable, ensuring content that addresses genuine gaps in beginner-to-intermediate crochet knowledge. As this is a backup mode without live search, all metrics are unverified editorial suggestions requiring manual SERP review.
+
+### how to block crochet blankets without steam
+- Category: tools
+- Search intent: informational
+- Article angle: A step-by-step guide on wet blocking vs. steam blocking, including safety tips for different yarn fibers and how to pin a blanket evenly.
+- Why useful: Many beginners struggle with blocking delicate items like cotton or wool blankets without damaging them with heat.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm competition and specific reader questions.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### crochet basket stiffener alternatives
+- Category: tools
+- Search intent: informational
+- Article angle: A review of alternatives like starch, glue mixtures, or fabric stiffeners, comparing durability and ease of use for different basket projects.
+- Why useful: While Mod Podge is common, readers often want eco-friendly or non-toxic alternatives for baskets used in homes with kids or pets.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm alternative products and user preferences.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### how to choose yarn for a durable tote bag
+- Category: yarn
+- Search intent: commercial
+- Article angle: A guide on selecting heavy cotton, linen blends, or synthetic blends for tote bags, including hook size recommendations and stitch patterns that prevent stretching.
+- Why useful: Readers want bags that hold weight without stretching out, but generic 'best yarn' articles don't address durability specifically.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm specific yarn types and durability claims.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### crochet hook sizes for different yarn weights
+- Category: tools
+- Search intent: informational
+- Article angle: A quick-reference chart and guide explaining how to match hook sizes to yarn labels, including tips for adjusting hook size for tighter or looser fabric.
+- Why useful: Beginners often buy yarn without knowing the correct hook size, leading to poor results.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm standard hook size recommendations.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### best cotton yarn for dishcloths that doesn't snag
+- Category: yarn
+- Search intent: commercial
+- Article angle: A comparison of smooth cotton yarns vs. textured ones, explaining which types hold up best to washing and scrubbing, with product links.
+- Why useful: Readers want durable dishcloths but are frustrated by yarns that pill or snag on sponges.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm specific yarn performance and reader complaints.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### how to read a crochet pattern chart for beginners
+- Category: patterns
+- Search intent: informational
+- Article angle: A beginner-friendly guide to common chart symbols, how to read rows and rounds, and a practice chart for users to try.
+- Why useful: Many beginners can read written patterns but struggle with visual charts, limiting their project range.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm common chart symbols and learning hurdles.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
+### how to store crochet yarn to prevent tangling
+- Category: crafts
+- Search intent: informational
+- Article angle: A guide to various storage methods (ball winders, yarn bowls, bins) and tips for keeping yarn clean and tangle-free, including DIY solutions.
+- Why useful: Yarn tangling is a universal pain point that affects project enjoyment and yarn longevity.
+- Evidence note: Unverified editorial suggestion; needs manual SERP review to confirm popular storage solutions and reader tips.
+- Status: candidate_unverified; US volume and organic KD not measured.
+
