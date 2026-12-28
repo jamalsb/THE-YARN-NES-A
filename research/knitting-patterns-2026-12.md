@@ -749,3 +749,31 @@ The images are referenced using repository-relative paths in this Markdown resea
 - External source pages: **opened and checked**.
 - HTML head, canonical URL, Open Graph/Twitter metadata, structured data, final images, responsive visual review, and live-page QA: **not yet done**.
 - No merge, publish, or deployment has been performed. Explicit user approval is still required before any live change.
+
+
+## Final staging preparation and QA update (2026-12-28)
+
+This section supersedes earlier checklist entries that described image placement and HTML metadata as pending.
+
+### Completed in the research branch
+
+- The six approved JPG images were visually inspected and placed once each in the article at matching sections. Their original JPG format was preserved.
+- The six JPG files were copied from the main branch into this research branch so the staging page can resolve every image locally. The image file names and blob hashes were preserved.
+- The article body was cleaned of the internal progress checklist and workflow-only notes. Current article body count: **10,713 words**, excluding the research and QA notes.
+- A separate HTML page, `knitting-patterns.html`, was created in the research branch.
+- The question-led meta description (150 characters) is present in the HTML `<head>`. The canonical, Open Graph, Twitter, and BlogPosting description fields use the same approved draft description.
+- The HTML page has one H1, 18 H2 headings, two tables, and six images with descriptive alt text. The first image is eager-loaded; the remaining images are lazy-loaded.
+- Mobile article text is set to 22px with 1.5 line-height; desktop body text is 20px with 1.65 line-height.
+- Five contextual internal Yarn Nest links and five Craft Yarn Council resource links are present. All ten destinations were opened and checked on 2026-12-28.
+- No affiliate product URLs, Shop Now buttons, AdSense script, or Yarn Nest chatbot scripts were added to the new HTML page.
+
+### Still requires approval or a separate staging step
+
+- The page has **not** been deployed to a staging preview. Deployment was held because the standing project instruction requires explicit approval before deploying.
+- The page has not been added to the public blog index or production sitemap. Those changes should happen only after the staging review and publication approval.
+- Browser-based visual QA, including actual image loading, mobile navigation, and responsive table scrolling, remains pending until a staging preview is available.
+- No merge to `main`, production deployment, or publication has occurred.
+
+### Current state
+
+The article content, six image placements, HTML page, and SEO metadata are prepared in `research/knitting-patterns-2026-12`. The remaining gate is staging deployment and visual verification, followed by the user's explicit approval before any live publication.
