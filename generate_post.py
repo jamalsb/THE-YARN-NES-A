@@ -670,7 +670,6 @@ Return only the finished article HTML and the required SEO_DESCRIPTION comment.
     gtag('config', 'G-ZT8H6KLQH6');
   </script>
 <link rel="stylesheet" href="css/chat.css">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5619905086772247" crossorigin="anonymous"></script>
 </head>
 <body>
 {SITE_HEADER}<main class="article-wrap"><a href="blog">← Back to Blog</a>
