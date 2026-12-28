@@ -701,3 +701,49 @@ It contains the primary phrase **knitting patterns**, accurately describes the a
 - External sources: **identified and listed**; verify every cited statement and source link in final proofread.
 - HTML <head>, canonical URL, social metadata, schema, article images, final accessibility/mobile layout, and final link check: **not yet implemented or tested**.
 - Do not publish, merge, or deploy without the user's explicit approval.
+
+
+## Final proofread and technical-source check (2026-12-28)
+
+### Article structure and count
+
+- Recounted the article body independently from the research notes, progress checklist, and workflow notes: **10,494 words** in the current Markdown draft (including headings, tables, FAQs, and resource list). This remains comfortably above the 4,000-word minimum.
+- Confirmed one article H1, all 15 numbered project headings, the guide sections, a checklist, conclusion, eight FAQs, and a resources section.
+- No draft placeholders such as TODO, INSERT, or PLACEHOLDER were found.
+- The two mentions of “affiliate links” and “Shop Now” are editorial instructions in the research/audit notes only. No affiliate URLs or Shop Now calls-to-action were found in the article body.
+- The article is still a Markdown draft. HTML metadata and responsive rendering cannot be verified from this research file.
+
+### Internal URL checks
+
+All five inserted internal destinations were opened and confirmed to resolve to relevant live Yarn Nest pages:
+
+1. https://www.theyarnnest.shop/best-yarn-for-beginners
+2. https://www.theyarnnest.shop/what-is-dk-weight-yarn
+3. https://www.theyarnnest.shop/what-is-worsted-weight-yarn
+4. https://www.theyarnnest.shop/yarn-calculator
+5. https://www.theyarnnest.shop/free-shawl-knitting-patterns
+
+The shawl link is a related alternative, not a repeated shawl roundup inside this article. Keep the article at five internal links unless another genuinely useful destination is found.
+
+### External technical source checks
+
+- The current Craft Yarn Council Standard Yarn Weight System page explicitly displays all nine categories, 0 through 8, including Giant. It also says the listed gauge and needle ranges are guidelines and tells readers to follow the gauge in the individual pattern. This supports the new article's yarn-weight section.
+- The Craft Yarn Council's How to Read a Knitting Pattern page supports the explanations of common abbreviations, flat knitting versus knitting in rounds, and pattern repeats.
+- The Craft Yarn Council's Knitting Abbreviations Master List confirms the common US terminology and notes that individual designers may define additional special abbreviations.
+- The new article does not reproduce the Council's downloadable charts or graphics. If any Council graphic is added in a later design stage, review its stated permission and attribution requirements first.
+
+### Accuracy and editorial points for final HTML stage
+
+- Keep the explanation that category names are broad guides and that yarn labels, pattern gauge, and swatching matter more than relying on a yarn name alone.
+- Keep skill-level wording conditional: project type alone does not make a pattern beginner-friendly.
+- Keep the Fair Isle section phrased as “Fair Isle-style” when discussing a general stranded-colorwork beanie, so the article does not imply that every stranded motif is traditional Fair Isle.
+- The two existing Yarn Nest pages that show an older 0–7 chart (What Is Yarn Weight? and Yarn Weight Converter) remain separate maintenance items. They were not edited and are not linked from this draft.
+- The selected meta description was checked at **150 characters**. It is a draft value only until inserted into the final page's HTML head and checked against social metadata.
+
+### Status after this stage
+
+- Editorial structure and technical-source review: **checked**.
+- Five internal links: **opened and confirmed**.
+- External source pages: **opened and checked**.
+- HTML head, canonical URL, Open Graph/Twitter metadata, structured data, final images, responsive visual review, and live-page QA: **not yet done**.
+- No merge, publish, or deployment has been performed. Explicit user approval is still required before any live change.
