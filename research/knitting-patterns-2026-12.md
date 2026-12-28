@@ -108,6 +108,8 @@ This guide brings together 15 project ideas across a range of experience levels.
 
 You do not need to choose the most complicated design to make something worthwhile. A well-written pattern that matches your experience is often a better choice than an ambitious project that leaves important steps unclear. Use the ideas below as a starting point, then check the full pattern details before buying yarn or beginning your first row.
 
+![A collection of knitted scarves, hats, a cowl, a baby cardigan, yarn balls, and wooden knitting needles](../images/1798433234566.jpg)
+
 ## What Are Knitting Patterns?
 
 A knitting pattern is a set of written instructions, charts, or a combination of both that explains how to make a knitted item. It tells you which stitches to work, how many stitches to cast on, how to arrange rows or rounds, where to increase or decrease, and how to shape and finish the piece. Depending on the design, it may also include diagrams, size measurements, stitch charts, photographs, and links to video demonstrations.
@@ -121,29 +123,6 @@ Knitting patterns can be written for flat knitting or for knitting in the round.
 You will also encounter abbreviations. In common US terminology, **K** means knit, **P** means purl, **CO** means cast on, and **BO** means bind off. These shorten instructions and make repeated steps easier to read. A pattern should include a key for less familiar terms or explain special stitches before they appear. If an abbreviation is not defined, check the designer's notes or a reliable knitting glossary instead of guessing.
 
 Finally, remember that yarn-weight names and needle suggestions are guides, not substitutes for the pattern's specifications. The Craft Yarn Council's standard chart groups yarn into categories from 0 (Lace) through 8 (Giant), but the Council notes that its gauge and needle ranges are guidelines. The gauge stated in the individual pattern is the one you should use when checking your swatch and choosing tools.
-
-## Progress checklist
-
-- [x] Working title and US audience defined
-- [x] Primary keyword and supporting phrases selected
-- [x] 15 project ideas drafted
-- [x] Question-style meta description options prepared
-- [x] Authoritative technical references identified
-- [x] Opening draft written
-- [ ] Confirm exact live URLs for 5–7 internal links
-- [ ] Re-check competitor pages and existing Yarn Nest overlap
-- [ ] Research each of the 15 project entries individually
-- [ ] Draft remaining sections to at least 4,000 useful words
-- [ ] Verify all technical statements and citations
-- [ ] Finalize and approve question-style meta description
-- [ ] Add metadata to HTML head and matching social/schema fields
-- [ ] Proofread, check links and responsive layout
-- [ ] Obtain user's explicit publication approval
-
-## Workflow and safety rails
-
-This branch is research/draft only. Do not merge to main, deploy to Cloudflare, or publish the article until the user explicitly approves. Keep this file updated as research and drafting progress. Never rely on chat memory alone as the project record.
-
 
 ## Article draft: 15 knitting project ideas
 
@@ -207,6 +186,8 @@ A cowl is a neck warmer shaped as a loop. Depending on the pattern, it may be wo
 
 **Best for:** Knitters ready to move beyond flat rectangles and learn a simple wearable accessory. Choose a flat pattern if you prefer familiar row-by-row instructions, or a circular pattern if you want to practise working in the round.
 
+![A knitted scarf, dishcloth, and ribbed headband arranged with yarn and knitting needles](../images/1798433239359.jpg)
+
 ### 5. Textured Cushion Cover
 
 A knitted cushion cover introduces the idea of making fabric to fit a specific object. Many simple versions are made from one or two panels and then seamed around a cushion insert. Textured stitch patterns can add visual interest without requiring garment shaping, making this a useful project for practising repeated combinations of knit and purl stitches.
@@ -254,6 +235,8 @@ A ribbed beanie is a practical hat project that can teach knitting in the round 
 **Common difficulty:** A hat can turn out too large, too small, too short, or too tall if gauge and measurements are not checked. Ribbing stretches, so compare the pattern's stated finished measurements and fit guidance. When the crown decreases begin, follow the round instructions carefully and use markers to identify repeat sections.
 
 **Best for:** Knitters who know knit and purl stitches and are ready to work in the round. A simple ribbed beanie is also a useful project for learning how a flat piece of fabric differs from a shaped, wearable item.
+
+![A knitted beanie, textured scarf, cowl, and fingerless mitts in neutral and green yarn](../images/1798433246171.jpg)
 
 ### 8. Simple Baby Cardigan
 
@@ -375,6 +358,8 @@ A knitted vest with colorwork combines garment construction with a patterned fab
 
 
 
+![Knitted cable pullover, textured vest, and cardigans displayed on hangers](../images/1798433254382.jpg)
+
 ## How to Read a Knitting Pattern
 
 A knitting pattern is easiest to follow when you understand its structure before casting on. Resist the temptation to begin with the first instruction immediately. Read the introduction, materials list, gauge information, size notes, abbreviations, and construction overview first. This quick review helps you identify unfamiliar techniques and gather the right tools before your work is on the needles.
@@ -430,6 +415,8 @@ A **yarn over (yo)** places the yarn over the needle to create an additional sti
 A **repeat** tells you to work a defined group of instructions again. The pattern should specify how many times to repeat it or whether to continue until a measurement is reached. Markers can help separate repeated sections, but only place them where they do not interfere with the instructions.
 
 The Craft Yarn Council maintains a knitting abbreviations reference that is useful when learning standard terms. Keep the pattern's own abbreviation key beside you, and write out an unfamiliar instruction in plain language if that helps you follow it. This is a learning aid, not a reason to alter the designer's stitch sequence.
+
+![Knitted stitch swatches showing garter, ribbing, cables, lace, and colorwork patterns](../images/1798433260772.jpg)
 
 ## How to Choose the Right Yarn for a Knitting Pattern
 
@@ -503,6 +490,8 @@ A small difference can become significant across a large piece. If your stitches
 Do not measure only the cast-on edge or the outermost rows. Edges can curl or distort, and a small sample may not show the fabric's behaviour accurately. For garments, record both stitch gauge and row gauge. Some patterns allow length to be adjusted by measurement, but stitch gauge is usually critical for width and circumference.
 
 A swatch is also a chance to assess the fabric. Ask whether it feels too stiff, too loose, too transparent, or too heavy for the intended item. Check how the texture looks and whether the yarn is comfortable. Meeting the stitch count is important, but the fabric must also suit the project's purpose.
+
+![Yarn skeins, knitting needles, a measuring tape, and a knitted gauge swatch on a wooden table](../images/1798433266138.jpg)
 
 ## Estimating How Much Yarn You Need
 
@@ -739,6 +728,19 @@ The shawl link is a related alternative, not a repeated shawl roundup inside thi
 - Keep the Fair Isle section phrased as “Fair Isle-style” when discussing a general stranded-colorwork beanie, so the article does not imply that every stranded motif is traditional Fair Isle.
 - The two existing Yarn Nest pages that show an older 0–7 chart (What Is Yarn Weight? and Yarn Weight Converter) remain separate maintenance items. They were not edited and are not linked from this draft.
 - The selected meta description was checked at **150 characters**. It is a draft value only until inserted into the final page's HTML head and checked against social metadata.
+
+### Six uploaded JPG images reviewed and placed in the draft (2026-12-28)
+
+All six new JPG files in the repository images folder were visually inspected. They are retained as JPG files without conversion. Each is used once, with descriptive alt text, at a matching point in the article:
+
+1. `1798433234566.jpg` — introductory overview of knitted project types, placed after the introduction.
+2. `1798433239359.jpg` — scarf, dishcloth, and headband examples, placed after the first four beginner projects.
+3. `1798433246171.jpg` — beanie, scarf, cowl, and fingerless mitts, placed after the ribbed beanie section.
+4. `1798433254382.jpg` — knitted garments and vest examples, placed before the pattern-reading guide.
+5. `1798433260772.jpg` — stitch swatches showing texture and colorwork, placed before the yarn-selection guide.
+6. `1798433266138.jpg` — yarn, needles, measuring tape, and a swatch, placed before the yarn-estimation section.
+
+The images are referenced using repository-relative paths in this Markdown research file. The final HTML page must use root-relative `/images/...` paths and be checked after staging.
 
 ### Status after this stage
 
