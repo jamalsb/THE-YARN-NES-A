@@ -28,7 +28,7 @@
 
 ## Meta description options (all question-led)
 
-1. **Recommended:** Looking for knitting patterns you'll love? Explore 15 beautiful projects for every skill level, with practical tips on yarn, needles, gauge, and choosing the right design.
+1. **Recommended:** Looking for knitting patterns for your next project? Explore 15 ideas for every skill level, plus practical guidance on yarn, needles, gauge, and fit. (150 characters; question-led and includes the primary keyword.)
 2. Which knitting patterns are right for your next project? Discover 15 ideas for every skill level, plus clear advice on yarn weight, needle sizes, gauge, and fit.
 3. Ready to cast on something beautiful? Find 15 knitting patterns for every skill level, with expert guidance on yarn choices, needles, gauge, and project planning.
 4. Not sure which knitting pattern to try next? Explore 15 inspiring projects, learn how to match yarn and needles, and understand gauge before you begin.
@@ -433,7 +433,7 @@ The Craft Yarn Council maintains a knitting abbreviations reference that is usef
 
 ## How to Choose the Right Yarn for a Knitting Pattern
 
-Choosing yarn is about more than colour. The yarn affects the finished item's size, texture, warmth, drape, durability, care requirements, and stitch definition. A yarn that looks beautiful in a skein may not produce the fabric a particular pattern needs. Start with the pattern's yarn requirements, then compare possible alternatives carefully.
+Choosing yarn is about more than colour. The yarn affects the finished item's size, texture, warmth, drape, durability, care requirements, and stitch definition. If you are choosing materials for an early project, our [Best Yarn for Beginners](https://www.theyarnnest.shop/best-yarn-for-beginners) guide explains what to check on the label and how to assess stitch definition. A yarn that looks beautiful in a skein may not produce the fabric a particular pattern needs. Start with the pattern's yarn requirements, then compare possible alternatives carefully.
 
 **Match the yarn weight first.** The pattern's stated weight is an important starting point because it influences stitch size and fabric thickness. A much thicker yarn can make the item larger and heavier; a much thinner yarn can make it smaller or more open. Even yarns within the same broad category can vary, so the gauge swatch is the practical test.
 
@@ -465,7 +465,7 @@ A quick overview of the current categories is:
 | 7 | Jumbo | Extra-thick yarn |
 | 8 | Giant | Extremely thick yarn |
 
-These are broad categories, not a substitute for checking the actual yarn and pattern. Regional naming can vary, and a label's suggested needle size is not a guarantee of the correct gauge for your project. Follow the pattern's stated gauge and use the swatch to test the fabric.
+These are broad categories, not a substitute for checking the actual yarn and pattern. For more detail on Category 3 yarn, see our [DK weight yarn guide](https://www.theyarnnest.shop/what-is-dk-weight-yarn), and for Category 4, see [What Is Worsted Weight Yarn?](https://www.theyarnnest.shop/what-is-worsted-weight-yarn). Regional naming can vary, and a label's suggested needle size is not a guarantee of the correct gauge for your project. Follow the pattern's stated gauge and use the swatch to test the fabric.
 
 Fiber describes what the yarn is made from. Natural fibers include wool, cotton, linen, alpaca, and other animal or plant fibers. Manufactured fibers include acrylic, nylon, polyester, and other synthetics. Blended yarns combine fibers to balance characteristics such as softness, strength, elasticity, warmth, and ease of care.
 
@@ -512,7 +512,7 @@ If the pattern lists total yardage, compare that number with the yardage printed
 
 For garments, check whether the quantity changes by size. Larger sizes often require more yarn, and a longer body or sleeves can increase the amount further. If you plan to modify the length, add a sensible allowance based on the pattern's guidance rather than assuming the listed amount will be sufficient.
 
-Keep dye-lot consistency in mind. When possible, buy the amount needed for the project together and check that skeins share the same dye-lot information. Save the ball bands until the project is complete in case you need to identify the yarn later. A yarn calculator can help with basic conversions and estimates, but use it as a planning aid alongside the pattern's own requirements and gauge.
+Keep dye-lot consistency in mind. When possible, buy the amount needed for the project together and check that skeins share the same dye-lot information. Save the ball bands until the project is complete in case you need to identify the yarn later. Our [Yarn Calculator](https://www.theyarnnest.shop/yarn-calculator) can help with basic conversions and estimates, but use it as a planning aid alongside the pattern's own requirements and gauge.
 
 ## Choosing the Right Size and Adjusting Fit
 
@@ -601,7 +601,7 @@ The best knitting pattern is one that suits the item you want to make, the time 
 
 Before casting on, read the complete pattern, check the yarn and needle requirements, and make a gauge swatch when the design calls for one. Pay attention to finished measurements and keep track of stitch counts as you work. These habits are useful at every level, from a first scarf to a carefully fitted garment.
 
-You do not have to master every technique at once. Choose a pattern that gives you a clear next step, learn the methods it uses, and enjoy the process of turning yarn into something you can use and keep.
+You do not have to master every technique at once. Choose a pattern that gives you a clear next step, learn the methods it uses, and enjoy the process of turning yarn into something you can use and keep. If you would prefer a shawl-focused project, explore our separate [Free Shawl Knitting Patterns](https://www.theyarnnest.shop/free-shawl-knitting-patterns) guide.
 
 ## Frequently Asked Questions About Knitting Patterns
 
@@ -647,3 +647,57 @@ The following references are useful for checking standard terminology and learni
 - Craft Yarn Council, [Terms and Common Measurements](https://craftyarncouncil.com/standards/terms-and-measurements), for knitting terminology and measurement guidance.
 - Craft Yarn Council, [Top 10 Yarn Questions and Answers](https://www.craftyarncouncil.com/top10qa.html), for general yarn information.
 
+
+## SEO and editorial QA: first review (2026-12-28)
+
+### Article word count
+
+The article body was counted separately from the research notes, competitor notes, workflow instructions, and progress checklist. The count includes the opening draft, 15 project entries, technical guide, tables, conclusion, FAQs, and resource list. **Current article-body count: approximately 10,397 words**, above the 4,000-word minimum. Recount after the final proofread and HTML conversion because headings, tables, and formatting can change tokenization.
+
+### Existing-site overlap review
+
+Public site search and the existing article register were checked for the main topic and the nearest knitting topics.
+
+- **Easy Chunky Knit Blanket Pattern** (/chunky-blanket) is a specific blanket tutorial with materials and row-by-row instructions. The new guide does not include a blanket as one of its 15 project entries and does not reproduce that tutorial.
+- **Free Shawl Knitting Patterns** (/free-shawl-knitting-patterns) is a dedicated shawl roundup. The new guide does not include shawls among its 15 projects or reproduce its pattern collection. A contextual link is included as an alternative for readers specifically seeking shawl projects.
+- **15 Last-Minute Crochet & Knit Gift Ideas** is a broad gift roundup. There may be incidental overlap in item types such as beanies and small accessories, but the search intent and treatment differ: the new article is a knitting-pattern selection and technique guide, not a gift roundup.
+- **Best Yarn for Beginners** is a yarn-selection guide, not a knitting pattern collection. The new article summarizes yarn-selection principles and links to the existing deeper guide rather than copying its product comparisons.
+- No exact existing article with the same broad title and 15-project knitting guide intent was identified in the checked public results. This is a focused overlap check, not a guarantee that every page on the site has been exhaustively reviewed.
+
+### Internal links verified and inserted in the draft
+
+The following five live URLs were checked and added contextually in the article body:
+
+1. Best Yarn for Beginners — https://www.theyarnnest.shop/best-yarn-for-beginners
+2. What Is DK Weight Yarn? — https://www.theyarnnest.shop/what-is-dk-weight-yarn
+3. What Is Worsted Weight Yarn? — https://www.theyarnnest.shop/what-is-worsted-weight-yarn
+4. Yarn Calculator — https://www.theyarnnest.shop/yarn-calculator
+5. Free Shawl Knitting Patterns — https://www.theyarnnest.shop/free-shawl-knitting-patterns
+
+These are contextual links, not affiliate links or Shop Now buttons. Keep the final total within the requested 5–7 internal links. Recheck each URL immediately before publication.
+
+### Existing content accuracy issues to resolve separately
+
+- The live **What Is Yarn Weight?** page (/what-is-yarn-weight) currently states that the Craft Yarn Council system has categories 0–7 and its chart stops at Jumbo. The current Craft Yarn Council Standard Yarn Weight System page lists nine categories, 0–8, including Giant. Do not link to the old Yarn Weight article until it is corrected and rechecked. Do not silently edit that existing page as part of this new article.
+- The live **Yarn Weight Converter** (/yarn-weight-converter) also currently shows categories 0–7 and should not be linked from this new article until its data is updated and verified.
+- The current official Craft Yarn Council reference confirms categories 0–8 and says needle/gauge ranges are guidelines; the individual pattern's gauge should be followed. Source: https://craftyarncouncil.com/standards/yarn-weight-system
+- The Craft Yarn Council's older node page and some older guidance still show 0–7. Use the current nine-category chart as the authoritative source for the new article and record the discrepancy when updating older site content.
+
+### Meta description selection
+
+Selected question-led draft (150 characters):
+
+> Looking for knitting patterns for your next project? Explore 15 ideas for every skill level, plus practical guidance on yarn, needles, gauge, and fit.
+
+It contains the primary phrase **knitting patterns**, accurately describes the article, and avoids claiming that the page provides 15 complete downloadable patterns. It is the recommended value for the eventual HTML <head> description, pending final editorial approval and implementation. Matching Open Graph, Twitter, and structured-data descriptions should be checked for consistency.
+
+### Current publication readiness
+
+- Article body length: **pass** (approximately 10,397 words).
+- Distinct topic intent from the closest knitting articles: **pass with noted incidental item overlap**.
+- Five internal links: **inserted in draft and URLs checked**.
+- Current authoritative yarn-weight standard: **pass for new draft**; two existing internal pages need separate correction before they can be linked.
+- Meta description: **selected draft ready for final approval**.
+- External sources: **identified and listed**; verify every cited statement and source link in final proofread.
+- HTML <head>, canonical URL, social metadata, schema, article images, final accessibility/mobile layout, and final link check: **not yet implemented or tested**.
+- Do not publish, merge, or deploy without the user's explicit approval.
