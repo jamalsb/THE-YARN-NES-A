@@ -297,3 +297,79 @@ A knitted table runner is a home project that can introduce lace, texture, or ge
 
 **Best for:** Knitters who enjoy home décor projects and want to practise texture or lace on a larger flat piece. Select a simple repeat if you are new to charts, or a more intricate design if you already understand yarn overs, decreases, and pattern keys.
 
+
+
+### Intermediate and experienced knitting patterns
+
+The projects in this section introduce techniques that benefit from careful reading and consistent stitch tracking. Cable crossings, stranded colorwork, lace decreases, garment shaping, and fit adjustments can all be rewarding, but they are easier to manage when you understand the pattern's symbols and construction before starting. These are not fixed skill labels: a clearly written design with a small, repeated motif may be approachable earlier than a complicated pattern in the same category.
+
+### 11. Cable-Knit Pullover
+
+A cable-knit pullover uses stitches worked out of their usual order to create raised, crossing motifs. The result can look intricate, but the cable itself is usually formed by holding a small group of stitches temporarily and knitting another group before returning to them. A pullover adds the separate challenge of garment fit and construction. Some patterns are worked in pieces and seamed, while others are knitted seamlessly from the top down or bottom up.
+
+**What to look for in a pattern:** Read the construction notes, size chart, schematic, and cable chart before choosing a size. Check whether the cable pattern is charted, written out, or both. The instructions should explain how cable crosses are made and whether a cable needle is required. Look for finished chest measurements, body length, sleeve length, and the amount of ease intended.
+
+**Yarn and tools:** Cable patterns are often shown in smooth yarn because stitch definition makes the raised motifs easier to see. The pattern may specify DK, worsted, aran, or another weight. Use the exact gauge and yarn requirements as your guide; a substitute with a different fiber or drape can change the garment's dimensions. A cable needle may be listed, although some knitters use an alternative method if they already understand the technique.
+
+**Skills practised:** Reading cable charts, crossing stitches, maintaining pattern repeats, shaping a garment, checking gauge, and assembling or finishing sweater pieces. A seamless version may also involve placing markers and dividing stitches for sleeves and body.
+
+**Common difficulty:** It is easy to cross a cable in the wrong direction or lose the position of a repeat. Place markers around chart sections when the pattern permits, and check each cable row against the chart before continuing. Do not assume the pullover will fit because the stitch count matches: compare your blocked swatch and the garment's finished measurements with the pattern.
+
+**Best for:** Knitters who can confidently work knit and purl stitches, follow repeated instructions, and manage basic shaping. Choose a pullover with a clearly explained cable panel and schematic, especially if this is your first cable garment.
+
+### 12. Fair Isle Beanie
+
+A Fair Isle-style beanie uses two or more yarn colours in a repeating motif. In traditional stranded knitting, the unused colour is carried across the back of the work while stitches are made with the active colour. The technique creates a patterned fabric that can be warm and visually detailed. The challenge is managing colour changes while keeping the fabric even and comfortable.
+
+**What to look for in a pattern:** Check the colour chart, the number of colours used in each round, and how often the pattern asks you to switch between them. A beginner-friendly colorwork pattern usually has a small repeat and avoids long stretches where one colour must travel behind many stitches. The pattern should explain its chart-reading direction and how to manage floats, the strands carried behind the work.
+
+**Yarn and tools:** Choose yarns that work well together in weight, care, and fabric behaviour. Smooth yarn with clear contrast between colours can make the motif easier to read. The pattern's specified yarn weight and gauge remain essential. Some knitters use a needle size different from their plain knitting to achieve the correct colorwork gauge, but follow the pattern's swatching guidance rather than changing needle size automatically.
+
+**Skills practised:** Knitting in the round, reading a colour chart, carrying two yarns, managing floats, changing colours, and maintaining an even tension. The crown decreases may require attention to how the motif continues or finishes near the top.
+
+**Common difficulty:** Stranded fabric can become tighter than plain knitting because the carried strands are pulled too firmly. Spread the stitches along the needle as you work so the floats have enough room, and check the fabric regularly for puckering. Also make sure the colour contrast is strong enough for the motif to remain visible.
+
+**Best for:** Knitters comfortable with circular knitting who want to learn charted colorwork. A hat with a short repeating motif is a practical introduction before attempting a large garment with multiple colours.
+
+### 13. Lace-Panel Scarf
+
+A lace-panel scarf combines openwork sections with a simpler background stitch. Lace is commonly created with yarn overs, which form small openings, and decreases, which balance the stitch count and shape the motif. The pattern may be worked from a chart or written instructions. Although a scarf is a straightforward shape, lace requires close attention because a missed yarn over or decrease can change the appearance of the design.
+
+**What to look for in a pattern:** Check whether the lace panel is repeated across the scarf or placed as a central feature with plain borders. Read the chart key carefully and confirm how right-side and wrong-side rows are represented. A good pattern should state whether chart rows are read from right to left or left to right and explain any special stitches. Look for a clear stitch count at the end of important rows.
+
+**Yarn and tools:** Lace patterns can be worked in several yarn weights. A lighter yarn may create a delicate scarf, while a heavier yarn can make the openwork more pronounced and substantial. Smooth yarn is often easier to use when learning a lace repeat. Follow the pattern's gauge and needle recommendations, and check whether the designer recommends blocking to open the lace.
+
+**Skills practised:** Yarn overs, paired decreases, reading charts, counting repeats, maintaining border stitches, and blocking. Some patterns may also use centered decreases or other shaping methods, so review the abbreviations before beginning.
+
+**Common difficulty:** Yarn overs and decreases must balance as the pattern specifies. If a stitch is missed, the stitch count or motif may no longer line up. Use markers to separate repeats and check the stitch count after each pattern row. Keep the border stitches consistent so the scarf edges remain tidy.
+
+**Best for:** Knitters who understand knit and purl stitches and are ready to follow a chart or a multi-row repeat. A scarf with one clearly defined lace panel is a useful first lace project because the overall shape remains simple while the stitch pattern develops new skills.
+
+### 14. Fitted Knitted Cardigan
+
+A fitted cardigan requires more attention to measurements and construction than a simple accessory. Depending on the design, it may include fronts, a back, sleeves, neck shaping, button bands, pockets, and finishing. A cardigan can be worked in separate pieces and seamed, or knitted in one piece with stitches divided for the body and sleeves. Its fit depends on gauge, body measurements, and the designer's intended ease.
+
+**What to look for in a pattern:** Choose a pattern with a detailed size chart, finished garment measurements, and a schematic. Check the chest measurement, shoulder width, body and sleeve length, and button-band instructions. Read the construction notes to understand where shaping occurs and whether pieces are worked flat or in the round. Make sure the pattern explains how to select a size based on body measurements and desired ease.
+
+**Yarn and tools:** Use the yarn weight, fiber characteristics, and yardage specified by the pattern. A cardigan's drape and stability can change significantly with fiber choice. Check the care requirements and consider whether the fabric will hold its shape with wear. The pattern may call for straight or circular needles, stitch holders, markers, buttons, and a tapestry needle for finishing.
+
+**Skills practised:** Gauge swatching, shaping shoulders and armholes, increasing and decreasing, picking up stitches, working button bands and buttonholes, seaming, and finishing. Some constructions also introduce short rows or simultaneous shaping, which should be explained in the pattern notes.
+
+**Common difficulty:** Selecting a size from a single label such as small or medium can lead to an unexpected fit. Compare your measurements with the pattern's size chart and finished garment measurements, then consider the intended ease. A cardigan may also grow or relax after washing, so follow the yarn's care guidance when preparing and measuring a swatch. Check button-band length and placement before sewing buttons permanently.
+
+**Best for:** Knitters who have completed smaller projects and understand basic shaping. A pattern with a schematic, clear size instructions, and detailed finishing guidance is especially important for a first fitted cardigan.
+
+### 15. Colorwork Knitted Vest
+
+A knitted vest with colorwork combines garment construction with a patterned fabric. It may use stranded motifs, stripes, or blocks of colour, and can be worked flat in pieces or seamlessly. Because a vest has armholes and a neckline but no full sleeves, it offers a different construction experience from a pullover while still requiring accurate measurements and shaping.
+
+**What to look for in a pattern:** Review the chart, the number of colours used, and the construction method. Check the finished chest measurement, body length, armhole depth, and neckline shape. The pattern should explain how the colorwork repeat fits across each size and how the motif is handled near armholes and neck shaping. A schematic helps show where the garment is shaped and how the finished pieces should measure.
+
+**Yarn and tools:** Choose yarns with compatible thickness and care instructions. The colours should have enough contrast for the motif to show clearly, and the fiber should suit the intended layering garment. Follow the stated yarn weight, yardage, and gauge. Colorwork can affect fabric width and elasticity, so make a swatch that includes the actual motif rather than testing only the plain background stitch.
+
+**Skills practised:** Reading color charts, changing and carrying yarn, maintaining even tension, shaping armholes and necklines, joining or seaming pieces, and checking garment measurements. Depending on the design, finishing may include picking up stitches around the neckline and armholes.
+
+**Common difficulty:** A colorwork motif may not align neatly with shaping unless the pattern explains how to adapt the repeat at edges. Follow the chart and shaping instructions together, and mark the beginning of each repeat. Check that carried strands do not pull the fabric inward, especially around the chest and armholes where fit matters.
+
+**Best for:** Knitters with experience in colorwork and garment shaping who want a sleeveless project. A vest with a limited palette and a repeating motif can be a useful way to combine two established skills in one garment.
+
