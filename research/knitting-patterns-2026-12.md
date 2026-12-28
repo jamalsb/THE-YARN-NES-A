@@ -221,3 +221,79 @@ A knitted cushion cover introduces the idea of making fabric to fit a specific o
 
 **Best for:** Knitters who are comfortable with knit and purl stitches and want to practise texture, repeat counting, and simple construction. It is also a way to make a home accessory without needing to fit a garment to a body.
 
+
+
+### Easy and intermediate knitting patterns
+
+These projects introduce fit, shaping, working in the round, or more deliberate stitch placement. Their difficulty can vary substantially between designers' patterns. Before beginning, read the complete materials list and techniques section, and check whether the pattern assumes skills such as picking up stitches, working short rows, or using double-pointed needles.
+
+### 6. Fingerless Mitts
+
+Fingerless mitts cover the hands while leaving the fingers free. They are a useful step beyond flat accessories because the pattern may introduce a thumb opening, shaping, or knitting in the round. Some simple designs are made as rectangles and seamed with an opening left for the thumb; others are shaped more closely to the hand.
+
+**What to look for in a pattern:** Check the finished hand circumference, mitt length, and thumb-opening instructions. A pattern should explain whether the mitts are worked flat or in the round and whether the left and right mitts are identical or mirrored. If the instructions include increases or decreases around the thumb, read that section before casting on.
+
+**Yarn and tools:** Many patterns use fingering, DK, or worsted yarn, depending on the desired warmth and fabric thickness. Follow the pattern's specified yarn weight and gauge. A flat version may use straight needles; a small circular version may use double-pointed needles, a short circular needle, or a technique such as magic loop. Use the method the pattern explains and that you can manage confidently.
+
+**Skills practised:** Ribbing, working small circumferences, shaping, seaming, and following separate left- and right-hand instructions. A simple rectangular pattern can focus on edges and seaming, while a shaped version may add increases and decreases.
+
+**Common difficulty:** Thumb openings can be misplaced if the knitter loses track of row or round counts. Use stitch markers where the pattern recommends them and keep a written record of completed rounds. Check the fit against the pattern's measurements rather than assuming that a single standard size will suit every hand.
+
+**Best for:** Knitters who are comfortable with basic stitches and want to try a wearable project with modest shaping. Choose a flat, seamed pattern for a gentler introduction, or a circular design if you are ready to practise small-circumference knitting.
+
+### 7. Ribbed Beanie
+
+A ribbed beanie is a practical hat project that can teach knitting in the round and basic crown shaping. Ribbing, often made by alternating knit and purl stitches, creates a stretchy fabric that can sit comfortably around the head. The hat's crown is usually shaped with decreases, and the exact arrangement depends on the designer's construction.
+
+**What to look for in a pattern:** Check the intended head circumference, finished height, amount of negative ease, and whether the hat is worked from the brim upward or from the crown downward. Confirm whether the pattern uses circular needles, double-pointed needles, or another method for the crown. A clear pattern should explain the decrease sequence and how to finish the remaining stitches.
+
+**Yarn and tools:** Beanies are made in many yarn weights, from lightweight DK to bulky yarn. Choose the weight specified by the pattern and check that the fiber is comfortable for a hat. Wool and wool blends can provide warmth and elasticity, while other fibers may behave differently. Needle size should be guided by the pattern's gauge, not by the yarn label alone.
+
+**Skills practised:** Ribbing, joining in the round, placing a beginning-of-round marker, maintaining stitch counts, and decreasing evenly. Depending on the design, the brim may be folded or worked as a simple ribbed edge.
+
+**Common difficulty:** A hat can turn out too large, too small, too short, or too tall if gauge and measurements are not checked. Ribbing stretches, so compare the pattern's stated finished measurements and fit guidance. When the crown decreases begin, follow the round instructions carefully and use markers to identify repeat sections.
+
+**Best for:** Knitters who know knit and purl stitches and are ready to work in the round. A simple ribbed beanie is also a useful project for learning how a flat piece of fabric differs from a shaped, wearable item.
+
+### 8. Simple Baby Cardigan
+
+A baby cardigan introduces garment construction on a smaller scale, but small dimensions do not automatically make a garment easy. The pattern may involve separate fronts and back, sleeves, button bands, neck shaping, and finishing. Some designs are worked in one piece from the top down, while others are assembled from separate pieces.
+
+**What to look for in a pattern:** Choose a pattern with clear size measurements, finished chest circumference, body and sleeve lengths, and a sizing chart or schematic when available. Check the intended age range, but use the actual measurements rather than relying only on age labels. Look for clear instructions for buttonholes, neck shaping, sleeve construction, and seaming or joining.
+
+**Yarn and tools:** Baby garments are often made with soft, washable yarn, but fiber choice should be based on the pattern, care requirements, and the needs of the intended wearer. Check the yarn label for washing instructions and confirm that the selected yarn matches the pattern's weight and gauge. Use the needle type and size stated by the designer.
+
+**Skills practised:** Increasing and decreasing, shaping necklines and sleeves, working buttonholes, picking up stitches, seaming, and finishing. A top-down pattern may avoid some seams but can require careful tracking of increases and stitch distribution.
+
+**Common difficulty:** The most frequent planning mistake is choosing a size based only on a baby's age. Babies grow at different rates, and patterns vary in ease. Measure or use a reliable size guide, then compare the pattern's finished garment measurements. Also check button placement and secure finishing; all components should be attached according to the pattern and appropriate garment-safety guidance.
+
+**Best for:** Knitters who have completed a few smaller projects and want to learn garment shaping. A pattern with a schematic, clear measurements, and step-by-step finishing instructions is a better choice than one that omits construction details.
+
+### 9. Knitted Socks
+
+Knitted socks combine several techniques in a relatively small project. A traditional sock pattern may include ribbing at the cuff, leg stitches, heel construction, a gusset, foot length, and toe shaping. Socks can be worked from the cuff down or from the toe up, and different patterns use different heel and toe methods.
+
+**What to look for in a pattern:** Identify the construction direction, heel type, size measurements, and required needle method. Check whether the pattern gives foot circumference and length, and whether it explains how to adjust the foot length before beginning the toe. A well-explained pattern should define any special heel abbreviations and provide clear instructions for shaping.
+
+**Yarn and tools:** Sock patterns commonly use fingering-weight sock yarn, often designed with some durability and elasticity. Some patterns use DK or sport-weight yarn for thicker socks. Follow the specified fiber blend, yardage, and gauge. The pattern may call for double-pointed needles, one or two circular needles, or a long circular needle for magic loop. Use the construction method supported by the instructions.
+
+**Skills practised:** Working in the round, ribbing, short rows or heel-flap construction, picking up stitches, decreases, and grafting or closing the toe. Not every sock pattern uses all these techniques, so read the designer's methods before choosing a project.
+
+**Common difficulty:** Heel shaping and foot length require careful attention. Keep track of rows or repeats, and compare the work with the pattern's measurements. A sock that fits the leg may still be too long or short in the foot. Make sure the gauge is checked in the stitch pattern used for the sock, because fabric density affects fit and wear.
+
+**Best for:** Knitters who are confident with basic stitches and ready to learn a sequence of shaping techniques. If socks are new to you, choose a pattern with a detailed tutorial or clearly illustrated heel instructions rather than a compressed pattern that assumes prior experience.
+
+### 10. Decorative Table Runner
+
+A knitted table runner is a home project that can introduce lace, texture, or geometric repeats without the body measurements required for garments. It is often worked as a long rectangle, though some designs include shaped ends, borders, or motifs. The main planning considerations are finished dimensions, fabric stability, and how the piece will be cared for.
+
+**What to look for in a pattern:** Check the finished length and width, stitch repeat, border instructions, and whether the pattern includes a chart or written directions. If the design uses lace, make sure the chart key explains symbols and the pattern states whether wrong-side rows are worked from the chart or described separately. Confirm whether blocking is recommended to open the stitch pattern and even the edges.
+
+**Yarn and tools:** The pattern may use cotton, linen, or another yarn suitable for home textiles. The best choice depends on the desired drape, texture, durability, and care instructions. Fine yarn can create a delicate fabric, while a heavier yarn may produce a more substantial runner. Follow the pattern's yarn weight, needle size, and gauge recommendations.
+
+**Skills practised:** Maintaining long rows, counting stitch repeats, reading charts, working borders, and blocking. A simple textured runner can be approachable for an adventurous beginner, while lace motifs and shaped edges may require more experience.
+
+**Common difficulty:** Long rows make it easy to miss a stitch or lose track of a repeat. Place markers between pattern sections if the instructions allow it, and check stitch counts at the end of repeat rows. If the runner is intended to lie flat, pay attention to edge stitches and follow the finishing instructions before judging the final shape.
+
+**Best for:** Knitters who enjoy home décor projects and want to practise texture or lace on a larger flat piece. Select a simple repeat if you are new to charts, or a more intricate design if you already understand yarn overs, decreases, and pattern keys.
+
