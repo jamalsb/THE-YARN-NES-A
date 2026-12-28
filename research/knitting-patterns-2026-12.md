@@ -143,3 +143,81 @@ Finally, remember that yarn-weight names and needle suggestions are guides, not 
 ## Workflow and safety rails
 
 This branch is research/draft only. Do not merge to main, deploy to Cloudflare, or publish the article until the user explicitly approves. Keep this file updated as research and drafting progress. Never rely on chat memory alone as the project record.
+
+
+## Article draft: 15 knitting project ideas
+
+### Beginner and easy knitting patterns
+
+The five projects in this section are suitable starting points when the chosen pattern uses straightforward construction and clearly explained stitches. Always check the designer's skill label and techniques list: a project category is not automatically beginner-friendly.
+
+### 1. Simple Knitted Dishcloth
+
+A knitted dishcloth is a practical way to practise keeping an even tension while making a small, useful piece of fabric. Many beginner patterns use a simple square or rectangle and a basic stitch pattern, so the knitter can focus on forming stitches consistently rather than managing complicated shaping. A cotton yarn is commonly chosen for dishcloths because it is absorbent and can generally be washed, but the care label and pattern instructions should guide the final choice.
+
+**What to look for in a pattern:** Choose a design that gives finished measurements, a clear cast-on number, row instructions, and a simple border if one is used. A garter-stitch version is a straightforward first project. A textured version may add purl stitches or a repeating pattern, which can be a useful next step once the basic knit stitch feels comfortable.
+
+**Yarn and tools:** Look first for the yarn weight specified by the pattern. Cotton in a suitable weight is a common option; do not substitute a different thickness without checking the gauge and fabric feel. Use the needle size recommended by the designer as the starting point, then make a small swatch if the pattern gives a gauge.
+
+**Skills practised:** Casting on, knitting rows, maintaining edges, binding off, and weaving in ends. If the pattern includes a border or texture, it may also introduce purl stitches and simple stitch repeats.
+
+**Common difficulty:** Uneven edges and inconsistent tension can make a square look distorted. Count rows and stitches periodically, and avoid pulling the first or last stitch unusually tight. For a functional dishcloth, also consider whether the finished fabric is flexible and practical for its intended use.
+
+**Best for:** A first small project, a quick practice piece, or a useful handmade item. It is a good choice when the goal is to learn stitch control without committing to a large amount of yarn or a long project.
+
+### 2. Basic Knitted Headband
+
+A knitted headband is a compact project that introduces fit and stretch. Unlike a simple square, it needs to fit comfortably around the head, so the pattern's finished length and width matter. A ribbed design is popular because knit-and-purl combinations create a fabric that can stretch, although some patterns use garter stitch, seed stitch, or a decorative twist.
+
+**What to look for in a pattern:** Check whether the headband is worked flat and seamed, or joined in the round. Look for finished dimensions, a measurement guide, and instructions for joining the ends. If the design includes a twist, make sure the pattern explains how the fabric is folded or joined before sewing.
+
+**Yarn and tools:** DK or worsted yarn may be used depending on the design, but the pattern's stated weight takes priority. A soft yarn that feels comfortable against the skin is a sensible choice. Check the fiber content and care instructions, especially if the headband will be worn frequently.
+
+**Skills practised:** Casting on, knit and purl stitches, simple ribbing, binding off, and sewing a seam when the pattern is worked flat. A circular version may introduce joining in the round and using circular or double-pointed needles, depending on its circumference.
+
+**Common difficulty:** A headband that is too tight may be uncomfortable, while one that is too loose may slip. Use the pattern's measurement guidance and remember that ribbing and other stitch patterns can stretch differently. Do not assume that matching the stated width alone guarantees a good fit.
+
+**Best for:** Knitters who already know the knit stitch and want to practise purling, ribbing, or a neat seam. It is also a manageable project for learning how gauge and finished measurements affect a wearable item.
+
+### 3. Garter-Stitch Scarf
+
+A garter-stitch scarf is a classic beginner project because a scarf can be worked as a simple rectangle, and garter stitch is formed by knitting every row when worked flat. The repeated motion helps new knitters build consistency. The main challenge is usually not the stitch itself but maintaining an even width and choosing a yarn that produces a comfortable fabric.
+
+**What to look for in a pattern:** A clear pattern should state the finished width and length, the cast-on count, the yarn quantity, and any border or finishing instructions. Some designs include stripes or a textured edge. For a first scarf, choose a pattern with a simple repeat and avoid adding several new techniques at once.
+
+**Yarn and tools:** The pattern may call for DK, worsted, or another yarn weight. A smooth, light-coloured yarn can make individual stitches easier to see while learning. Select needles according to the pattern and the fabric you want; a very dense fabric may feel stiff, while an overly loose fabric may lack structure.
+
+**Skills practised:** Casting on, knitting every row, checking stitch count, binding off, and weaving in ends. Stripe variations can introduce colour changes and neat yarn management.
+
+**Common difficulty:** Beginners sometimes add or lose stitches at the edges, causing the scarf to widen or narrow. Count stitches after the first few rows and check the width as the work grows. If the edges look uneven, review how the first and last stitch are worked in the pattern rather than changing the instructions at random.
+
+**Best for:** Someone who wants to practise a single basic stitch over a longer piece. A scarf also makes it easier to notice changes in tension over time, which is useful before moving on to shaped garments.
+
+### 4. Simple Knitted Cowl
+
+A cowl is a neck warmer shaped as a loop. Depending on the pattern, it may be worked flat and seamed or knitted continuously in the round. This makes it a useful next step after a scarf because the knitter can explore joining, circular construction, or a simple seam while making a practical accessory.
+
+**What to look for in a pattern:** Confirm the finished circumference and height, and check whether the instructions are written for rows or rounds. A flat cowl needs a joining seam; a cowl worked in the round needs instructions for joining without twisting the cast-on edge. The pattern should also state whether the stitch pattern changes when worked in rounds.
+
+**Yarn and tools:** Use the yarn weight and needle type listed by the pattern. A cowl sits close to the neck, so softness and comfort matter. A pattern worked in the round may require circular needles with a suitable cable length; the needle length should be compatible with the circumference or the pattern's recommended method.
+
+**Skills practised:** A simple flat cowl reinforces knit and purl stitches, edges, and seaming. A circular version can introduce joining in the round, placing a stitch marker, and checking that the work is not twisted. Some designs also use ribbing for stretch.
+
+**Common difficulty:** The most common construction issue in a circular project is joining the cast-on edge with a twist. Before joining, spread the stitches along the cable and check that the lower edge follows one continuous line. Also check the finished circumference: a cowl should be comfortable to pull over the head while sitting appropriately around the neck.
+
+**Best for:** Knitters ready to move beyond flat rectangles and learn a simple wearable accessory. Choose a flat pattern if you prefer familiar row-by-row instructions, or a circular pattern if you want to practise working in the round.
+
+### 5. Textured Cushion Cover
+
+A knitted cushion cover introduces the idea of making fabric to fit a specific object. Many simple versions are made from one or two panels and then seamed around a cushion insert. Textured stitch patterns can add visual interest without requiring garment shaping, making this a useful project for practising repeated combinations of knit and purl stitches.
+
+**What to look for in a pattern:** Check the intended cushion insert size, the finished panel dimensions, and whether the cover has an envelope back, buttons, a zipper, or a simple seam. A good pattern should explain how much ease is intended and how the panels are assembled. If the stitch pattern has a repeat, identify the repeat instructions before casting on.
+
+**Yarn and tools:** Follow the specified yarn weight and fiber recommendations. The fabric should be durable enough for regular handling and should suit the care needs of the cushion. Check whether the yarn can be washed in the way the finished cover will need to be cleaned. A swatch is especially helpful when texture affects the fabric's width or drape.
+
+**Skills practised:** Reading a stitch repeat, counting rows, making two matching panels, binding off, and assembling the cover. Depending on the design, the project may also introduce buttonholes or picking up stitches along an edge.
+
+**Common difficulty:** The two panels may end up different sizes if row counts or tension vary. Keep notes, count rows, and compare measurements before assembly. Textured patterns can also draw the fabric inward or make it wider than plain stockinette, so use the pattern's stitch gauge rather than relying on a generic estimate.
+
+**Best for:** Knitters who are comfortable with knit and purl stitches and want to practise texture, repeat counting, and simple construction. It is also a way to make a home accessory without needing to fit a garment to a body.
+
