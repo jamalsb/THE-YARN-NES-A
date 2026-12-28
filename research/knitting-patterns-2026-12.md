@@ -747,3 +747,18 @@ The shawl link is a related alternative, not a repeated shawl roundup inside thi
 - External source pages: **opened and checked**.
 - HTML head, canonical URL, Open Graph/Twitter metadata, structured data, final images, responsive visual review, and live-page QA: **not yet done**.
 - No merge, publish, or deployment has been performed. Explicit user approval is still required before any live change.
+
+
+## Staging HTML implementation (2026-12-28)
+
+- Created `knitting-patterns.html` on `staging/knitting-patterns-2026-12`; this is a staging-only implementation based on the approved article draft.
+- Added the selected question-style meta description (150 characters) to the HTML head.
+- Added canonical URL: `https://www.theyarnnest.shop/knitting-patterns`.
+- Added matching Open Graph and Twitter title/description/url metadata. No social image was assigned because article images have not yet been approved or added.
+- Added BlogPosting and BreadcrumbList JSON-LD structured data.
+- Preserved the five verified internal Yarn Nest links and one article H1.
+- Added responsive layout CSS, including 22px mobile body text and horizontally scrollable tables.
+- No article images were added. No affiliate links or Shop Now buttons were added.
+- Verification: HTML file re-fetched from GitHub; metadata, canonical, social tags, both schema blocks, one H1, five internal links, and zero image elements confirmed.
+- Not yet visually browser-tested because no preview deployment was authorized. Sitemap entry, final live URL check, Search Console validation, and publication remain pending.
+- No changes to `main`, Cloudflare production, or the live website. Do not merge, deploy, or publish without explicit user approval.
