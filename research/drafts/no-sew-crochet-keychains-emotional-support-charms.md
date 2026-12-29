@@ -444,6 +444,11 @@ Yarn-weight names and numbering can vary by manufacturer and region. Always chec
 
 If you want to understand yarn weights in more detail, see our guide: [What Is Yarn Weight?](https://www.theyarnnest.shop/what-is-yarn-weight).
 
+<!-- STAGING CTA PLACEHOLDER: Replace the href with the user's verified affiliate product URL before publication. Do not publish this placeholder URL. -->
+<a class="shop-now-button" href="AFFILIATE_URL_PENDING" rel="sponsored nofollow noopener" target="_blank">Shop Now</a>
+
+*Affiliate disclosure: The Yarn Nest may earn a commission if you purchase through a qualifying link, at no extra cost to you. The product link for this button is awaiting verification.*
+
 ### 3. Choosing the Right Crochet Hook
 
 A crochet hook should work comfortably with your yarn and help you create a firm fabric.
