@@ -29,6 +29,8 @@ This article follows the Reader Satisfaction Standard: include everything a read
 
 ## Introduction: Small Crochet Charms with a Personal Touch
 
+![A collection of handmade emotional support crochet keychains, including a heart, strawberry, cloud, bee, mushroom, flower, and cat, arranged on a soft linen surface.](https://raw.githubusercontent.com/jamalsb/THE-YARN-NES-A/main/images/1798526856633.jpg)
+
 A small handmade charm can add color and personality to an everyday bag, backpack, pencil case, or set of keys. It can also carry a personal message, represent a favorite animal or food, or remind someone of a happy memory. That is part of the appeal of emotional support crochet charms: they are tiny, customizable creations that people can keep close as cheerful accessories.
 
 This guide brings together no-sew crochet keychain ideas, a beginner-friendly rounded charm pattern, yarn and hardware advice, and practical finishing tips. You do not need a large supply collection or advanced amigurumi experience to begin. A little smooth yarn, a suitable hook, and patience with stitch counting are enough for the basic project.
@@ -112,6 +114,8 @@ For a beginner-friendly refresher, the site's crochet basics and pattern-reading
 
 ## How to Attach a Crochet Charm to a Bag or Key Ring
 
+![A handmade red crochet strawberry charm attached to a beige canvas tote bag with a metal clasp.](https://raw.githubusercontent.com/jamalsb/THE-YARN-NES-A/main/images/1798526877455.jpg)
+
 The attachment should suit the size and weight of the finished charm. A tiny lightweight ball may use a crocheted loop and split ring, while a removable bag charm may be more convenient with a clasp.
 
 1. Finish the crochet body and weave in all yarn ends.
@@ -149,6 +153,8 @@ If the gift includes metal hardware or small decorative parts, describe it as a 
 ---
 
 ## Beginner No-Sew Crochet Ball Keychain Pattern
+
+![A pastel mint and pink crocheted ball keychain with its hanging loop and metal split ring, photographed beside a crochet hook and yarn.](https://raw.githubusercontent.com/jamalsb/THE-YARN-NES-A/main/images/1798526866509.jpg)
 
 This simple crochet ball is a useful first project for anyone learning to make small amigurumi-style charms. It uses basic stitches, requires no separately crocheted pieces, and can be customized with different yarn colors, embroidered details, or a small decorative face.
 
@@ -251,6 +257,8 @@ In this pattern, no-sew means that the main body and hanging loop are crocheted 
 ---
 
 ## 15 Creative Emotional Support Crochet Charm Ideas
+
+![Fifteen colorful handmade crochet bag charms and mini keychains displayed together, showing a range of character and food-inspired designs.](https://raw.githubusercontent.com/jamalsb/THE-YARN-NES-A/main/images/1798526861388.jpg)
 
 One of the best things about making tiny crochet charms is how easily you can turn a simple shape into something personal. A small handmade character can represent a favorite food, animal, color, memory, or encouraging message. These ideas are suitable for keychains, backpack decorations, zipper pulls, and small handmade gifts.
 
@@ -376,6 +384,8 @@ For a personalized gift, choose a character that connects to the recipient's fav
 ---
 
 ## Best Yarn, Crochet Hooks, and Keychain Hardware for Mini Crochet Charms
+
+![Crochet supplies for making small keychains, including pastel yarn, crochet hooks, stitch markers, yarn needles, scissors, stuffing, and keychain hardware.](https://raw.githubusercontent.com/jamalsb/THE-YARN-NES-A/main/images/1798526871899.jpg)
 
 Choosing the right materials can make a noticeable difference when creating small crochet keychains. A charm needs to hold its shape, show its details clearly, and withstand normal handling. You do not need an expensive collection of supplies to get started. A few carefully chosen materials are usually enough.
 
@@ -552,6 +562,8 @@ Inspect the ring, clasp, and crocheted loop periodically. Replace damaged hardwa
 ---
 
 ## Finishing Crochet Keychains Neatly: Common Problems and Practical Fixes
+
+![Hands checking and adjusting the crocheted hanging loop on a small pastel crochet keychain during the finishing process.](https://raw.githubusercontent.com/jamalsb/THE-YARN-NES-A/main/images/1798526881614.jpg)
 
 A small crochet charm may use only a little yarn, but its finish makes a big difference. Uneven shaping, visible stuffing, loose yarn ends, or a weak hanging loop can make an otherwise attractive project less durable. Use the checks below before attaching the charm to a bag or set of keys.
 
