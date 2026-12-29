@@ -466,3 +466,119 @@ Do not insert a Shop Now button or affiliate link until the destination and prod
 ## Change log
 
 - 2026-12-29: Created a dedicated draft branch and consolidated the currently available expanded pattern, 15 charm ideas, and materials/hardware sections. Earlier sections and draft content still need to be recovered and integrated. No merge, deployment, or publication performed.
+
+
+---
+
+## Finishing Crochet Keychains Neatly: Common Problems and Practical Fixes
+
+A small crochet charm may use only a little yarn, but its finish makes a big difference. Uneven shaping, visible stuffing, loose yarn ends, or a weak hanging loop can make an otherwise attractive project less durable. Use the checks below before attaching the charm to a bag or set of keys.
+
+### 1. Keep the Shape Even
+
+Small amigurumi pieces show shaping differences more clearly than larger projects. Count the stitches at the end of every round, especially when working increases and decreases.
+
+- Use a stitch marker to identify the first stitch of each continuous round.
+- Keep your tension as consistent as possible.
+- Avoid pulling some stitches much tighter than others.
+- Pause occasionally and check the shape from more than one angle.
+
+If the piece begins to lean or twist, check the stitch count before continuing. A missed stitch or an accidental extra increase can change the shape.
+
+### 2. Prevent Gaps Between Stitches
+
+If stuffing is visible through the crochet fabric, the hook may be too large for your tension, or the stitches may be too loose.
+
+Try a slightly smaller hook with the same yarn and make a short sample. The fabric should be firm, but you should still be able to insert the hook comfortably. Do not force the hook or pull the yarn so tightly that the stitches become difficult to work.
+
+### 3. Add Stuffing Gradually
+
+For a small rounded charm, use only a little fiberfill at a time.
+
+1. Separate the stuffing into small pieces.
+2. Add a little through the opening.
+3. Distribute it gently toward the sides.
+4. Check the shape before adding more.
+5. Stop when the charm feels evenly filled and the stitches are not stretched.
+
+Overfilling can make the fabric look stretched and can make the final opening harder to close. Underfilling may leave the charm looking flat or uneven. The right amount depends on the design and yarn.
+
+### 4. Close the Opening Carefully
+
+When a pattern finishes with a small opening, follow its stated finishing method. For a rounded amigurumi piece, the remaining stitches can usually be gathered with the yarn tail and secured.
+
+Avoid leaving a long, loose tail on the outside. Weave the end through several stitches on the inside, change direction, and trim only after it feels secure. Do not cut so close that the end can easily work loose.
+
+### 5. Make Embroidered Details Clear
+
+Tiny faces and decorative marks can become crowded if too many details are added.
+
+- Plan the placement before embroidering.
+- Use a contrasting yarn color for visibility.
+- Keep facial details simple.
+- Secure the yarn ends inside the charm.
+- Check that no loops are left hanging on the surface.
+
+For a small charm, a simple smile or a few seed stitches may look clearer than a complicated design.
+
+### 6. Make the Hanging Loop Part of the Structure
+
+The hanging loop is one of the most important parts of a keychain. It should be attached through secure crochet stitches rather than a loose surface loop.
+
+Before using the charm, inspect the loop where it joins the body. Check for loose strands, stretched stitches, or gaps. If the attachment looks weak, reinforce it or remake it before adding hardware.
+
+A gentle hand check can reveal obvious looseness, but it does not certify the charm for heavy loads or child use. A small crochet keychain is intended for lightweight decorative use.
+
+### 7. Check the Metal Hardware
+
+Inspect the split ring, clasp, and connector before attaching them.
+
+- Avoid hardware with sharp or rough edges.
+- Check that a split ring closes fully.
+- Make sure a clasp opens and closes smoothly.
+- Look for rust, cracks, bent sections, or loose connectors.
+- Replace damaged hardware instead of trying to rely on it.
+
+After attaching the charm, check that the crocheted loop is seated properly and is not being cut or pinched by an edge.
+
+### 8. Keep the Finished Charm Clean
+
+Crochet charms can collect dust and come into contact with hands, bags, and everyday surfaces. Cleaning should follow the yarn and fiberfill care instructions.
+
+For a small item that can be gently cleaned:
+
+1. Check the yarn label first.
+2. Test the cleaning method on an inconspicuous area if possible.
+3. Avoid harsh rubbing that could distort the stitches.
+4. Remove excess moisture gently.
+5. Let the charm dry completely before using or storing it.
+
+Do not assume every yarn or metal component is washable. Some hardware may discolor or rust if it remains wet.
+
+### 9. Store Charms So They Keep Their Shape
+
+When not in use, keep handmade charms in a clean, dry place. Avoid crushing them under heavy objects or leaving them in damp storage. If you make several charms as gifts, store each one so that metal hardware does not snag the yarn on another piece.
+
+### 10. Final Quality Check Before Use or Gifting
+
+Use this short checklist for every finished charm:
+
+- [ ] The shape is even and matches the intended design.
+- [ ] No stuffing is visible through the stitches.
+- [ ] The opening is closed securely.
+- [ ] Yarn ends are woven in and do not pull free easily.
+- [ ] Embroidered details are secure.
+- [ ] The hanging loop is firmly integrated into the crochet.
+- [ ] The ring or clasp has no sharp edges or visible damage.
+- [ ] The charm is clean and completely dry.
+- [ ] The finished item is described as a decorative accessory, not a child-safe toy unless it has been appropriately designed and assessed for that purpose.
+
+A careful final inspection helps catch small finishing problems before the charm becomes an everyday accessory or a handmade gift.
+
+
+
+---
+
+## Change log
+
+- 2026-12-29: Added a practical finishing and troubleshooting section covering stitch consistency, gaps, stuffing, closure, embroidery, hanging-loop inspection, hardware checks, cleaning, storage, and a final quality checklist. Draft remains unpublished and unmerged.
