@@ -64,9 +64,12 @@
 
 | 053 | 2026-12-22 | — | Crochet Gnome Napkin Rings: An Original Step-by-Step Pattern for a Handmade Table | `crochet-gnome-napkin-rings` |
 | 054 | 2026-12-24 | — | Overlay Mosaic Crochet for Beginners: How to Make Bold Two-Color Patterns Without Carrying Yarn | `overlay-mosaic-crochet-for-beginners` |
-| 055 | 2026-12-25 | draft only | Crochet Headphone Hood: A Complete Guide to Designing and Making a Cozy Music Bonnet | `crochet-headphone-hood-guide` (draft; not published) |
+| 055 | 2026-12-25 | Published | Crochet Headphone Hood: A Complete Guide to Designing and Making a Cozy Music Bonnet | `crochet-headphone-hood-guide` |
+
+| 056 | 2026-12-28 | Published | Knitting Patterns | `knitting-patterns` |
+| 057 | 2026-12-29 | Published | No-Sew Crochet Keychains &amp; Emotional Support Crochet Charms | `no-sew-crochet-keychains-emotional-support-charms` |
 
 ## Rules for future articles
-- The next new article receives the next unused number: **056**.
+- The next new article receives the next unused number: **058**.
 - Never reuse or silently change an existing number.
 - Keep this file as the master source of truth for article numbers.
