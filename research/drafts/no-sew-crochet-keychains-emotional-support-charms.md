@@ -146,7 +146,6 @@ A handmade charm can be presented neatly without elaborate packaging.
 
 If the gift includes metal hardware or small decorative parts, describe it as a decorative accessory and make sure the recipient understands that it is not intended as a toy for a young child.
 
-
 ---
 
 ## Beginner No-Sew Crochet Ball Keychain Pattern
@@ -248,9 +247,6 @@ A crochet keychain is a decorative accessory, not automatically a suitable toy f
 In this pattern, no-sew means that the main body and hanging loop are crocheted as part of the project rather than made as separate pieces and stitched together. You still need to fasten off, close the small opening, and weave in the yarn ends. These finishing steps are normal parts of crochet.
 
 **Pattern note:** This is an original written pattern. The stitch counts are internally checked, but the finished size and appearance can vary with yarn, hook size, and tension. Make a sample and inspect the closure and hanging loop before using the charm.
-
----
-
 
 ---
 
@@ -376,9 +372,6 @@ For a personalized gift, choose a character that connects to the recipient's fav
 **A useful design tip:** Keep the charm compact and avoid adding too many loose decorative parts. Embroidered details are often easier to secure than small detachable decorations.
 
 **Safety reminder:** If a charm may be handled by a young child, avoid loose beads, buttons, safety eyes, and detachable accessories. A decorative keychain should not be presented as a toy for children.
-
----
-
 
 ---
 
@@ -558,9 +551,6 @@ Inspect the ring, clasp, and crocheted loop periodically. Replace damaged hardwa
 
 ---
 
-
----
-
 ## Finishing Crochet Keychains Neatly: Common Problems and Practical Fixes
 
 A small crochet charm may use only a little yarn, but its finish makes a big difference. Uneven shaping, visible stuffing, loose yarn ends, or a weak hanging loop can make an otherwise attractive project less durable. Use the checks below before attaching the charm to a bag or set of keys.
@@ -669,16 +659,6 @@ A careful final inspection helps catch small finishing problems before the charm
 
 ---
 
-## Change log
-
-- 2026-12-29: Added a practical finishing and troubleshooting section covering stitch consistency, gaps, stuffing, closure, embroidery, hanging-loop inspection, hardware checks, cleaning, storage, and a final quality checklist. Draft remains unpublished and unmerged.
-
-
----
-
-
----
-
 ## Frequently Asked Questions
 
 ### Are no-sew crochet keychains suitable for beginners?
@@ -739,9 +719,6 @@ You do not need to make the most complicated charm or follow every trend. A smal
 
 ---
 
-
----
-
 ## SEO and publishing metadata (draft)
 
 **SEO title:** No-Sew Crochet Keychains & Emotional Support Crochet Charms
@@ -777,7 +754,6 @@ The article's main editorial sections are now drafted in one file. It is **not y
 - Review the finished page on mobile and desktop, including heading hierarchy, paragraph readability, image loading, and link behavior.
 - Conduct one final reader-satisfaction edit for repetition, unanswered questions, accuracy, and natural US English.
 - Obtain explicit user approval before merging, deploying, or publishing.
-
 
 
 ## Change log
