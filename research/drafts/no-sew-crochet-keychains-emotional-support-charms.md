@@ -1,13 +1,13 @@
 # No-Sew Crochet Keychains & Emotional Support Crochet Charms
 
-> **Status:** EDITORIAL DRAFT COMPLETE — FACT-CHECKS AND PRACTICAL TESTING STILL PENDING; NOT APPROVED FOR PUBLICATION  
+> **Status:** EDITORIAL DRAFT COMPLETE — pattern sample not physically tested; affiliate product links not verified; publication review in progress.  
 > **Repository:** jamalsb/THE-YARN-NES-A  
 > **Draft branch:** draft/no-sew-crochet-keychains-emotional-support-charms  
 > **Proposed slug:** no-sew-crochet-keychains-emotional-support-charms  
 > **Primary keyword:** emotional support crochet  
 > **Secondary keyword:** no-sew crochet keychain  
 > **Supporting keywords:** crochet keychain ideas; crochet bag charms patterns; crochet plushie ideas; emotional support crochet pattern; crochet bag charms ideas  
-> **Article number:** Pending verification. Do not assign an article number until the master article register is checked.
+> **Article number:** 057 (verified against the current blog listing; ARTICLE #056 is already assigned to the Knitting Patterns article).
 
 ## Editorial standard
 
@@ -197,15 +197,17 @@ Work in continuous rounds. Do not join the rounds unless instructed. A stitch ma
 
 **Round 2:** Work 2 sc into every stitch around. (12 stitches)
 
-**Rounds 3–5:** Crochet 1 sc into each stitch around. (12 stitches in each round)
+**Round 3:** *1 sc in the next stitch, 2 sc in the following stitch; repeat from * around. (18 stitches)
 
-At this point, the piece should look like a small rounded cup. Gently add a little stuffing, distributing it evenly without stretching the stitches.
+**Rounds 4–6:** Crochet 1 sc into each stitch around. (18 stitches in each round)
 
-**Round 6:** Work 1 decrease in each stitch around. (6 stitches)
+The piece should now form the widest part of the ball. Begin adding small amounts of stuffing, distributing it evenly without stretching the stitches.
 
-**Round 7:** Work 1 decrease in each stitch around. (3 stitches)
+**Round 7:** *1 sc in the next stitch, 1 invisible decrease; repeat from * around. (12 stitches)
 
-Fasten off, leaving a short tail. Close the remaining opening carefully and weave the tail securely into the inside of the crochet fabric.
+**Round 8:** Work 1 invisible decrease in each stitch around. (6 stitches)
+
+Add a little more stuffing if needed, but do not overfill. Fasten off, leaving a yarn tail long enough to close the remaining opening (about 15–20 cm / 6–8 inches is a practical allowance). With a yarn needle, thread the tail through the front loops of the remaining stitches and pull gently to close. Secure the tail inside the ball and weave it through several stitches, changing direction before trimming.
 
 ### Make the Hanging Loop
 
@@ -252,7 +254,7 @@ A crochet keychain is a decorative accessory, not automatically a suitable toy f
 
 In this pattern, no-sew means that the main body and hanging loop are crocheted as part of the project rather than made as separate pieces and stitched together. You still need to fasten off, close the small opening, and weave in the yarn ends. These finishing steps are normal parts of crochet.
 
-**Pattern note:** This is an original written pattern. The stitch counts are internally checked, but the finished size and appearance can vary with yarn, hook size, and tension. Make a sample and inspect the closure and hanging loop before using the charm.
+**Pattern note:** This is an original written pattern. The stitch counts are internally checked, but this pattern has not been physically sampled. Finished size and appearance can vary with yarn, hook size, and tension. Make and inspect a sample before relying on the finished dimensions or attachment. Make a sample and inspect the closure and hanging loop before using the charm.
 
 ---
 
@@ -756,8 +758,7 @@ You do not need to make the most complicated charm or follow every trend. A smal
 
 The article's main editorial sections are now drafted in one file. It is **not yet publication-ready** until the remaining checks below are completed:
 
-- Confirm the article number against the master article register.
-- Physically make the basic ball pattern and inspect its shape, closure, and hanging-loop construction. Until then, describe it as an original written draft pattern, not a tested pattern.
+- Physically make the basic ball pattern and inspect its shape, closure, and hanging-loop construction. Until then, clearly disclose that it has not been physically tested.
 - Open and verify each internal URL; remove or replace any destination that is unavailable or irrelevant.
 - Review external references and ensure claims remain within what those sources actually say.
 - Verify any affiliate product destination and its current product details before adding a product recommendation or Shop Now button. Place a clear commission disclosure close to affiliate recommendations.
