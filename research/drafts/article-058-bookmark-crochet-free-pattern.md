@@ -18,6 +18,8 @@ meta_description: "Make a neat, lightweight crochet bookmark with this free begi
 
 # Bookmark Crochet Free Pattern: A Simple, Lightweight Design for Readers
 
+![Bookmark Crochet Free Pattern: handmade crochet bookmarks arranged with an open book](../../images/1798617260766.jpg)
+
 **Article status:** Draft for editorial review. Do not publish or deploy until approved.
 
 A handmade bookmark is a small project with a useful purpose. It can mark a page without taking up much room, use a modest amount of yarn, and give a crocheter a chance to practice even rows, consistent tension, and tidy finishing. This guide includes an original, beginner-friendly bookmark pattern, clear row-by-row instructions, ways to adjust the size, and ideas for making the finished piece your own.
@@ -129,6 +131,8 @@ Insert the hook into the stitch or chain indicated by the pattern. Yarn over and
 At the end of a row, make the turning chain specified in the instructions, then rotate the work so you can crochet back across the row. For this pattern, the turning chain does not count as a stitch. Work the first single crochet into the first stitch of the row, not into the turning chain.
 
 ## Free Crochet Bookmark Pattern
+
+![Close-up of a handmade crochet bookmark placed between the pages of an open book](../../images/1798617285300.jpg)
 
 This original pattern creates a simple, solid rectangle. The optional border gives the edges a finished look. You can make the basic version in one color or add stripes by changing yarn at the end of selected rows.
 
