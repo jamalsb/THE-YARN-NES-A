@@ -3,7 +3,7 @@
 **Article:** Bookmark Crochet Free Pattern: Easy Step-by-Step Tutorial  
 **Slug:** `bookmark-crochet-free-pattern`  
 **Branch:** `draft/article-058-bookmark-crochet-free-pattern`  
-**Status:** Draft only. HTML prepared; not published, not listed on the live blog, and not added to the sitemap.
+**Status:** Approved for publication by the site owner on 2026-12-31. Included in the publication branch changes; live deployment must be verified after merge.
 
 ## Completed
 - Confirmed both supplied image files exist on the draft branch: `images/1798617260766.jpg` and `images/1798617285300.jpg`.
@@ -15,12 +15,8 @@
 - Kept editorial QA notes out of the public HTML.
 - Kept the article off the blog listing, sitemap and search index pending publication approval.
 
-## Still blocking publication
-1. **Physical pattern test:** No physical sample has been made or measured in this workflow. Actual row gauge, final dimensions and yarn usage remain unverified.
-2. **Pattern-use permission:** The site owner must confirm intended reader permissions and whether finished items may be sold.
-3. **Image rendering:** Both files are present and referenced by the HTML, but actual deployed rendering has not been tested because the branch has not been deployed.
-4. **Live URL behavior:** Internal target files exist in the repository, but live HTTP status and canonical redirect behavior have not been tested from a deployment.
-5. **Keyword metrics:** The 1,900 monthly-search figure and organic difficulty are not independently validated here; no keyword metric claim is included in the article body.
-
-## Publication gate
-Do not merge, deploy, add a blog card, update sitemap/search-index, or mark #058 published until the owner confirms pattern-use terms and the physical test is completed, or explicitly decides to publish without claiming tested sample measurements.
+## Disclosures and post-publication checks
+- The site owner confirmed publication despite not having a physical sample. The article explicitly states that the written pattern has not been physically tested and does not claim verified finished measurements or yarn usage.
+- No additional reader-use restrictions were added beyond respecting other designers' original content.
+- After deployment, verify the canonical URL, both image URLs, mobile layout, and internal links over HTTPS.
+- The 1,900 monthly-search figure and organic difficulty remain unverified and are not presented as claims in the article.
