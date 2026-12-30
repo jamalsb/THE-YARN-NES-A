@@ -1,6 +1,6 @@
 ---
 article_number: "058"
-status: "DRAFT - NOT PUBLISHED"
+status: "DRAFT - HTML PREPARED; PUBLICATION BLOCKED PENDING OWNER CONFIRMATION"
 primary_keyword: "bookmark crochet free pattern"
 secondary_keywords:
   - "beginner crochet bookmark"
@@ -33,7 +33,7 @@ The pattern is deliberately simple: a narrow rectangle worked in single crochet,
 > - Main stitch: US single crochet (sc)
 > - Suggested yarn: Smooth, light-to-medium cotton yarn
 > - Suggested hook: 3.5 mm to 4.0 mm, adjusted to suit your yarn and tension
-> - Approximate finished size: 6.5–7.5 in long and 1–1.25 in wide, before optional tassel
+> - Approximate width: about 1.25 in at the target gauge; length is customizable and depends on row gauge
 > - Special techniques: Chain, single crochet, turning, weaving in ends
 > - Customization: Length, width, stripes, border, and optional tassel
 
@@ -92,7 +92,7 @@ Gauge is less critical for a small bookmark than it is for a fitted garment, but
 
 For this pattern, the target is approximately 8 single crochet stitches across 1 inch in a firm but flexible fabric. This is a practical target, not a strict requirement. If your yarn and hook produce a slightly different gauge, the bookmark can still work. The most important checks are that the rectangle is narrow, flat, and not overly dense.
 
-The sample size is approximately 6.5–7.5 inches long and 1–1.25 inches wide before adding a tassel. Your exact result will vary with yarn thickness, hook size, and tension. Measure the piece after a few rows. If it is wider than you want, begin again with fewer chains. If it is too narrow, add one or two chains to the foundation.
+At the target gauge of about 8 single crochet stitches per inch, 10 stitches produce a width of roughly 1.25 inches. This is a planning estimate, not a tested sample measurement. The finished length depends on row gauge, yarn, hook, and tension. Measure your work as you go and stop when it reaches the length you want. If it is wider than you want, begin again with fewer chains. If it is too narrow, add one or two chains to the foundation.
 
 ## Crochet Abbreviations and Terms
 
@@ -154,11 +154,9 @@ This original pattern creates a simple, solid rectangle. The optional border giv
 
 **Rows 2–36:** Ch 1, sc in each st across. (10 sc) Turn at the end of Rows 2–35. Do not turn after Row 36.
 
-**Length check:** After Row 36, measure the rectangle. If you want a shorter bookmark, stop when it reaches your preferred length. For a longer bookmark, continue repeating Row 2 until the piece is the length you want. Keep the stitch count at 10 sc in every row.
+**Length check:** Row 36 completes the 36-row starting version. The final length varies with row gauge. For a shorter bookmark, stop after any row once it reaches your preferred length. For a longer bookmark, continue repeating the Row 2 instruction until it is the length you want. Keep the stitch count at 10 sc in every row. Do not add a separate extra final row.
 
-**Final row:** After reaching the desired length, ch 1 and work one final row of sc across. (10 sc) Do not turn.
-
-Fasten off, leaving a tail long enough to weave in securely. Thread the tail onto a tapestry needle and weave it through the backs of several stitches. Change direction once, then trim the excess yarn close to the fabric without cutting the stitches.
+Fasten off after the last row, leaving a tail long enough to weave in securely. Thread the tail onto a tapestry needle and weave it through the backs of several stitches. Change direction once, then trim the excess yarn close to the fabric without cutting the stitches.
 
 ### Optional Simple Border
 
@@ -293,7 +291,7 @@ Tight tension, a tight foundation chain, or an overly tight border can cause cur
 
 ### Can I sell bookmarks made from this pattern?
 
-This draft is an original pattern prepared for The Yarn Nest. Before publication, the site owner should confirm the site's intended personal-use and finished-item permissions and add a clear pattern-use policy. Do not copy another designer's written instructions, photographs, charts, or branded pattern text. If you sell finished handmade items, describe your own work accurately and follow applicable marketplace rules.
+The Yarn Nest should publish a clear pattern-use policy before readers rely on any permission to sell finished items. Until that policy is confirmed by the site owner, do not assume commercial-use permission. Do not copy another designer's written instructions, photographs, charts, or branded pattern text.
 
 ### Are US and UK crochet terms the same?
 
@@ -338,6 +336,9 @@ These sources were consulted for terminology, pattern conventions, and competito
 6. Crochet Scout, [40 Free Crochet Bookmark Patterns](https://crochetscout.com/crochet-bookmark-patterns/), reviewed for the range of bookmark styles and reader expectations.
 7. Jo to the World Creations, [Easy Bookmark Free Crochet Pattern](https://jototheworld.com/easy-crochet-bookmark-pattern), reviewed for finishing topics such as tassels.
 8. Needlepointers, [Free Crochet Bookmark Patterns](https://www.needlepointers.com/main/showarticles.aspx?navid=3669), reviewed for pattern-roundup search intent.
+
+---
+
 
 ---
 
