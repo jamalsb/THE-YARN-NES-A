@@ -152,7 +152,7 @@ This original pattern creates a simple, solid rectangle. The optional border giv
 
 **Row 1:** Sc in the second ch from the hook and in each ch across. (10 sc) Turn.
 
-**Rows 2–36:** Ch 1, sc in each st across. (10 sc) Turn.
+**Rows 2–36:** Ch 1, sc in each st across. (10 sc) Turn at the end of Rows 2–35. Do not turn after Row 36.
 
 **Length check:** After Row 36, measure the rectangle. If you want a shorter bookmark, stop when it reaches your preferred length. For a longer bookmark, continue repeating Row 2 until the piece is the length you want. Keep the stitch count at 10 sc in every row.
 
