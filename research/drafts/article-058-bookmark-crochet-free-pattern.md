@@ -26,6 +26,9 @@ A handmade bookmark is a small project with a useful purpose. It can mark a page
 
 The pattern is deliberately simple: a narrow rectangle worked in single crochet, with an optional neat border and a small tassel. It does not require complicated shaping or specialty stitches. The written directions use **US crochet terminology** throughout.
 
+**Photo note:** The supplied photos show a range of crochet bookmark styles, including lace and decorative motifs. They are visual inspiration, not stitch-by-stitch photographs of the simple single-crochet rectangle pattern written below.
+
+
 > **Pattern at a glance**
 > - Skill level: Beginner
 > - Construction: Worked flat in rows
@@ -134,7 +137,7 @@ At the end of a row, make the turning chain specified in the instructions, then 
 
 ![Close-up of a handmade crochet bookmark placed between the pages of an open book](../../images/1798617285300.jpg)
 
-This original pattern creates a simple, solid rectangle. The optional border gives the edges a finished look. You can make the basic version in one color or add stripes by changing yarn at the end of selected rows.
+The written pattern below creates a simple, solid rectangle. The optional border gives the edges a finished look. You can make the basic version in one color or add stripes by changing yarn at the end of selected rows.
 
 ### Pattern Notes
 
