@@ -13,7 +13,7 @@ search_volume_note: "1,900 monthly searches reported in November 2026 by Google 
 organic_difficulty: "Not verified. Google Ads competition is not organic SEO difficulty."
 slug_proposal: "bookmark-crochet-free-pattern"
 seo_title: "Bookmark Crochet Free Pattern: Easy Step-by-Step Tutorial"
-meta_description: "Make a neat, lightweight crochet bookmark with this free beginner-friendly pattern. Follow clear US-term instructions, customize the length, and add a simple tassel."
+meta_description: "Make a neat crochet bookmark with this free beginner pattern. Follow clear US-term steps, adjust the length, and finish it with an optional border or tassel."
 ---
 
 # Bookmark Crochet Free Pattern: A Simple, Lightweight Design for Readers
