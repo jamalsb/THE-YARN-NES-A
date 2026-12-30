@@ -1,6 +1,6 @@
 # The Yarn Nest: Master Article Register
 
-**Total article cards numbered:** 55
+**Total article cards numbered:** 58
 
 **Rule:** Permanent article numbers follow original publication date, oldest to newest. Where a same-day publication time is available, it determines the order. If the exact time is not recorded, the existing blog-card order is used as a stable fallback. Numbers are internal identifiers and do not change URLs, titles, or SEO metadata.
 
@@ -69,7 +69,9 @@
 | 056 | 2026-12-28 | Published | Knitting Patterns | `knitting-patterns` |
 | 057 | 2026-12-29 | Published | No-Sew Crochet Keychains &amp; Emotional Support Crochet Charms | `no-sew-crochet-keychains-emotional-support-charms` |
 
+| 058 | 2026-12-31 | Published | Bookmark Crochet Free Pattern: Easy Step-by-Step Tutorial | `bookmark-crochet-free-pattern` |
+
 ## Rules for future articles
-- The next new article receives the next unused number: **058**.
+- The next new article receives the next unused number: **059**.
 - Never reuse or silently change an existing number.
 - Keep this file as the master source of truth for article numbers.
