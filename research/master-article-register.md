@@ -71,7 +71,9 @@
 
 | 058 | 2026-12-31 | Draft | Bookmark Crochet Free Pattern: Easy Step-by-Step Tutorial | `bookmark-crochet-free-pattern` |
 
+| 058 | 2026-12-31 | Published | Bookmark Crochet Free Pattern: Easy Step-by-Step Tutorial | `bookmark-crochet-free-pattern` |
+
 ## Rules for future articles
-- The next new article receives the next unused number: **058**.
+- The next new article receives the next unused number: **059**.
 - Never reuse or silently change an existing number.
 - Keep this file as the master source of truth for article numbers.
