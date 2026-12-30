@@ -1,6 +1,6 @@
 ---
 article_number: "058"
-status: "DRAFT - HTML PREPARED; PUBLICATION BLOCKED PENDING OWNER CONFIRMATION"
+status: "PUBLISHED - 2026-12-31"
 primary_keyword: "bookmark crochet free pattern"
 secondary_keywords:
   - "beginner crochet bookmark"
