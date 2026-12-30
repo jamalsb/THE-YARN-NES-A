@@ -84,7 +84,7 @@ Consider these qualities before choosing:
 
 Cotton is often a practical choice, but it is not the only possible fiber. Acrylic can work if it produces a thin fabric and the care label suits the intended use. Wool may be soft, but some wool yarns are springy or fuzzy and can make a bookmark thicker than expected. Always test a small sample rather than assuming that every yarn in the same weight category behaves identically.
 
-If yarn weights are unfamiliar, The Yarn Nest's guide to [what yarn weight means](../what-is-yarn-weight/) can help explain the numbering system. For more detail on two common categories, see [worsted weight yarn](../what-is-worsted-weight-yarn/) and [DK weight yarn](../what-is-dk-weight-yarn/). **Editorial note:** Confirm the site's final internal URL paths before publication.
+If yarn weights are unfamiliar, The Yarn Nest's guide to [what yarn weight means](https://www.theyarnnest.shop/what-is-yarn-weight.html) can help explain the numbering system. For more detail on two common categories, see [worsted weight yarn](https://www.theyarnnest.shop/what-is-worsted-weight-yarn.html) and [DK weight yarn](https://www.theyarnnest.shop/what-is-dk-weight-yarn.html). **Editorial note:** Confirm the site's final internal URL paths before publication.
 
 ## Gauge and Finished Measurements
 
@@ -303,23 +303,28 @@ No. Some stitch names differ. For example, US single crochet is called UK double
 
 Choose a stable yarn, avoid an overly loose gauge, and weave in the ends securely. Do not pull the bookmark hard when removing it from a book. If the piece is very stretchy, try a slightly smaller hook or a firmer yarn, while keeping the fabric flexible.
 
-## Internal Reading Suggestions
+## More Crochet Guides from The Yarn Nest
 
-The following The Yarn Nest articles may be useful next steps. Confirm the exact live URLs and anchor text before inserting links into the published HTML:
+If you are building your crochet skills or choosing yarn for another small project, these related guides may help:
 
-- **How to Crochet:** a beginner's guide to first stitches.
-- **Crochet Patterns for Beginners:** help choosing a suitable first pattern.
-- **What Is Yarn Weight?:** understand yarn thickness and labels.
-- **What Is Worsted Weight Yarn?:** learn about a common medium yarn category.
-- **What Is DK Weight Yarn?:** compare a lighter yarn category.
-- **How to Weave in Ends in Crochet Neatly:** finish loose yarn tails cleanly.
-- **Scrap Yarn Crochet Projects:** explore other small projects using leftover yarn.
+- [How to Crochet for Beginners](https://www.theyarnnest.shop/how-to-crochet-for-beginners.html) explains the basic techniques used in simple projects.
+- [Crochet Patterns for Beginners](https://www.theyarnnest.shop/crochet-patterns-for-beginners.html) offers ideas for choosing a manageable next project.
+- [What Is Yarn Weight?](https://www.theyarnnest.shop/what-is-yarn-weight.html) explains yarn thickness and standard yarn categories.
+- [What Is Worsted Weight Yarn?](https://www.theyarnnest.shop/what-is-worsted-weight-yarn.html) covers a common medium-weight yarn.
+- [What Is DK Weight Yarn?](https://www.theyarnnest.shop/what-is-dk-weight-yarn.html) helps compare a lighter yarn category.
+- [How to Weave in Ends in Crochet Neatly](https://www.theyarnnest.shop/how-to-weave-in-ends-in-crochet-neatly.html) shows how to finish loose yarn tails.
+- [Scrap Yarn Crochet Projects](https://www.theyarnnest.shop/scrap-yarn-crochet-projects.html) shares more ways to use leftover yarn.
 
 ## Final Thoughts
 
 A crochet bookmark is a useful small project that rewards careful, consistent stitches. The basic rectangle is easy to customize, and the optional border or tassel lets you add a personal finish without making the pattern complicated. Choose a smooth yarn, keep the fabric flexible, count the stitches at the end of each row, and weave in the ends securely.
 
 Start with the plain version and check how it sits between the pages of a book. If it feels too thick, try a lighter yarn. If it is too short, add more rows. Once you are comfortable with the basic construction, experiment with stripes or a narrow border. A simple bookmark can be practical, attractive, and a satisfying way to use a small amount of yarn.
+
+
+## Follow The Yarn Nest
+
+Find more yarn inspiration, crochet ideas, and creative updates on [The Yarn Nest on TikTok](https://vt.tiktok.com/ZSGWuXQqA/).
 
 ## Sources and Further Reading
 
