@@ -9,6 +9,7 @@
 - Confirmed both supplied image files exist on the draft branch: `images/1798617260766.jpg` and `images/1798617285300.jpg`.
 - Checked all seven internal article URLs against files in the main repository; matching HTML pages exist.
 - Corrected the row-count conflict: the base pattern is 36 rows total (Row 1 plus Rows 2–36). Removed the contradictory extra final row.
+- Visually inspected both supplied images and added a note that they show lace/decorative bookmark inspiration, not the exact plain single-crochet pattern in the instructions.
 - Removed the unverified finished-length claim. Width is presented only as a target-gauge estimate; final length depends on row gauge.
 - Prepared standalone HTML with a title, meta description, canonical URL, Open Graph, Twitter card, BlogPosting JSON-LD and BreadcrumbList JSON-LD.
 - Kept editorial QA notes out of the public HTML.
