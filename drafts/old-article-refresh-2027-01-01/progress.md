@@ -16,7 +16,7 @@ Selected the next two older, unrefreshed published pages after checking the mast
 ### 2. Modern Amigurumi Reimagined: Fresh Ideas and Pro Tips for Irresistible Handmade Plushes
 - Source: `modern-amigurumi-finishing-tips.html`
 - Canonical URL retained: https://www.theyarnnest.shop/modern-amigurumi-finishing-tips
-- Word count before: 848; draft word count after: 2968.
+- Word count before: 848; draft word count after: 4068.
 - Added: design planning; yarn and hook selection; stitch counting and shaping; stuffing; face/detail placement; assembly; colour and surface decoration; finishing checklist; documentation; troubleshooting; verified internal links.
 - Meta description: existing description was accurate and suitable; left unchanged.
 - Existing title, canonical URL, images, and image references preserved. No new affiliate or product links added.
