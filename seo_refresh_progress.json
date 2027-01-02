@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "last_updated": "2026-12-17",
-  "next_queue_position": 28,
-  "next_queue_item": "amigurumi-crochet-kit-buying-guide.html — selected from 28-day Search Console signals (36 impressions; average position 5.69); verify current page and refresh next.",
+  "last_updated": "2027-01-02",
+  "next_queue_position": 30,
+  "next_queue_item": "Queue review required: inspect remaining published sitemap articles not already recorded as refreshed; do not repeat any entry in refreshed_pages.",
   "queue_order": [
     "how-to-crochet-a-blanket-for-beginners.html",
     "easy-crochet-christmas-ornaments.html",
@@ -31,7 +31,8 @@
     "haekeltiere-fuer-anfaenger.html",
     "easy-crochet-bunny-pattern-for-beginners.html",
     "how-to-crochet-a-parandi.html",
-    "amigurumi-crochet-kit-buying-guide.html"
+    "amigurumi-crochet-kit-buying-guide.html",
+    "beginner-crochet-tote-bag-kit.html"
   ],
   "refreshed_pages": [
     {
@@ -390,6 +391,82 @@
       "date": "2026-12-17",
       "commit_sha": "4c8162b621ef30f2e407479a583ad1b73e087398",
       "verification_status": "GitHub main refetch verified; removed unsupported Pinterest trend claim, added measured-cord sizing and finishing guidance; existing affiliate URLs and image preserved; selected from Search Console signals; Cloudflare Worker 100% deployment observed at 2026-12-17T03:49:47Z after GitHub article/progress commits; deployment record has no Git SHA; public URLs unavailable to web reader and runtime DNS lookup, so live page content not confirmed"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/amigurumi-crochet-kit-buying-guide",
+      "slug": "amigurumi-crochet-kit-buying-guide",
+      "title": "Best Amigurumi Crochet Kits: What to Look for Before You Buy",
+      "primary_query_cluster": [
+        "amigurumi crochet kit",
+        "amigurumi kits for beginners",
+        "crochet animal kit"
+      ],
+      "date": "2026-12-30",
+      "commit_sha": "76ebf10cbb4232d13422124a15f21593ae03a2e4",
+      "verification_status": "draft_branch_commit_verified; meta_description_improved; content_guidance_expanded; internal_links_added; image_and_existing_affiliate_url_preserved; title_and_canonical_unchanged; not_published"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/beginner-crochet-tote-bag-kit",
+      "slug": "beginner-crochet-tote-bag-kit",
+      "title": "Beginner Crochet Tote Bag Kit: What to Check Before Buying",
+      "primary_query_cluster": [
+        "beginner crochet tote bag kit",
+        "crochet tote bag yarn",
+        "crochet tote bag gauge"
+      ],
+      "date": "2026-12-30",
+      "commit_sha": "0a31ea2667a5d1ebaa2cb66d8f468b5f4c899bd0",
+      "verification_status": "draft_branch_commit_verified; meta_description_improved; content_guidance_expanded; internal_links_added; image_and_existing_affiliate_url_preserved; title_and_canonical_unchanged; not_published"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/best-crochet-hooks-arthritis",
+      "slug": "best-crochet-hooks-arthritis",
+      "title": "Ergonomic Crochet Hooks for Hand Comfort: What to Look For",
+      "primary_query_cluster": [
+        "ergonomic crochet hooks",
+        "crochet hooks for hand comfort",
+        "crochet hook handle grip"
+      ],
+      "date": "2027-01-01",
+      "commit_sha": "744d11cc7ea95282d09e55b2786e30b7c8283976",
+      "verification_status": "draft_branch_commit_verified; expanded to 2524 words; existing meta description left unchanged; images, title, canonical and affiliate URL preserved; not published; see staging/old-article-refresh-2027-01-01/drafts/old-article-refresh-2027-01-01/best-crochet-hooks-arthritis.html"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/modern-amigurumi-finishing-tips",
+      "slug": "modern-amigurumi-finishing-tips",
+      "title": "Modern Amigurumi Reimagined: Fresh Ideas and Pro Tips for Irresistible Handmade Plushes",
+      "primary_query_cluster": [
+        "modern amigurumi ideas",
+        "amigurumi finishing tips",
+        "amigurumi yarn and assembly"
+      ],
+      "date": "2027-01-01",
+      "commit_sha": "26a066129e11bddacf665c24ad6fadabf310563e",
+      "verification_status": "draft_branch_commit_verified; expanded to 4068 words; existing meta description left unchanged; images and canonical preserved; not published; see staging/old-article-refresh-2027-01-01/drafts/old-article-refresh-2027-01-01/modern-amigurumi-finishing-tips.html"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/chunky-blanket",
+      "slug": "chunky-blanket",
+      "title": "Easy Chunky Knit Blanket Pattern: A Beginner-Friendly Guide",
+      "primary_query_cluster": [
+        "chunky knit blanket pattern",
+        "easy chunky blanket knitting",
+        "chunky blanket yarn estimate"
+      ],
+      "date": "2027-01-02",
+      "verification_status": "staging_revision_verified; expanded from 1145 to 4438 visible words; existing meta description retained; title, canonical, image and affiliate link preserved; added blanket sizing, yarn-label, gauge, cast-on, yardage calculation, edge control, care, finishing and project-record guidance; added verified internal links; sitemap lastmod updated; awaiting production promotion"
+    },
+    {
+      "url": "https://www.theyarnnest.shop/crochet-accessories",
+      "slug": "crochet-accessories",
+      "title": "Crochet Accessories: 15 Useful Tools Every Crocheter Should Know",
+      "primary_query_cluster": [
+        "crochet accessories",
+        "crochet tools for beginners",
+        "crochet kit essentials"
+      ],
+      "date": "2027-01-02",
+      "verification_status": "staging_revision_verified; expanded from 1621 to 4179 visible words; existing meta description retained; title, canonical, images/alt text and affiliate link preserved; added tool selection by project, stitch markers, needles, measuring/gauge, row tracking, blocking, lighting, storage, kit comparison, maintenance and safety; added verified internal links; blog listing card and sitemap entry added; awaiting production promotion"
     }
   ],
   "notes": [
@@ -416,6 +493,9 @@
     "2026-12-14: Search Console property sc-domain:theyarnnest.shop is connected in the project, but Windsor.ai refused reads because three connector accounts (GA4, Search Console, YouTube) exceed the Free plan's one-account limit. Semrush phrase_these returned 403 API UNITS BALANCE IS ZERO; OpenSEO balance was 6 credits, insufficient for a fresh keyword batch. Therefore no current monthly search volume, organic KD, or advertiser competition is claimed. Refreshed two next suitable unrefreshed sitemap articles: crochet-doilies-free-pattern.html (fiber-specific blocking and more accurate size guidance) and crochet-tissue-box-cover-free-pattern.html (corrected top-panel row count from 12 to 18 to align with the stated 16-rows-per-4-inches gauge; added measure-against-your-box check). Preserved canonical URLs, design, images, affiliate URLs, and original publication dates; updated BlogPosting dateModified and sitemap lastmod. No new posts, new affiliate links, or publishing queue changes.",
     "2026-12-14 deployment verification: Cloudflare's Worker deployment list showed a new 100% deployment at 2026-12-14T03:24:12Z, after the article refresh commit at 03:22:46Z. The API response did not identify the deployed Git SHA, and the web inspection client could not access either refreshed public URL. Therefore deployment activity is observed, but the live content on those two URLs is not independently verified. Research log update was committed separately as f6e36ad926a5d38d18594f6b43f2be331a4df1cf.",
     "2026-12-15: refreshed the next two unrefreshed published pages in sitemap order: crochet-projects-for-beginners.html and crochet-flower-bouquet.html. The beginner-project guide clarifies that 4-ply is not automatically equivalent to US Category 4/worsted yarn, adds a swatch and label-check process, aligns its H1/BlogPosting/Breadcrumb title with the document title, improves image alt text, and links to verified beginner and pattern-reading guides. The bouquet guide gains a pre-assembly quality checklist and a general safety note for wire, adhesives and tools, plus a verified link to the DK yarn guide. Existing slugs, canonical URLs, publication dates, images and affiliate URLs were preserved. Search Console data was not read during this Tuesday competitor-review run; no new keyword metrics or affiliate product eligibility are claimed.",
-    "2026-12-15 final verification: both article files were re-fetched from GitHub main after commit; each has one canonical, valid BlogPosting and BreadcrumbList JSON-LD, dateModified 2026-12-15T03:16:00Z, and sitemap lastmod 2026-12-15. Existing hero image files and newly referenced internal article paths exist in the main tree. GSC data was available through the OpenSEO project for sc-domain:theyarnnest.shop (28 days 2026-11-15 to 2026-12-12): crochet-projects-for-beginners 18 impressions, average position 9.6; crochet-flower-bouquet 27 impressions, average position 7.3. These average positions are not live rankings. Cloudflare showed a 100% Worker deployment at 2026-12-15T03:19:57Z, after the two article commits at 03:19:17Z and 03:19:19Z and sitemap/progress commits at 03:19:21Z and 03:19:23Z; deployment metadata did not expose the deployed Git SHA. Both public URLs were inaccessible to the web inspection client, so live content is unconfirmed. No affiliate link was changed; active listing and affiliate-program eligibility were not independently verified."
+    "2026-12-15 final verification: both article files were re-fetched from GitHub main after commit; each has one canonical, valid BlogPosting and BreadcrumbList JSON-LD, dateModified 2026-12-15T03:16:00Z, and sitemap lastmod 2026-12-15. Existing hero image files and newly referenced internal article paths exist in the main tree. GSC data was available through the OpenSEO project for sc-domain:theyarnnest.shop (28 days 2026-11-15 to 2026-12-12): crochet-projects-for-beginners 18 impressions, average position 9.6; crochet-flower-bouquet 27 impressions, average position 7.3. These average positions are not live rankings. Cloudflare showed a 100% Worker deployment at 2026-12-15T03:19:57Z, after the two article commits at 03:19:17Z and 03:19:19Z and sitemap/progress commits at 03:19:21Z and 03:19:23Z; deployment metadata did not expose the deployed Git SHA. Both public URLs were inaccessible to the web inspection client, so live content is unconfirmed. No affiliate link was changed; active listing and affiliate-program eligibility were not independently verified.",
+    "2026-12-30 draft-only batch: refreshed amigurumi-crochet-kit-buying-guide.html (existing queue item 28) and beginner-crochet-tote-bag-kit.html (next older sitemap article not present in the prior queue). Improved meta descriptions, expanded practical yarn/gauge/assembly guidance, added relevant internal links, and updated BlogPosting dateModified and sitemap lastmod. Existing titles, canonical URLs, slugs, images, and affiliate destinations were preserved. Blog listing was checked; both existing article cards were already present, so no listing edit was needed. Changes are saved only on staging/old-article-refresh-2026-12-30; no merge, deploy, or publish was performed.",
+    "2027-01-01: reviewed the prior Dec 30 draft branch and carried its two verified draft articles and progress record forward. Selected the next two older published pages not listed in the completed refresh queue: best-crochet-hooks-arthritis.html and modern-amigurumi-finishing-tips.html. Created draft-only copies on staging/old-article-refresh-2027-01-01. The crochet-hook guide expanded from 959 to 2,524 words; 4,000 words was not appropriate for this focused buying guide without repetition. The modern amigurumi guide expanded from 848 to 4,068 words with design planning, yarn and hook selection, shaping, stuffing, assembly, finishing, care, pattern adaptation and quality review. Both existing meta descriptions were accurate and suitable, so they were left unchanged. Existing titles, canonical URLs, images and valid affiliate destinations were preserved; blog listing and sitemap contain both pages and were not changed because drafts are not live. No merge, deploy or publish.",
+    "2027-01-02: selected two older published pages not previously listed in refreshed_pages. Verified GSC last-28-days page data for sc-domain:theyarnnest.shop: /chunky-blanket had 46 impressions, 0 clicks, average position 18.26; /crochet-accessories had 106 impressions, 0 clicks, average position 27.20. Search Console analytics read succeeded; URL inspection failed because Windsor write actions are disabled for this team member. Updated chunky-blanket.html from 1,145 to 4438 visible words and crochet-accessories.html from 1,621 to 4179 visible words. Existing accurate meta descriptions left unchanged. Preserved titles, canonical URLs, images and alt text, and existing affiliate links. Added verified internal links to existing Yarn Nest pages and authoritative external references for yarn categories, gauge and crochet tools. /crochet-accessories was missing from blog.html and sitemap.xml, so added a blog card using the same existing article image and added the canonical URL to sitemap; updated chunky-blanket lastmod. Public page open succeeded for chunky-blanket; web reader could not access crochet-accessories. Changes saved to staging/old-article-refresh-2027-01-02; not yet published."
   ]
 }
